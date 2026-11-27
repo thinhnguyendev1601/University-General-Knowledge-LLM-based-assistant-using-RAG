@@ -8,6 +8,9 @@ Design rules
     on every build, so changing the chunker never invalidates the test set.
   * Splits (dev/test) are assigned here, never by hand. They are sticky: once a question
     has a split in the output file it keeps it, so adding questions never shuffles old ones.
+  * Freeze: `python -m eval.testset freeze` writes splits.lock.json next to the test set (ids +
+    content fingerprints only, no quotes - safe to commit). After that the lock decides every split,
+    a frozen question can't be deleted, and NEW questions always go to dev (the test split never grows).
 """
 from __future__ import annotations
 
@@ -251,11 +254,32 @@ def assign_splits(qs: list[TestQuestion], existing: dict[str, str], dev_frac: fl
         c[q.split] += 1  # type: ignore[index]
 
 
+# ---------------------------------------------------------------------------- freeze
+LOCK_NAME = "splits.lock.json"
+
+
+def fingerprint(q: TestQuestion) -> str:
+    """What a question asks and what counts as right. Editing any of it after the freeze is visible."""
+    keep = {"question": collapse_ws(q.question), "category": q.category, "answerable": q.answerable,
+            "gold_answer": collapse_ws(q.gold_answer or ""), "key_facts": q.key_facts, "forbidden_facts": q.forbidden_facts,
+            "evidence": [(e.doc_id, collapse_ws(e.quote)) for e in q.evidence]}
+    return hashlib.sha256(json.dumps(keep, ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:16]
+
+
+def lock_path(a: argparse.Namespace, out: Path) -> Path:
+    return Path(a.lock) if getattr(a, "lock", None) else out.parent / LOCK_NAME
+
+
+def load_lock(path: Path) -> Optional[dict]:
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+
 # --------------------------------------------------------------------------- commands
 def cmd_build(a: argparse.Namespace) -> int:
     docs = load_doc_texts(Path(a.processed))
     manifest = load_manifest(Path(a.manifest))
     out = Path(a.out)
+    lock = load_lock(lock_path(a, out))
     existing = {}
     if out.exists():
         for line in out.read_text(encoding="utf-8").splitlines():
@@ -264,12 +288,13 @@ def cmd_build(a: argparse.Namespace) -> int:
                 if d.get("split"):
                     existing[d["id"]] = d["split"]
 
-    qs, n_err, n_warn, seen_ids, seen_q = [], 0, 0, set(), {}
+    qs, n_err, n_warn, seen_ids, seen_q, csv_ids = [], 0, 0, set(), {}, set()
     with open(a.csv, newline="", encoding="utf-8-sig") as f:
         for lineno, row in enumerate(csv.DictReader(f), start=2):
             if not any((v or "").strip() for v in row.values()):
                 continue
             label = f"row {lineno} [{(row.get('id') or '?').strip()}]"
+            csv_ids.add((row.get("id") or "").strip())
             try:
                 q = row_to_question(row)
             except (ValidationError, ValueError) as e:
@@ -297,11 +322,31 @@ def cmd_build(a: argparse.Namespace) -> int:
             n_warn += len(warns)
             qs.append(q)
 
+    if lock:
+        frozen = lock["questions"]
+        for qid in sorted(set(frozen) - csv_ids):
+            print(f"ERROR [{qid}]: frozen question is missing from the CSV (frozen questions are never deleted)")
+            n_err += 1
+        for q in qs:
+            f = frozen.get(q.id)
+            if f and f["split"] == "test" and f["fingerprint"] != fingerprint(q):
+                print(f"warn  [{q.id}]: TEST question changed since the freeze ({lock['frozen_on']}) - review fix only, never to match a run")
+                n_warn += 1
+            if f and f["category"] != q.category:
+                print(f"ERROR [{q.id}]: category changed since the freeze ({f['category']} -> {q.category})")
+                n_err += 1
     print(f"\n{len(qs)} questions read, {n_err} errors, {n_warn} warnings")
     if n_err:
         print("Nothing written (fix errors first).")
         return 1
-    assign_splits(qs, existing, a.dev_frac, a.seed)
+    if lock:
+        new = [q for q in qs if q.id not in lock["questions"]]
+        for q in qs:
+            q.split = lock["questions"][q.id]["split"] if q.id in lock["questions"] else "dev"  # type: ignore[assignment]
+        if new:
+            print(f"split is frozen: {len(new)} new question(s) go to dev: {', '.join(q.id for q in new)}")
+    else:
+        assign_splits(qs, existing, a.dev_frac, a.seed)
     qs.sort(key=lambda q: q.id)
     out.parent.mkdir(parents=True, exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
@@ -309,6 +354,25 @@ def cmd_build(a: argparse.Namespace) -> int:
             f.write(q.model_dump_json() + "\n")
     print(f"wrote {out}")
     report(qs)
+    return 0
+
+
+def cmd_freeze(a: argparse.Namespace) -> int:
+    ts = Path(a.testset)
+    path = lock_path(a, ts)
+    if path.exists():
+        print(f"{path} already exists - the split is frozen. Delete it by hand only if the team agrees to re-split.")
+        return 1
+    qs = [TestQuestion.model_validate_json(l) for l in ts.read_text(encoding="utf-8").splitlines() if l.strip()]
+    if not qs or any(q.split not in ("dev", "test") for q in qs):
+        print("Build the test set first (every question needs a split).")
+        return 1
+    lock = {"frozen_on": a.date, "n": len(qs), "seed": a.seed, "dev_frac": a.dev_frac,
+            "note": "Split frozen. The lock decides every split; new questions go to dev; never tune on test.",
+            "questions": {q.id: {"split": q.split, "category": q.category, "fingerprint": fingerprint(q)} for q in sorted(qs, key=lambda q: q.id)}}
+    path.write_text(json.dumps(lock, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    sp = Counter(q.split for q in qs)
+    print(f"froze {len(qs)} questions ({sp['dev']} dev / {sp['test']} test) -> {path}")
     return 0
 
 
@@ -373,7 +437,15 @@ def main(argv: Optional[list[str]] = None) -> int:
     b.add_argument("--min-status", default="draft", choices=list(STATUS_ORDER))
     b.add_argument("--dev-frac", type=float, default=0.6)
     b.add_argument("--seed", type=int, default=42)
+    b.add_argument("--lock", default=None, help=f"split lock (default: {LOCK_NAME} next to --out)")
     b.set_defaults(fn=cmd_build)
+    fz = sub.add_parser("freeze")
+    fz.add_argument("--testset", default=str(ROOT / "eval/questions/testset.jsonl"))
+    fz.add_argument("--lock", default=None)
+    fz.add_argument("--date", default=str(__import__("datetime").date.today()))
+    fz.add_argument("--dev-frac", type=float, default=0.6)
+    fz.add_argument("--seed", type=int, default=42)
+    fz.set_defaults(fn=cmd_freeze)
     g = sub.add_parser("grep")
     g.add_argument("--manifest", default=str(ROOT / "data/manifest.csv"))
     # g.add_argument("--role", default="indexed", choices=["indexed", "holdout", "all"])

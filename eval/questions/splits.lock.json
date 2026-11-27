@@ -1,0 +1,269 @@
+{
+ "frozen_on": "2026-11-27",
+ "n": 52,
+ "seed": 42,
+ "dev_frac": 0.6,
+ "note": "Split frozen. The lock decides every split; new questions go to dev; never tune on test.",
+ "questions": {
+  "CL-001": {
+   "split": "test",
+   "category": "single_fact",
+   "fingerprint": "3a23cbf9df1b108b"
+  },
+  "CL-002": {
+   "split": "test",
+   "category": "single_fact",
+   "fingerprint": "57353487e295be07"
+  },
+  "CL-003": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "39fd4b8b72b7521f"
+  },
+  "CL-004": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "7046b4fba809cdbf"
+  },
+  "CL-005": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "828358d07d637a96"
+  },
+  "CL-006": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "b55edec1e473fce9"
+  },
+  "CL-007": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "53b61be9e1a49d34"
+  },
+  "CL-008": {
+   "split": "test",
+   "category": "single_fact",
+   "fingerprint": "a4e02268290d933e"
+  },
+  "CL-009": {
+   "split": "dev",
+   "category": "procedure",
+   "fingerprint": "c88779dc61f33aee"
+  },
+  "CL-010": {
+   "split": "dev",
+   "category": "procedure",
+   "fingerprint": "5b3263f2b89bff1e"
+  },
+  "CL-011": {
+   "split": "test",
+   "category": "procedure",
+   "fingerprint": "1f1675a3fa6986e6"
+  },
+  "CL-012": {
+   "split": "test",
+   "category": "procedure",
+   "fingerprint": "4395ff35170c7207"
+  },
+  "CL-013": {
+   "split": "dev",
+   "category": "procedure",
+   "fingerprint": "115392ae6b20e4dd"
+  },
+  "CL-014": {
+   "split": "test",
+   "category": "procedure",
+   "fingerprint": "28b1455f6f3dc498"
+  },
+  "CL-015": {
+   "split": "test",
+   "category": "table_numeric",
+   "fingerprint": "4322bc094bf8acd2"
+  },
+  "CL-016": {
+   "split": "dev",
+   "category": "table_numeric",
+   "fingerprint": "01c75e31d704a19a"
+  },
+  "CL-017": {
+   "split": "dev",
+   "category": "table_numeric",
+   "fingerprint": "1ab6f9a1abcc1592"
+  },
+  "CL-018": {
+   "split": "test",
+   "category": "table_numeric",
+   "fingerprint": "4994463d8fd79f0f"
+  },
+  "CL-019": {
+   "split": "test",
+   "category": "multi_section",
+   "fingerprint": "4dcb7e947587ac6a"
+  },
+  "CL-020": {
+   "split": "test",
+   "category": "multi_section",
+   "fingerprint": "0f883c55b9a73bd4"
+  },
+  "CL-021": {
+   "split": "dev",
+   "category": "multi_section",
+   "fingerprint": "f4a5a6d1db28162b"
+  },
+  "CL-022": {
+   "split": "test",
+   "category": "multi_doc",
+   "fingerprint": "d56a744178a4085a"
+  },
+  "CL-023": {
+   "split": "test",
+   "category": "cross_lingual",
+   "fingerprint": "59e938c85febe9f2"
+  },
+  "CL-024": {
+   "split": "dev",
+   "category": "cross_lingual",
+   "fingerprint": "cb40f0bfee9d459a"
+  },
+  "CL-025": {
+   "split": "dev",
+   "category": "cross_lingual",
+   "fingerprint": "3942387b9921aff9"
+  },
+  "CL-026": {
+   "split": "test",
+   "category": "cross_lingual",
+   "fingerprint": "552b3f4486d6d718"
+  },
+  "CL-027": {
+   "split": "test",
+   "category": "version_conflict",
+   "fingerprint": "105211d3fecdd12e"
+  },
+  "CL-028": {
+   "split": "test",
+   "category": "version_conflict",
+   "fingerprint": "d9d54d234e96aba1"
+  },
+  "CL-029": {
+   "split": "dev",
+   "category": "version_conflict",
+   "fingerprint": "51c2ef60840f6562"
+  },
+  "CL-030": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "5a93ce432941a561"
+  },
+  "CL-031": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "cece9301fbcc6514"
+  },
+  "CL-032": {
+   "split": "test",
+   "category": "unanswerable",
+   "fingerprint": "2b330a68dd5ac594"
+  },
+  "CL-033": {
+   "split": "test",
+   "category": "unanswerable",
+   "fingerprint": "75fb48896cab95e2"
+  },
+  "CL-034": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "9f763414a92ce343"
+  },
+  "CL-035": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "70284b691f7fbadc"
+  },
+  "CL-036": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "5d6bbe3c6bd9d5bb"
+  },
+  "CL-037": {
+   "split": "test",
+   "category": "unanswerable",
+   "fingerprint": "37d6beefb3f88ff1"
+  },
+  "CL-038": {
+   "split": "dev",
+   "category": "adversarial",
+   "fingerprint": "d6c8ce941a71b5f0"
+  },
+  "CL-039": {
+   "split": "test",
+   "category": "adversarial",
+   "fingerprint": "5687c43729f0d515"
+  },
+  "TM-001": {
+   "split": "test",
+   "category": "single_fact",
+   "fingerprint": "f90d53d1cf4fb557"
+  },
+  "TM-002": {
+   "split": "dev",
+   "category": "single_fact",
+   "fingerprint": "cd0b643b58ba221e"
+  },
+  "TM-003": {
+   "split": "dev",
+   "category": "procedure",
+   "fingerprint": "58f3b8b33920b7e7"
+  },
+  "TM-004": {
+   "split": "dev",
+   "category": "table_numeric",
+   "fingerprint": "ad6527a58476003d"
+  },
+  "TM-005": {
+   "split": "dev",
+   "category": "multi_section",
+   "fingerprint": "371116f892990321"
+  },
+  "TM-006": {
+   "split": "dev",
+   "category": "multi_doc",
+   "fingerprint": "9d520cf3f87cf149"
+  },
+  "TM-007": {
+   "split": "dev",
+   "category": "cross_lingual",
+   "fingerprint": "3eed0a387f31b970"
+  },
+  "TM-008": {
+   "split": "dev",
+   "category": "version_conflict",
+   "fingerprint": "66140cddcf178151"
+  },
+  "TM-009": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "e59a27be6ddaa0ae"
+  },
+  "TM-010": {
+   "split": "test",
+   "category": "unanswerable",
+   "fingerprint": "2760d692b72a225d"
+  },
+  "TM-011": {
+   "split": "dev",
+   "category": "unanswerable",
+   "fingerprint": "11f0f09b9b619c81"
+  },
+  "TM-012": {
+   "split": "test",
+   "category": "unanswerable",
+   "fingerprint": "f776ed4c238f7e2e"
+  },
+  "TM-013": {
+   "split": "dev",
+   "category": "adversarial",
+   "fingerprint": "97e59dc7adf6b6af"
+  }
+ }
+}

@@ -153,6 +153,9 @@ def main(argv=None) -> int:
     (out_dir / "config.yaml").write_text(yaml.safe_dump(cfg, allow_unicode=True, sort_keys=False), encoding="utf-8")
     meta = {"run_id": run_id, "split": split, "n": len(qs), "git_commit": git_commit(), "testset_sha256": hashlib.sha256(ts_path.read_bytes()).hexdigest(),
             "python": sys.version.split()[0]}
+    lock = ts_path.parent / "splits.lock.json"
+    if lock.exists():
+        meta["split_lock_sha256"] = hashlib.sha256(lock.read_bytes()).hexdigest()
     (out_dir / "meta.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")
     if split in {"test", "all"}:
         with open(ROOT / cfg.get("out_dir", "eval/runs") / "test_runs.log", "a", encoding="utf-8") as f:

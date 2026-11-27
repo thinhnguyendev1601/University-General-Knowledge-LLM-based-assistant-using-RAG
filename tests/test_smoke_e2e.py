@@ -96,6 +96,30 @@ def test_full_flow(tmp_path):
     after = {json.loads(l)["id"]: json.loads(l)["split"] for l in out.read_text(encoding="utf-8").splitlines()}
     assert before == after
 
+    # freeze: the lock decides splits, new questions go to dev, frozen ones can't be deleted
+    args = ["--csv", str(ann), "--out", str(out), "--manifest", str(manifest), "--processed", str(proc)]
+    assert testset.main(["freeze", "--testset", str(out)]) == 0
+    assert testset.main(["freeze", "--testset", str(out)]) == 1  # never overwrites a lock
+    ann2 = tmp_path / "annotations2.csv"
+    extra = dict(id="TM-007", author="TM", question="Who painted the Mona Lisa?", lang="en", category="unanswerable",
+                 answerable="FALSE", unanswerable_type="out_of_domain")
+    with open(ann2, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=hdr)
+        w.writeheader()
+        for r in rows + [extra]:
+            w.writerow(r)
+    args2 = ["--csv", str(ann2), "--out", str(out), "--manifest", str(manifest), "--processed", str(proc)]
+    assert testset.main(["build", *args2, "--dev-frac", "0.0"]) == 0
+    frozen = {json.loads(l)["id"]: json.loads(l)["split"] for l in out.read_text(encoding="utf-8").splitlines()}
+    assert {k: v for k, v in frozen.items() if k != "TM-007"} == before and frozen["TM-007"] == "dev"
+    with open(ann2, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=hdr)
+        w.writeheader()
+        for r in rows[1:]:
+            w.writerow(r)
+    assert testset.main(["build", *args2]) == 1  # TM-001 deleted after the freeze
+    assert testset.main(["build", *args]) == 0
+
     from eval import run_eval
     def run(pipeline, kwargs, name):
         cfg = tmp_path / f"{name}.yaml"
