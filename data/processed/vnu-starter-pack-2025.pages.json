@@ -1,0 +1,28 @@
+{
+  "doc_id": "vnu-starter-pack-2025",
+  "parser": "pymupdf",
+  "n_pages": 12,
+  "page_starts": [
+    0,
+    130,
+    1277,
+    4299,
+    6387,
+    9626,
+    10737,
+    12872,
+    14431,
+    14862,
+    16594,
+    17720
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "16a0aa98fb784e941fcc9739a4995069991fc5a0ab7b7320347df35657e050ce",
+  "quality": {
+    "n_chars": 17720,
+    "chars_per_page": 1476.7,
+    "vi_diacritic_ratio": 0.0032,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.063
+  }
+}

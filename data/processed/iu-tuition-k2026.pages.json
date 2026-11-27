@@ -1,0 +1,21 @@
+{
+  "doc_id": "iu-tuition-k2026",
+  "parser": "pymupdf",
+  "n_pages": 5,
+  "page_starts": [
+    0,
+    1979,
+    3634,
+    5924,
+    8216
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "2e4a1b1575c16805b9991ce48a59033cb10dfb547c96ec30d1ed79c9e7dc9257",
+  "quality": {
+    "n_chars": 9300,
+    "chars_per_page": 1860.0,
+    "vi_diacritic_ratio": 0.279,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.154
+  }
+}

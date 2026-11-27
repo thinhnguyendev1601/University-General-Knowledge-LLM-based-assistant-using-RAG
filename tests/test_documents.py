@@ -18,6 +18,8 @@ from scripts.import_document_metadata import import_manifest
 from tests.test_auth import HEADERS, PASSWORD, account, login, register
 
 MANIFEST = ROOT / "data/manifest.csv"
+# row count of the real manifest - grows whenever the team adds a document
+N = sum(1 for _ in csv.DictReader(MANIFEST.open(encoding="utf-8-sig")))
 BASE = "/api/admin/documents"
 
 
@@ -57,10 +59,10 @@ def test_import_is_idempotent_and_preserves_every_legacy_field(account):
     _, engine, _ = account
     before = corpus_hashes()
     with Session(engine) as db, db.begin():
-        assert import_manifest(db, MANIFEST) == {"created": 21, "skipped": 0}
+        assert import_manifest(db, MANIFEST) == {"created": N, "skipped": 0}
     with Session(engine) as db, db.begin():
-        assert import_manifest(db, MANIFEST) == {"created": 0, "skipped": 21}
-    assert counts(engine) == (21, 21, 21)
+        assert import_manifest(db, MANIFEST) == {"created": 0, "skipped": N}
+    assert counts(engine) == (N, N, N)
     with MANIFEST.open(encoding="utf-8-sig", newline="") as source:
         rows = {row["doc_id"]: row for row in csv.DictReader(source)}
     with Session(engine) as db:
@@ -91,7 +93,7 @@ def test_all_document_routes_require_admin(catalog, role):
         for path in (BASE, target, target + "/versions"):
             assert outsider.get(path).status_code == expected
         assert outsider.patch(target, json={"title": "Unauthorized"}).status_code == expected
-        assert counts(engine) == (21, 21, 21)
+        assert counts(engine) == (N, N, N)
     finally:
         outsider.close()
 
@@ -99,12 +101,13 @@ def test_all_document_routes_require_admin(catalog, role):
 def test_list_filters_literal_search_pagination_and_version_contract(catalog):
     client, _, docs = catalog
     response = client.get(BASE, params={"limit": 5})
-    assert response.status_code == 200 and response.headers["X-Total-Count"] == "21"
+    assert response.status_code == 200 and response.headers["X-Total-Count"] == str(N)
     assert response.headers["Cache-Control"] == "no-store"
     assert response.json() == docs[:5]
     assert client.get(BASE, params={"limit": 5, "offset": 5}).json() == docs[5:10]
     assert client.get(BASE, params={"offset": 100}).json() == []
-    for role, total in (("indexed", 9), ("holdout", 6), ("excluded", 6)):
+    roles = [r["role"] for r in csv.DictReader(MANIFEST.open(encoding="utf-8-sig"))]
+    for role, total in ((r, roles.count(r)) for r in ("indexed", "holdout", "excluded")):
         result = client.get(BASE, params={"corpusRole": role})
         assert int(result.headers["X-Total-Count"]) == total
         assert all(doc["corpusRole"] == role and doc["ragManaged"] is False for doc in result.json())
@@ -147,9 +150,9 @@ def test_patch_updates_only_metadata_and_audits_with_actor(catalog):
     # No-op PATCH does not manufacture another audit/update timestamp.
     assert client.patch(target, json={"title": "Edited title"}).json() == edited
     with Session(engine) as db, db.begin():
-        assert import_manifest(db, MANIFEST) == {"created": 0, "skipped": 21}
+        assert import_manifest(db, MANIFEST) == {"created": 0, "skipped": N}
     assert client.get(target).json() == edited
-    assert counts(engine) == (21, 21, 22)
+    assert counts(engine) == (N, N, N + 1)
     assert corpus_hashes() == before
 
 
@@ -164,7 +167,7 @@ def test_patch_updates_only_metadata_and_audits_with_actor(catalog):
 def test_patch_validation_rejects_unapproved_fields(catalog, body):
     client, engine, docs = catalog
     assert client.patch(f"{BASE}/{docs[0]['id']}", json=body).status_code == 422
-    assert counts(engine) == (21, 21, 21)
+    assert counts(engine) == (N, N, N)
 
 
 @pytest.mark.parametrize("params", [
@@ -184,7 +187,7 @@ def test_patch_checks_csrf_and_origin(catalog):
         assert client.patch(target, json={"title": "Rejected"}, headers=headers).status_code == 403
     del client.headers["X-CSRF-Token"]
     assert client.patch(target, json={"title": "Rejected"}).status_code == 403
-    assert counts(engine) == (21, 21, 21)
+    assert counts(engine) == (N, N, N)
 
 
 def test_audit_failure_rolls_back_metadata(catalog):
@@ -200,7 +203,7 @@ def test_audit_failure_rolls_back_metadata(catalog):
     finally:
         event.remove(DocumentAudit, "before_insert", reject_audit)
     assert client.get(f"{BASE}/{docs[0]['id']}").json() == docs[0]
-    assert counts(engine) == (21, 21, 21)
+    assert counts(engine) == (N, N, N)
 
 
 @pytest.mark.parametrize("change", ["duplicate", "invalid_role", "empty_role", "bad_hash", "bad_url"])
@@ -231,7 +234,7 @@ def test_import_conflict_rolls_back_earlier_new_documents(catalog, tmp_path):
     write_manifest(path, rows)
     with pytest.raises(ValueError, match="Legacy metadata changed"), Session(engine) as db, db.begin():
         import_manifest(db, path)
-    assert counts(engine) == (21, 21, 21)
+    assert counts(engine) == (N, N, N)
 
 
 @pytest.mark.skipif(not os.getenv("AUTH_TEST_DATABASE_URL"), reason="PostgreSQL concurrent import")
@@ -244,6 +247,6 @@ def test_concurrent_import_does_not_duplicate_documents_or_audit(account):
 
     with ThreadPoolExecutor(max_workers=2) as workers:
         results = list(workers.map(lambda _: run(), range(2)))
-    assert sum(result["created"] for result in results) == 21
-    assert sum(result["skipped"] for result in results) == 21
-    assert counts(engine) == (21, 21, 21)
+    assert sum(result["created"] for result in results) == N
+    assert sum(result["skipped"] for result in results) == N
+    assert counts(engine) == (N, N, N)

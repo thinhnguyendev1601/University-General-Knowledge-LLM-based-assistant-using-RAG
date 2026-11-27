@@ -1,0 +1,41 @@
+{
+  "doc_id": "iu-acad-reg-2021",
+  "parser": "pymupdf",
+  "n_pages": 25,
+  "page_starts": [
+    0,
+    1856,
+    2242,
+    3608,
+    6453,
+    9708,
+    12500,
+    15486,
+    18639,
+    21404,
+    24242,
+    27498,
+    29424,
+    32312,
+    35571,
+    38504,
+    40475,
+    43174,
+    46438,
+    49177,
+    51725,
+    54562,
+    57564,
+    60575,
+    63322
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "16af9a9a821c604d7a5b8b272ed73a9fb7f92fd0fb072112d7bab2bd28645423",
+  "quality": {
+    "n_chars": 63795,
+    "chars_per_page": 2551.8,
+    "vi_diacritic_ratio": 0.0004,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.043
+  }
+}

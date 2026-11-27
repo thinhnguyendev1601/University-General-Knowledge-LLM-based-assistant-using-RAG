@@ -55,7 +55,7 @@ INSTITUTIONS: list[Institution] = [
                 abbrevs=("VNU-HCM", "VNUHCM", "ĐHQG-HCM", "ĐHQG TPHCM", "ĐHQG HCM"),
                 names=("Vietnam National University Ho Chi Minh City", "Đại học Quốc gia TP.HCM",
                        "Đại học Quốc gia Thành phố Hồ Chí Minh")),
-    Institution("vnu-hn", "Vietnam National University, Hanoi", "Đại học Quốc gia Hà Nội", ("vnu-starter",),
+    Institution("vnu-hn", "Vietnam National University, Hanoi", "Đại học Quốc gia Hà Nội", ("vnu-starter", "vnuhn-"),
                 abbrevs=("VNU-HN", "VNU Hanoi", "ĐHQGHN", "ĐHQG Hà Nội"),
                 names=("Vietnam National University Hanoi", "Đại học Quốc gia Hà Nội")),
     Institution("mit", "Massachusetts Institute of Technology", "Viện Công nghệ Massachusetts", ("mit-",),

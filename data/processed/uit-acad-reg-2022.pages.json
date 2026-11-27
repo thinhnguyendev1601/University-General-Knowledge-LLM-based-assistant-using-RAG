@@ -1,0 +1,43 @@
+{
+  "doc_id": "uit-acad-reg-2022",
+  "parser": "pymupdf",
+  "n_pages": 27,
+  "page_starts": [
+    0,
+    3061,
+    5538,
+    6314,
+    9054,
+    11780,
+    14313,
+    17005,
+    19933,
+    22830,
+    25652,
+    28319,
+    30577,
+    33138,
+    35545,
+    38166,
+    40814,
+    42957,
+    44819,
+    47802,
+    50484,
+    52534,
+    52976,
+    55537,
+    58030,
+    60511,
+    62602
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "7deebd64fe2aa0cb6120687f3e5335922f3db3b40f65c4c1f564e6364ba4b1d8",
+  "quality": {
+    "n_chars": 62913,
+    "chars_per_page": 2330.1,
+    "vi_diacritic_ratio": 0.2977,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.116
+  }
+}

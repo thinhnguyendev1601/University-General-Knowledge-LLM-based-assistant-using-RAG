@@ -1,3 +1,4 @@
+import csv
 from alembic import command
 from alembic.config import Config
 from contextlib import closing
@@ -132,7 +133,8 @@ def test_document_migration_roundtrip_preserves_accounts_and_provenance(tmp_path
         command.upgrade(config, "head")
         assert {"documents", "document_versions", "document_audit"} <= set(inspect(engine).get_table_names())
         with Session(engine) as db, db.begin():
-            assert import_manifest(db, ROOT / "data/manifest.csv")["created"] == 21
+            assert import_manifest(db, ROOT / "data/manifest.csv")["created"] == sum(
+            1 for _ in csv.DictReader((ROOT / "data/manifest.csv").open(encoding="utf-8-sig")))
             assert seed_demo_accounts(db, get_settings()) == 2
         # Exercise the handoff starting from migrated tables, not create_all().
         from fastapi.testclient import TestClient
@@ -153,7 +155,8 @@ def test_document_migration_roundtrip_preserves_accounts_and_provenance(tmp_path
                 assert auth.status_code == 200
                 client.headers["X-CSRF-Token"] = auth.json()["csrfToken"]
                 docs = client.get("/api/admin/documents")
-                assert docs.status_code == 200 and docs.headers["X-Total-Count"] == "21"
+                assert docs.status_code == 200 and docs.headers["X-Total-Count"] == str(
+                        sum(1 for _ in csv.DictReader((ROOT / "data/manifest.csv").open(encoding="utf-8-sig"))))
                 conversation = client.post("/api/chat/conversations", json={})
                 assert conversation.status_code == 201
                 conversation_id = conversation.json()["id"]

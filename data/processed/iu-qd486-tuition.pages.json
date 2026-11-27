@@ -1,0 +1,21 @@
+{
+  "doc_id": "iu-qd486-tuition",
+  "parser": "pymupdf",
+  "n_pages": 5,
+  "page_starts": [
+    0,
+    1842,
+    3653,
+    5434,
+    7278
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "34bcf6978eb455130bd27ff6b5686dc83d48d1f11a5fee0df083def2a6ff3867",
+  "quality": {
+    "n_chars": 8213,
+    "chars_per_page": 1642.6,
+    "vi_diacritic_ratio": 0.0,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.156
+  }
+}

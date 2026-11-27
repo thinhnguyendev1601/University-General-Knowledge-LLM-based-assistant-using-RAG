@@ -1,0 +1,729 @@
+School of Computer Science 1
+
+CS 1315. Introduction to Media Computation. 3 Credit Hours.SCHOOL OF COMPUTER Introduction to computation (algorithmic thinking, data structures,
+data transformation and processing, and programming) in a media
+and communication context. Credit not awarded for both CS 4452 andSCIENCE
+CS 1315.
+Computing is an increasingly important and central ﬁeld for any endeavor. CS 1315R. CS 1315 Recitation. 0 Credit Hours.
+The College represents the breadth and depth of all of Computing. Within Recitation for CS 1315.
+the College, the School of Computer Science is home to a group of
+faculty and researchers with breadth and strength in all aspects of the CS 1331. Introduction to Object Oriented Programming. 3 Credit Hours.
+computational process itself: Introduction to techniques and methods of object-oriented programming
+such an encapsulation, inheritance, and polymorphism. Emphasis on
+• Computer Architecture software development and individual programming skills.
+• Databases CS 1331R. CS 1331 Recitation. 0 Credit Hours.
+• Information Security Recitation for CS 1331.
+• Programming Languages and Compilers CS 1332. Data Structures and Algorithms for Applications. 3 Credit
+• Networks Hours.
+• Software Engineering Computer data structures and algorithms in the context of object-
+oriented programming. Focus on software development towards • Systems
+applications.
+• Theory
+CS 1332R. CS 1332 Recitation. 0 Credit Hours.
+The School of Computer Science mission is produce the people, tools, Recitation for CS 1332.
+and ideas to power computation into the future.
+CS 1371. Computing for Engineers. 3 Credit Hours.
+At the undergraduate level, The School of Computer Science is an integral Foundations of computing with an introduction to design and analysis of
+part of the College's BS in Computer Science as well as the College of algorithms and an introduction to design and construction of programs
+Computing threads afﬁliated with the Computer Engineering degree for engineering problem-solving.
+housed in the School of Electrical and Computer Engineering. At the CS 1371R. CS 1371 Recitation. 0 Credit Hours.
+graduate level School of Computer Science students can pursue Master's Recitation for CS 1371.
+and PhD degrees in Computer Science, Machine Learning, and as well as
+CS 1803. Special Topics. 3 Credit Hours.
+many others.
+Courses of timely interest to the profession, conducted by resident or
+Master’s Degrees visiting faculty.
+CS 1XXX. Computer Sci Elective. 1-21 Credit Hours.
+• Master of Science in Computer Science
+CS 2050. Introduction to Discrete Mathematics for Computer Science. 3 • Master of Science in Cybersecurity
+Credit Hours.
+• Master of Science in BioInformatics Proof methods, strategy, correctness of algorithms over discrete
+Doctoral Degrees structures.Number theoreticInductionprinciplesand recursion.and algorithms.ComplexityCountingand orderand ofcomputability.growth.
+• Doctor of Philosophy with a Major in Computer Science Credit not allowed for both CS 2050 and CS 2051.
+• Doctor of Philosophy with a Major in Algorithms, Combinatorics & CS 2050R. CS 2050 Recitation. 0 Credit Hours.
+Optimization Recitation for CS 2050.
+• Doctor of Philosophy with a Major in Bioengineering CS 2051. Honors - Induction to Discrete Mathematics for Computer
+• Doctor of Philosophy with a Major in BioInformatics Science. 3 Credit Hours.
+• Doctor of Philosophy with a Major in Machine Learning Proof methods, strategy, correctness of algorithms over discrete
+structures. Induction and recursion. Complexity and order of growth.
+CS 1100. Pathways in Computing. 1 Credit Hour. Number theoretic principles and algorithms. Counting and computability.
+Small group discussions with ﬁrst year students are led by one or more Credit not allowed for both CS 2051 and CS 2050.
+faculty members and include a variety of foundational, motivational, and
+CS 2110. Computer Organization and Programming. 4 Credit Hours.topical subjects for computationalist.
+An introduction to basic computer hardware, machine language,
+CS 1171. Introductory Computing in MATLAB. 1 Credit Hour. assembly language, and C programming.
+For students with a solid introductory computing background needing to
+CS 2200. Computer Systems and Networks. 4 Credit Hours.demonstrate proﬁciency in the MATLAB language.
+A broad exposure to computer system structure and networking including
+CS 1301. Introduction to Computing. 3 Credit Hours. software abstractions in operating systems for orchestrating the usage
+Introduction to computing principles and programming practices with an of the computing resources.
+emphasis on the design, construction and implementation of problem
+CS 2261. Media Device Architectures. 4 Credit Hours.solutions use of software tools.
+Controlling the interface between hardware and software in media
+CS 1301R. Introduction to Computing for Computer Science Recitation. 0 devices. Machine-level programming (e.g., in C) to create graphics,
+Credit Hours. generate sound, and support user interaction.
+Recitation for CS 1301.
+
+School of Computer Science 1
+
+2 School of Computer Science
+
+CS 2316. Data Manipulation for Science and Industry. 3 Credit Hours. CS 3237. Human Dimension of Cybersecurity: People, Organizations,
+Reading, manipulating, and exporting data for engineering, business, Societies. 3 Credit Hours.
+and scientiﬁc applications. Covers GUI's, File I/O, basic SQL, and web This course will illuminate the human dimension of cybersecurity, and
+scraping. Emphasis on software development. explore the attitudes, behaviors and perceptions associated with different
+stakeholders in cybersecurity.CS 2316R. CS 2316 Recitation. 0 Credit Hours.
+Recitation for CS 2316. CS 3240. Languages and Computation. 3 Credit Hours.
+Interpreters as abstract machines and the tools used to constructCS 2340. Objects and Design. 3 Credit Hours.
+them, such as scanners and parsers. An introduction to models ofObject-oriented programming methods for dealing with large programs.
+computation as embodied by different programming languages. Limits ofFocus on quality processes, effective debugging techniques, and testing
+and relationships between these models.to assure a quality product.
+CS 3251. Computer Networking I. 3 Credit Hours.CS 2698. Undergraduate Research Assistantship. 1-12 Credit Hours.
+Introduction to problems in computer networking, including errorIndependent research conducted under the guidance of a faculty
+recovery, medium access, routing, flow control, and transport.member.
+Emphasis on current best practice. Includes programming of networked
+CS 2699. Undergraduate Research. 1-12 Credit Hours. applications.
+Independent research conducted under the guidance of a faculty
+CS 3300. Introduction to Software Engineering. 3 Credit Hours.member.
+Team-based project class to introduce and apply software engineering
+CS 2701. Startup Lab: Introduction to Technology Ventures. 3 Credit principles and practices.
+Hours.
+CS 3311. Part 1 of a 2 semester project design and implementationElements of technology venture creation including opportunity
+sequence conjoined with Tech Communications. 1 Credit Hour.identiﬁcation and validation, ideation, customer discovery, markey
+Part 1 of a 2 semester project design and implementation sequenceanalysis, minimum viable product development, business models,
+conjoined with Technical Communications. Prepare requirements, designintellectual property, and capital raises. Cross-listed with COE 2701.
+and project plans. Develop a basic prototype of the desired system.
+CS 2740. Foundations of Mathematics and Computing. 3 Credit Hours. Project is completed in CS 3312-Project Implementation. Credit will not
+This course introduces the essential mathematical concepts and be awared for CS 3311 and CS 4911.
+computational techniques that form the basis of modern computing.
+CS 3312. Project Implementation. 2 Credit Hours.
+CS 2801. Special Topics. 1 Credit Hour. The second part of a 2 semester project design and implementation
+Courses of timely interest to the profession, conducted by resident or sequence conjoined with Technical Communications. Implement a
+visiting faculty. project designed in CS 3311. Credit will not be awarded for CS 3312 and
+CS 2802. Special Topics. 2 Credit Hours. CS 4911.
+Courses of timely interest to the profession, conducted by resident or CS 3451. Computer Graphics. 3 Credit Hours.
+visiting faculty. Geometric constuctions; transformations; perception; reflection models;
+CS 2803. Special Topics. 3 Credit Hours. photorealistic; non-photorealistic, and image-based rendering; rendering
+Courses of timely interest to the profession, conducted by resident or software and API's; triangle-mesh processing; graphic acceleration; uservisiting faculty. interaction, design and animation.
+CS 2XXX. Computer Sci Elective. 1-21 Credit Hours. CS 3510. Design and Analysis of Algorithms. 3 Credit Hours.
+Basic techniques of design and analysis of efﬁcient algorithms forCS 3001. Computing, Society, and Professionalism. 3 Credit Hours.
+standard computational problems. NP-Completeness. Credit not allowedExamines the role and impact of information and communication
+for both CS 3510 and CS 3511.technology in society, with emphasis on ethical, professional, and public
+policy issues. CS 3511. Design and Analysis of Algorithms, Honors. 3 Credit Hours.
+Techniques of design and analysis of efﬁcient algorithms for standardCS 3101. Computer Science Ventures. 3 Credit Hours.
+computational problems. NP-Completeness Project. Credit not allowedStudents will learn how computer-science-based ventures are developed.
+for both CS 3511 and CS 3510.The course is project-based. Students propose, analylze, pitch, design,
+implement, package and market web-2.0 and virtual-world-based CS 3600. Introduction to Artiﬁcial Intelligence. 3 Credit Hours.
+products and services. An introduction to artiﬁcial intelligence and machine learning. Topics
+include intelligent system design methodologies, search and problemCS 3210. Design of Operating Systems. 3 Credit Hours.
+solving, supervised and reinforced learning.Operating systems concepts, including multi-threading, scheduling,
+synchronization, communication, and access control. Projects will cover CS 3630. Introduction to Perception and Robotics. 3 Credit Hours.
+design and implementation of several operating systems components. Covers fundamental problems and leading solutions for computer and
+robot perception and action from the point of view of autonomous robotCS 3220. Computer Structures: Hardware/Software Codesign of a
+navigation.Processor. 3 Credit Hours.
+Principles in pipelined processor design, with emphasis on the need for a CS 3651. Prototyping Intelligent Devices. 4 Credit Hours.
+close interaction between code generation and architecture. Hands-on course teaching the fundamentals of electronics of electrical
+and mechanical prototyping.CS 3235. Introduction to Information Security. 3 Credit Hours.
+Terms/concepts for threats; controls; problem deﬁnition; comprehensive
+information security model; security for operating systems, databases,
+network/distributed systems; administering security.
+
+2 School of Computer Science
+
+School of Computer Science 3
+
+CS 3743. Analysis of Emerging Technologies. 3 Credit Hours. CS 4117. Introduction to Malware Reverse Engineering. 4 Credit Hours.
+Analysis of emerging technologies and their impacts for ﬁrm practice, This course exposes students to an immersive, hands-on experience in
+market practice, policy, and society. Credit not allowed for both CS 3743 the dissection and analysis of the code, structure, and functionality of
+and MGT 3743 or ME 3743. malicious software.
+CS 3744. Managing Product, Service & Technology Development. 3 Credit CS 4210. Advanced Operating Systems. 3 Credit Hours.
+Hours. Operating system abstractions and their implementations, multi-
+Analysis of the managerial challenges of the product development threading, efﬁcient inter-address communication, high-level
+process. synchronization, introduction to multi-processor and distributed
+operating systems, real-time systems. Credit is not awarded for bothCS 3750. Human Computer Interface Design and Evaluation. 3 Credit
+CS 4210 and CS 6210.Hours.
+Human computer interface is considered in terms of user-system CS 4220. Programming Embedded Systems. 3 Credit Hours.
+compatibility. Concepts in human factors and interface design are Design principles, programming techniques, and case studies of
+covered in relation to capabilities of both humans and computers. embedded real-time systems. Interface techniques and devices.
+Crosslisted with PSYC 3750. Representations and reasoning about physical processes.Credit not
+awarded for both CS 4220 and CS 6235.CS 3751. Introduction to User Interface Design. 3 Credit Hours.
+Describes the characteristics of interaction between humans and CS 4235. Introduction to Information Security. 3 Credit Hours.
+computers and demonstrates techniques for the design and evaluation of Terms/concepts, threats, controls; problem deﬁnition; comprehensive
+user interfaces and computational systems. information security model; security for operating systems, databases,
+network/distributed systems; administering security; legal/ethical/policyCS 3790. Introduction to Cognitive Science. 3 Credit Hours.
+issues. Credit not allowed for both CS 4235 and CS 6035.Multidisciplinary perspectives on cognitive science. Interdisciplinary
+approaches to issues in cognition, including memory, language, problem CS 4238. Computer Systems Security. 3 Credit Hours.
+solving, learning, perception, and action. Crosslisted with PST, PSYC, and Trusted computing base, hardware support for protection and
+ISYE 3790. virtualization, authentication, access control and authorization,
+discretionary and mandatory security policies, secure kernel design,CS 3801. Special Topics. 1 Credit Hour.
+and secure databases. Students cannot receive credit for CS 4238 andCourses of timely interest to the profession, conducted by resident or
+CS 6238.visiting faculty.
+CS 4239. Enterprise Cybersecurity Management. 3 Credit Hours.CS 3803. Special Topics. 3 Credit Hours.
+The duties and concerns of an enterprise Chief Information SecurityCourses of timely interest to the profession, conducted by resident or
+Ofﬁcer including strategy, cybersecurity operations, risk management,visiting faculty.
+and governance.
+CS 3873. Special Topics. 3 Credit Hours.
+CS 4240. Compilers, Interpreters, and Program Analyzers. 3 Credit Hours.Special Topics in Computer Science.
+Study of techniques for the design and implementation of compilers,
+CS 3XXX. Computer Sci. 1-21 Credit Hours. interpreters, and program analyzers, with consideration of the particular
+CS 4001. Computing, Society, and Professionalism. 3 Credit Hours. characteristics of widely used programming languages.
+Examines the role and impact of information and communication CS 4243. Cyber Warfare. 3 Credit Hours.
+technology in society, with emphasis on ethical, professional, and public This course provides students with a framework for understanding cyber
+policy issues. Credit not allowed for both CS 4001 and 4002. warfare from a technological and political standpoint.
+CS 4002. Robots and Society. 3 Credit Hours. CS 4251. Computer Networking II. 3 Credit Hours.
+Examines the role and impact of robotics, distributed sensing and Principles of computer networks, including medium access, ARQ
+actuation, ubiquitous computing and related technology in society, protocols, routing, congestion avoidance, and control. Emphasis on
+emphasizing ethical, professional and public policy issues. Credit not design options and tradeoffs. Includes signiﬁcant network application
+allowed for both CS 4001 and 4002. programming.
+CS 4003. AI, Ethics, and Society. 3 Credit Hours. CS 4261. Mobile Applications and Services for Converged Networks. 3
+This course covers various Artiﬁcial Intelligence and bias mitigation Credit Hours.
+techniques that can be used to counterbalance the potential misuse and This course provides an introduction to mobile applications and services
+abuse of learning from data. with an emphasis on voice and data service integration in modern
+CS 4010. Introduction to Computer Law. 3 Credit Hours. commercial networks.
+Provides an introduction to copyrights, patents, trade secrets, CS 4262. Network Security. 3 Credit Hours.
+trademarks, and commercial law pertaining to computer software and Fundamental concepts of network information security, including applied
+hardware. cryptography, secure access methods, and vulnerabilities in network
+CS 4057. Business Process Analysis and Design. 3 Credit Hours. protocols and network applications. Students cannot receive credit for
+Business processes are the mechanisms by which work is organized CS 4262 and CS 6262.
+and performed. This course covers the analysis of business technology. CS 4263. Psychology of Cybersecurity. 3 Credit Hours.
+Credit will not be awarded for both CS 4057 and MGT 4057. This course will explore psychological processes relevant to
+cybersecurity. Students will gain an appreciation for psychological
+influence factors inherent in the current cyberspace environment.
+
+School of Computer Science 3
+
+4 School of Computer Science
+
+CS 4265. Technical Introduction to Blockchain and Cryptocurrencies. 3 CS 4460. Introduction to Information Visualization. 3 Credit Hours.
+Credit Hours. Introduction to principles and techniques of information visualization,
+Undergraduate Introduction to Blockchain and cryptocurrencies, building the presentation of primarily abstract data to help people understand,
+on formal crypto and distributed systems. Cover fundamental and analyze and make sense of data. Students cannot receive credit for both
+practical aspects. Includes programming projects and a report. CS 4460 and CS 6730.
+CS 4267. Critical Infrastructures Security and Resilience. 3 Credit Hours. CS 4460R. CS 4460 Recitation. 0 Credit Hours.
+Critical infrastructures are large cyber-physical networks essential to This recitation supports the information visualization (CS 4460) course.
+the well-being of the societies they serve. We study their resilience and Sessions will focus on introducing students to technical work with
+security against a range of disruptions. visualization programming languages and grammars important to the
+course.CS 4271. Cybersecurity of Autonomous Vehicles. 3 Credit Hours.
+The course covers introductory topics in the security and privacy of CS 4462. Animal-Centered Computing. 3 Credit Hours.
+cyber-physical systems especially unmanned aerial vehicles (UAVs) or Explores current research, techniques, and methods in computing as
+drones. The goal is to expose students to fundamental security primitives applied to animals, both domestic and wild. Covers technology for
+speciﬁc to cyber-physical systems. understanding animal cognition and behavior, animal communication,
+animal welfare and enrichment, and conservation, as well as ethics ofCS 4290. Advanced Computer Organization. 3 Credit Hours.
+computing for animals.Topics concerning the hardware design of computer systems. Advanced
+techniques in high-performance pipelined central processing units. CS 4464. Computational Journalism. 3 Credit Hours.
+Memory and I/O systems. Parallel processors including shared-memory A study of computational and technological advancements in journalism
+multiprocessors and cluster computers. Credit is not allowed for both with emphasis on technologies for developing new tools and their
+CS 4290 and any of the following courses: CS 6290, ECE 4100, ECE 6100. potential impact on news and information. Credit not allowed for both
+CS 4464 and CS 6465.CS 4365. Introduction to Enterprise Computing. 3 Credit Hours.
+A survey of basic software tools and techniques used in mission-critical CS 4470. Introduction to User Interface Software. 3 Credit Hours.
+systems and applications, combined with in-depth study of fundamental Concepts, techniques, structures, and strategies for implementation of
+principles underlying enterprise computing. Credit not allowed for both interactive software. Credit not awarded for both CS 4470 and CS 6456.
+4365 and CS 6365. CS 4472. Design of Online Communities. 3 Credit Hours.
+CS 4392. Programming Languages. 3 Credit Hours. Introduction to the design of online communities. Students study an
+Fundamentals of programming language design and theory. Topics existing community in depth. Credit not allowed for both CS 4472 and
+include formal semantics and type systems for imperative, functional, CS 6470.
+and parallel languages; lambda calculus and its variants; the Curry- CS 4475. Computational Photography. 3 Credit Hours.
+Howard Correspondence; techniques for proving language properties and An introductory course on the scientiﬁc, technical, perceptual, and
+verifying program speciﬁcations. aesthetic principles of pictures. Emphasis is on the techniques of image
+CS 4400. Introduction to Database Systems. 3 Credit Hours. formation, analysis, merging, modiﬁcation and their use for depiction of
+Comprehensive coverage of mainstream database concepts such as the reality on a 2D medium of photographs.
+entity-relationship model, relational databases, query languages, and CS 4476. Introduction to Computer Vision. 3 Credit Hours.
+database design methodology. Includes a project. Credit not allowed for Introduction to computer vision including fundamentals of image
+both CS 4400 and CS 6402. formation, camera imaging geometry, feature detection and matching,
+CS 4420. Database System Implementation. 3 Credit Hours. stereo, motion estimation and tracking, image classiﬁcation and scene
+Study of fundamental software components/algorithms of a database understanding. Credit will not be awarded for both CS 4476 and CS 4495
+system, including the ﬁle manager, query engine, lock manager, and or CS 6476.
+recovery manager. Includes a project component. Credit not allowed for CS 4488. Procedural Content Generation. 3 Credit Hours.
+both CS 4420 and CS 6422. Students will learn algorithmic techniques for creating geometric models
+CS 4423. Advanced Database System Implementation. 3 Credit Hours. and images that can be used for games, feature ﬁlms or virtual reality.
+Study of advanced topics in implementing a database system, including CS 4495. Computer Vision. 3 Credit Hours.
+the query optimizer, concurrency control and recovery protocols. Includes An introduction to computer vision and machine perception. An intensive
+a project component. study of the process of generating a symbolic description of the scene by
+CS 4440. Emerging Database Technologies and Applications. 3 Credit interpretation of images(s).
+Hours. CS 4496. Computer Animation. 3 Credit Hours.
+The course will cover current developments including distributed, object- Motion techniques for computer animation and interactive games
+oriented, temporal-spatial, Web-based, mobile, and active database (keyframing, procedural methods, motion capture, and simulation) and
+technologies, and data warehousing and mining applications. principles for storytelling, composition, lighting, and interactivity.
+CS 4455. Video Game Design and Programming. 3 Credit Hours. CS 4497. Computational Aesthetics. 3 Credit Hours.
+Techniques for electronic game design and programming, including Aesthetics plays a key role in society and economy. Students will invent
+graphics game engines, motion generation, behavioral control for and test beautiﬁcation algorithms for colors, music, and animations and
+autonomous characters, interaction structure, social and interface issues more.
+of multi-user play, and the business aspects of game development. Credit
+not allowed for both CS 4455 and CS 6457.
+
+4 School of Computer Science
+
+School of Computer Science 5
+
+CS 4510. Automata and Complexity Theory. 3 Credit Hours. CS 4665. Educational Technology: Design and Evaluation. 3 Credit Hours.
+Computational machine models and their language classes. Intensive project class in which students design, implement, and
+Undecidability. Resource-bounded computations. Central complexity- evaluate a piece of educational technology, applying the theory learned in
+theoretic concepts such as complexity classes, reducibility and Introduction to Educational Technology.
+completeness. CS 4670. Computer-Supported Collaborative Learning. 3 Credit Hours.
+CS 4540. Advanced Algorithms. 3 Credit Hours. Research and practice in computer-supported collaborative learning.
+Advanced techniques for designing and analyzing efﬁcient algorithms Review of existing systems and research, as well as evaluation and
+for combinatorial, algebraic, and number theoretic problems. Credit not design methods.
+allowed for both CS 4540 and CS 6505/6515/CSE 6140/CX 4140. CS 4675. Internet Computing Systems, Services and Applications. 3
+CS 4590. Principles and Applications of Computer Audio. 3 Credit Hours. Credit Hours.
+A well-rounded exploration of digital audio and its importance in Focusing on fundamental issues, concepts, techniques, and technical
+current research and applications. Exposes students to the principles, challenges that are critical for designing and developing Internet
+technology, and current research of computer audio. systems, services and applications. Credit not allowed for both CS 4675
+and CS 6675.CS 4605. Mobile and Ubiquitous Computing. 3 Credit Hours.
+Investigates the infrastructure required to develop mobile and ubiquitous CS 4690. Empirical Methods for User Interface Design and Evaluation. 3
+computing applications and establishes major research themes and Credit Hours.
+experimental practices.Credit not awarded for both CS 4605 and CS 7470. Introduction to empirical methods for gathering requirements and
+evaluating the end-user and usability of software systems.CS 4615. Knowledge-Based Modeling and Design. 3 Credit Hours.
+Information-processing theories of modeling and design; topics include CS 4698. Undergraduate Research Assistantship. 1-12 Credit Hours.
+design decision-making, problem-solving and learning, and knowledge- Independent research conducted under the guidance of a faculty
+based modeling and design. member.
+CS 4625. Intelligent and Interactive Systems. 3 Credit Hours. CS 4699. Undergraduate Research. 1-12 Credit Hours.
+Explores how human-computer interaction and machine learning can Independent research conducted under the guidance of a faculty
+interact to create personalized information environments. Emphasis on member.
+current research efforts from both ﬁelds. CS 4711. Health Sensing & Interventions. 3 Credit Hours.
+CS 4635. Knowledge-Based Artiﬁcial Intelligence. 3 Credit Hours. Through understanding the principles physiology, medical devices and
+Structured knowledge representation; knowledge-based methods of health technologies, we experiment with and design precision health
+reasoning and learning; problem-solving, modeling and design. sensing and feedback hardware and software.
+CS 4641. Machine Learning. 3 Credit Hours. CS 4723. Inter Capstone Design. 3 Credit Hours.
+Machine learning techniques and applications. Topics include Entrepreneurial Junior Design. Teams comprised of CS, ECE, and ME
+foundational issues; inductive, analytical, numerical, and theoretical students will design and build prototypes of their invention ideas and
+approaches; and real-world applications. Credit not awarded for both explore market ﬁt.
+CS 4641 and CS 7641/CSE 6740/ISYE 6740/ECE 4252. CS 4725. Information Security Strategies and Policies. 3 Credit Hours.
+CS 4644. Deep Learning. 3 Credit Hours. Information security vulnerabilities and risks; legal, cost, privacy, and
+This course will cover the fundamental underpinnings and practice technology constraints; derivation of strategies; technical and procedural
+of deep learning, including neural network architectures, optimization means of achieving desired results. Credit will not be awarded for both
+algorithms, and applications to perception and Artiﬁcial Intelligence. CS 4725 and CS 6725 or MGT 4725 or MGT 6725 or PUBP 4725.
+CS 4646. Machine Learning for Trading. 3 Credit Hours. CS 4726. Privacy, Technology, Policy, and Law. 3 Credit Hours.
+This course introduces students to the real world challenges of This course takes a multi-disciplinary approach to privacy, a topic of great
+implementing machine learning based strategies including the interest in the technology, policy, ethics, law, and business realms. Credit
+algorithmic steps from information gathering to market orders.Credit not will not be awarded for both CS 4726 and MGT 4726 or MGT 6726 or
+awarded for both CS 4646 and CS 7646. CS 6726.
+CS 4649. Robot Intelli Planning. 3 Credit Hours. CS 4731. Game AI. 3 Credit Hours.
+We investigate algorithms for robots and complex systems that Examines the expressive possibilities of artiﬁcial intelligence techniques
+make intelligent decisions. Emphasis on the theoretical and empirical in computer games. Students learn AI programming techniques, and how
+properties of classical, geometric, stochastic/dynamic planning. they strongly interface with game design.
+CS 4650. Natural Language Understanding. 3 Credit Hours. CS 4741. Integrative Management Development-Project Preparation. 3
+Methodologies for designing systems that comprehend natural language. Credit Hours.
+Topics include lexical analysis, parsing, interpretation of sentences, Individual and group-based experiential learning activities to develop
+semantic representation, organization of knowledge, and inference integrated human system management skills that prepare students for
+mechanisms. Credit not allowed for both CS 4650 and CS 7650. more successful capstone collaboration and learning. Credit not allowed
+for both CS 4741 and MGT 4741 or ME 4741.CS 4660. Introduction to Educational Technology. 3 Credit Hours.
+Introduction to the theory and practice of educational technology. Covers CS 4742. Integrated Computing and Management Capstone Project. 4
+learning theory applicable to educational technology, explains major Credit Hours.
+research ﬁndings. Credit not awarded for both CS 4660 and CS 6460. Project-based course for students in Computing and Management minor
+to work in interdisciplinary teams on projects provided by corporate
+afﬁliates. Credit not allowed for both CS 4742 and MGT 4742 or ME 4742.
+
+School of Computer Science 5
+
+6 School of Computer Science
+
+CS 4745. Information and Communication Technologies and Global CS 6210. Advanced Operating Systems. 3 Credit Hours.
+Development. 3 Credit Hours. Introduction to graduate-level topics in operating systems using research
+Focus on technology design, adoption, and use as seen through the lens papers, textbook excerpts, and projects. Provides students thorough
+of global development. comprehension of distributed and parallel computer systems. Credit is
+not awarded for both CS 4210 and CS 6210.CS 4770. Mixed Reality Experience Design. 3 Credit Hours.
+Focuses on informal design, integration of media theory, HCI and CS 6211. System Design for Cloud Computing. 3 Credit Hours.
+technology issues. Signiﬁcant group design projects. Credit not awarded Through in-depth presentations and hands-on projects for each layer of
+for both CS 4770 and LMC 4733/6340/CS 6770. the full stack of cloud technologies, learners acquire the systems design
+skills for cloud computing.CS 4795. GPU Programming for Video Games. 3 Credit Hours.
+3-D graphics pipelines. Physically-based rendering. Game engine CS 6220. Big Data Systems and Analytics. 3 Credit Hours.
+architectures. GPU architectures. Graphics APIs. Vertex and pixel shader This course will cover the concepts, techniques, algorithms, and systems
+programming. Post-processing effects. Deferred rendering. of big data systems and data analytics, with strong emphasis on big data
+processing systems, fundamental models and optimizations for dataCS 4801. Special Topics. 1 Credit Hour.
+analytics and machine learning, which are widely deployed in real worldCourses of timely interest to the profession, conducted by resident or
+big data analytics and applications.visiting faculty.
+CS 6222. Machine Learning Systems. 3 Credit Hours.CS 4803. Special Topics. 3 Credit Hours.
+Courses of timely interest to the profession, conducted by resident or CS 6235. Real-Time System Concepts and Implementation. 3 Credit
+visiting faculty. Hours.
+Principles of real-time systems, as occurring in robotics andCS 4816. Special Topics. 6 Credit Hours.
+manufacturing, interactive, and multimedia applications. Reviews andSpecial Topics.
+uses real-time operating systems.Credit not awarded for both CS 6235
+CS 4854. Special Topics. 4 Credit Hours. and CS 4220.
+CS 4863. Special Topics. 3 Credit Hours. CS 6238. Secure Computer Systems. 3 Credit Hours.
+Special Topics. Design principles of secure systems, authentication, access control and
+CS 4873. Special Topics. 3 Credit Hours. authorization, discretionary and mandatory security policies, secure
+kernel design, and secure databases.CS 4883. Special Topics. 3 Credit Hours.
+CS 6239. Enterprise Cybersecurity Management. 3 Credit Hours.CS 4893. Special Topics. 3 Credit Hours.
+The duties and concerns of an enterprise Chief Information SecuritySpecial Topics for CS (lecture + lab).
+Ofﬁcer including strategy, cybersecurity operations, risk management,
+CS 4901. Special Problems. 1-21 Credit Hours. and governance.
+An investigation of signiﬁcant areas of information in computer science.
+CS 6241. Design and Implementation of Compilers. 3 Credit Hours.Guided study and research.
+Design and implementation of modern compilers, focusing upon
+CS 4902. Special Problems. 1-21 Credit Hours. optimization and code generation.
+An investigation of signiﬁcant areas of information and computer
+CS 6245. Compiling for Parallelism. 3 Credit Hours.science. Guided study and research.
+Design and implementation of compilers for parallel and distributed
+CS 4903. Special Problems. 1-21 Credit Hours. computers, focusing upon optimization and code generation.
+An investigation of signiﬁcant areas of information and computer
+CS 6250. Computer Networks. 3 Credit Hours.science. Guided study and research.
+Principles and practice of computer networks, including signaling and
+CS 4980. Research Capstone Project. 1-21 Credit Hours. framing, error control, medium access, routing, congestion control, end-
+CS 4XXX. Computer Sci Elective. 1-21 Credit Hours. to-end transport, and network APIs.
+CS 6035. Introduction to Information Security. 3 Credit Hours. CS 6260. Applied Cryptography. 3 Credit Hours.
+A broad spectrum of information security: threats, basic cryptography, Cryptographic algorithms, cryptanalysis, symmetric cryptography,
+software vulnerabilities, programming for malice, operating system public key cryptography, DES, AES, RSA, hash and MAC functions, digital
+protections, network security, privacy, data mining, computer crime. signatures, pseudo-random generators, cryptographic protocols, SSL//
+TLS, SET. Credit not allowed for both CS 6260 and ECE 6280.
+CS 6150. Computing For Good. 3 Credit Hours.
+Exploring challenges faced by underserved populations and developing CS 6261. Security Operations and Incident Response. 3 Credit Hours.
+countries from a computing perspective. The course covers the principles and technologies utilized in and
+the processes followed in responding to cybersecurity incidents and
+CS 6200. Graduate Introduction to Operating Systems. 3 Credit Hours. crises. The course utilizes real-life case studies to develop how these
+This course teaches operating system abstractions, mechanisms, technologies and processes are applied within the cybersecurity industry.
+and their implementations, including for concurrency (threads) and
+synchronization, resource management (CPU, memory, I/O), and CS 6262. Network Security. 3 Credit Hours.
+distributed services. Design principles of secure network protocols and systems,
+authentication, integrity, conﬁdentiality, privacy, information hiding, digital
+watermarking, access control, ﬁrewall, intrusion detection, and case
+studies.
+
+6 School of Computer Science
+
+School of Computer Science 7
+
+CS 6263. Intro to Cyber-Physical Systems Security. 3 Credit Hours. CS 6310. Software Architecture and Design. 3 Credit Hours.
+This course provides an introduction to security issues relating to various Principles and concepts involved in the design and analysis of large
+cyber-physical systems including industrial control systems and those software systems.
+considered critical infrastructure systems. CS 6340. Advanced Topics in Software Analysis and Testing. 3 Credit
+CS 6264. Information Security Lab: System and Network Defenses. 3 Hours.
+Credit Hours. Fundamental prinicples and advanced techniques for static and dynamic
+This course will help students develop both in-depth knowledge and program analysis and software testing. Software reliability, resilience, and
+hands-on skills in a number of important cybersecurity areas, including trustworthiness.
+software security, malware and threat analysis, end-point security, CS 6365. Introduction to Enterprise Computing. 3 Credit Hours.
+network security, web security, mobile security, and machine learning Survey of basic software concepts and techniques used in missionbased security analytics. critical systems and applications, combined with in-depth study of
+CS 6265. Information Security Lab: Binary Exploitation. 3 Credit Hours. fundamental principles underlying enterprise computing. Credit not
+This course covers advanced techniques for writing exploits, taught allowed for both CS 6365 and CS 4365.
+through an intense, hands-on security laboratory, following a cyberspace CS 6390. Programming Language Design. 3 Credit Hours.
+war game called Capture-The-Flag. Design, structure, and goals of programming languages. Object-oriented,
+CS 6266. Information Security Practicum. 5 Credit Hours. logic, functional, and traditional languages. Semantic models. Parallel
+Capstone independent study placing each student in a commercial, programming languages.
+industrial, academic, or government setting where they must solve real- CS 6400. Database Systems Concepts and Design. 3 Credit Hours.
+world security problems. Study of fundamental concepts with regard to relational databases.
+CS 6267. Critical Infrastructures Security and Resilience. 3 Credit Hours. Topics covered include database design, query processing, concurrency
+Critical infrastructures are large cyber-physical networks essential to control, and recovery. Credit not given for both CS 6400 and CS 6754.
+the well-being of the societies they serve. We study their resilience and CS 6402. Databases and Information Security. 3 Credit Hours.
+security against a range of disruptions. Fundamentals of designing and using databases: conceptual data
+CS 6268. Psychology of Cybersecurity. 3 Credit Hours. models to database-speciﬁc models, SQL, storage structures. Security-
+This course will explore psychological processes relevant to related topics include privacy, access control, backup, recovery, SQL
+cybersecurity. Students will gain an appreciation for psychological injection. Credit not allowed for both CS 6402 and CS 4400.
+influence factors inherent in the current cyberspace environment. CS 6422. Database System Implementation. 3 Credit Hours.
+CS 6270. Technical Introduction to Blockchain and Cryptocurrencies. 3 Design and implementation of a database system covering: storage
+Credit Hours. manager, query optimizer, transaction manager, and recovery manager.
+Graduate Introduction to Blockchain and cryptocurrencies, building on Study of the advantages of different implementation algorithms. Credit
+formal crypto and distributed systems. Cover fundamental and practical not allowed for both CS 6422 and CS 4420.
+aspects. Includes programming projects and research presentation. CS 6423. Advanced Database System Implementation. 3 Credit Hours.
+Students may not receive academic credit for both CS 4265 and CS 6270. Study of advanced topics in implementing a database system, including
+CS 6271. Cybersecurity of Drones. 3 Credit Hours. the query optimizer, concurrency control and recovery protocols. Includes
+The course covers introductory topics in the security and privacy of a project component.
+cyber-physical systems especially unmanned aerial vehicles (UAVs) or CS 6435. Digital Health Equity. 3 Credit Hours.
+drones. The goal is to expose students to fundamental security primitives This course introduces individual, interpersonal, and societal influences
+speciﬁc to cyber-physical systems. on health; how these create health disparities, and how digital health
+CS 6290. High-Performance Computer Architecture. 3 Credit Hours. technologies can help achieve health equity.
+Topics concerning very high-performance computers including CS 6440. Introduction to Health Informatics. 3 Credit Hours.
+techniques exploiting parallelism in single and multiple processor A broad review of the US health system and the application of informatics
+systems. Credit not allowed for both CS 6290 and any of the following to the clinical practice of medicine, digital imaging, public health and
+courses: CS 4290, ECE 4100, ECE 6100. bioinformatics.
+CS 6291. Embedded Software Optimizations. 3 Credit Hours. CS 6441. Personal Health Informatics. 3 Credit Hours.
+First, this course introduces the student to embedded domain-speciﬁc This course will cover the design of personal health technologies.
+processor and instruction set design issues. Next, machine-speciﬁc Students will apply the taught design issues to a semester-long health
+optimizations for performance and for energy consumption are application design project.
+discussed.
+CS 6451. Introduction to Human-Centered Computing. 3 Credit Hours.
+CS 6300. Software Development Process. 3 Credit Hours. Introduction to the range of issues across the HCC disciplines, including
+The process of developing software systems. Includes development design and research methodologies: cognitive, social, and cultural
+and assessment of processes, their instantiation in actual product theories; assessment and evaluation: ethical issues.
+development, and techniques ensuring quality of developed products.
+CS 6452. Prototyping Interactive Systems. 3 Credit Hours.
+CS 6301. Advanced Topics in Software Engineering. 3 Credit Hours. Introduction to design, prototyping and implementation of systems for
+This project-based course will cover fundamental principles, advanced human-centered computing. Focuses on core concepts in computer
+techniques, and tools for the development of high-quality, industrial- science and implications for interactive systems.
+strength software.
+
+School of Computer Science 7
+
+8 School of Computer Science
+
+CS 6454. Qualitative Methods for Design of Human Computer Interaction. CS 6491. Foundations of Computer Graphics. 3 Credit Hours.
+3 Credit Hours. Mathematical/physical/perceptual principles and modeling/rendering
+Qualitative methods for HCI including data collection through interviews, techniques used to create, represent, display, and animate models of 3D
+observations and design, analysis using research and industry standards, shapes and their properties.
+and methods for communicating ﬁndings to industry. CS 6492. Shape Grammars. 3 Credit Hours.
+CS 6455. User Interface Design and Evaluation. 3 Credit Hours. Shape grammars are production systems using shape rewriting rules to
+Examines usability in the software development process with an perform computations with shapes.
+emphasis on usability, requirements, methodology, design, and CS 6497. Computational Aesthetics. 3 Credit Hours.
+evaluation. Aesthetics play a key role in society and economy. Students will invent
+CS 6456. Principles of User Interface Software. 3 Credit Hours. and test beautiﬁcation algorithms for colors, music, and animations and
+Considers the architectural and algorithmic principles behind the more.
+implementation of interactive software systems and the tools that CS 6515. Introduction to Graduate Algorithms. 3 Credit Hours.
+support them. Credit not awarded for CS 6456 and CS 4470. Design and analysis of algorithms on a graduate level, including dynamic
+CS 6457. Video Game Design and Programming. 3 Credit Hours. programming, divide and conquer, FFT, graph and flow algorithms, RSA,
+Techniques for electronic game design and programming, including linear programming, and NP-completeness. Credit not allowed for both
+graphics, game engines, animation, behavioral control for autonomous CS 6515 and CS 4540/CSE 6140.
+characters, interaction, social and interface issues of multi-user play. CS 6520. Computational Complexity Theory. 3 Credit Hours.
+Credit not allowed for both CS 6457 and CS 4455. Introduction to resource-bounded computations, central complexity-
+CS 6458. Educational Game Design. 3 Credit Hours. theoretic concepts such as complexity classes, reducibility,
+completeness, and intractability.CS 6460. Educational Technology: Conceptual Foundations. 3 Credit
+Hours. CS 6550. Design and Analysis of Algorithms. 3 Credit Hours.
+Introduction to educational technology, with an emphasis on theoretical Advanced techniques for designing and analyzing efﬁcient algorithms for
+foundations. Introduces basic philosophies, approaches, and combinatorial, algebraic, and number-theoretic problems.
+technologies. Analyzes issues surrounding technology's impact on CS 6601. Artiﬁcial Intelligence. 3 Credit Hours.
+education. Credit not awarded for both CS 4660 and CS 6460. Basic concepts and methods of artiﬁcial intelligence including both
+CS 6461. CS Education Research. 3 Credit Hours. symbolic/conceptual and numerical/probabilistic techniques.
+Introduction to computing education research (CER). History and CS 6603. AI, Ethics, and Society. 3 Credit Hours.
+influential early work. Learning goals for different populations. Design of This course covers various Artiﬁcial Intelligence and bias mitigation
+research studies in CER. techniques that can be used to counterbalance the potential misuse and
+CS 6465. Computational Journalism. 3 Credit Hours. abuse of learning from data.
+Technology is rapidly affecting how news information is gathered, CS 6604. Conversational Artiﬁcial Intelligence. 3 Credit Hours.
+reported, visualized, aggregated, summarized, distributed, and consumed. This course will provide students with an in-depth understanding of the
+This class studies the computational technologies that impact current state-of-the-art in Conversational AI with an emphasis on deep
+journalism. Credit not allowed for both CS 6455 and CS 4464. learning and NLP.
+CS 6470. Design of Online Communities. 3 Credit Hours. CS 6641. Personal Health Informatics Personal Health Informatics. 3
+Introduction to the design of online communities. Students study an Credit Hours.
+existing community in depth, and then develop a new community design. This course will cover the design of personal health technologies.
+Credit not allowed for both CS 6470 and CS 4472. Students will apply the taught design issues to a semester-long health
+CS 6471. Computational Social Science. 3 Credit Hours. application design project.
+This graduate seminar focuses on text and network analysis of data with CS 6675. Advanced Internet Computing Systems and Applications. 3
+applications to domains such as political science, sociolinguistics, and Credit Hours.
+public health. Survey of basic Internet computing concepts and techniques used in
+CS 6474. Social Computing. 3 Credit Hours. Internet systems and applications, combined with in-depth study of
+Design and prototype new social computing systems, as well as analyze fundamental principles underlying Internet computing. Credit not allowed
+social media data. for both CS 6675 and CS 4675.
+CS 6475. Computational Photography. 3 Credit Hours. CS 6705. Applications of Artiﬁcial Intelligence. 3 Credit Hours.
+This class explores the impact of computation on the entire workflow of A study of the principles and practice of artiﬁcial intelligence in areas
+photography, from how light is captured by a camera, to how the images other than computer science, with particular focus on engineering,
+are processed, enhanced, and improved to generate novel photographs. science, and business applications. Computer science majors cannot
+receive credit for this course.CS 6476. Introduction to Computer Vision GR. 3 Credit Hours.
+Introduction to computer vision including fundamentals of image CS 6725. Information Security Strategies and Policies. 3 Credit Hours.
+formation, camera imaging geometry, feature detection and matching, Information security vulnerabilities and risks; legal, cost, privacy, and
+stereo, motion estimation and tracking, image classiﬁcation and scene technology constraints; derivation of strategies; technical and procedural
+understanding. Credit not awarded for both CS 6476 and CS 4495 or means of achieving desired ends. Credit not awarded for both CS 6725
+CS 4476. and CS 4725/MGT 4725/6725/PUBP 4725/6725.
+
+8 School of Computer Science
+
+School of Computer Science 9
+
+CS 6726. Privacy, Technology, Policy, and Law. 3 Credit Hours. CS 6795. Introduction to Cognitive Science. 3 Credit Hours.
+This course takes a multi-disciplinary approach to privacy, a topic of Multidisciplinary perspectives on cognitive science. Interdisciplinary
+great interest in the technology, policy, ethics, law, and business realms. approaches to issues in cognition, including memory, language, problem
+Credit will not be awarded for both CS 6726 and CS 4726 or MGT 4726 or solving, learning, perception, and action. Crosslisted with ISYE and PSYC
+MGT 6726. 6795.
+CS 6727. Cyber Security Practicum. 5 Credit Hours. CS 6998. HCI Master's Project. 1-9 Credit Hours.
+Capstone independent study project placing each student in a CS 6999. Master's Project. 1-9 Credit Hours.
+commercial, academic or government setting where he or she identiﬁes a Final project for students completing a master's degree in the College of
+major cyber security problem, and explores and evaluates a solution that Computing. Repeatable for multi-semester projects.
+addresses it with realistic assumptions about the organizational context.
+The chose problem must be approved by course instructor. Cross-listed CS 6XXX. Computer Sci Elective. 1-21 Credit Hours.
+with ECE and PUBP 6727. CS 7000. Master's Thesis. 1-21 Credit Hours.
+CS 6730. Data Visualization: Principles and Applications. 3 Credit Hours. CS 7001. Overview of Graduate Studies in Computing. 5 Credit Hours.
+Introductory course on design principles and applications of data Research tools including computer systems, as well as fundamental
+visualization. This course teaches best practices for visualizing datasets problem-solving skills, are introduced. Lectures on current computing
+from diverse domains intended to help people make sense of data. research are presented and projects are required. Credit not allowed in a
+Students cannot receive credit for both CS 6730 and CS 4460. program of study for a graduate degree.
+CS 6745. Information and Communication Technologies and Global CS 7210. Distributed Computing. 3 Credit Hours.
+Development. 3 Credit Hours. Fundamental concepts in distributed systems, including global states,
+Focus on technology design, adoption, and use as seen through the lens logical clocks, and failure models. Distributed algorithms and their
+of global development. implementations using advanced distributed programming systems.
+CS 6747. Advanced Topics in Malware Analysis. 3 Credit Hours. CS 7240. Modern Internet Research Methods. 3 Credit Hours.
+This course covers advanced approaches for the analysis of malicious A research course on techniques, platforms and datasets related
+software and explores recent research and unsolved problems in to Internet freedom and security, familiarizing the students with the
+software protection and forensics. research cycle and delivering their results through an academic paper
+CS 6750. Human-Computer Interaction. 3 Credit Hours. and presentation.
+Describes the characteristics of interaction between humans and CS 7260. Internetworking Architectures and Protocols. 3 Credit Hours.
+computers and demonstrates techniques for the evaluation of user- Detailed discussion of the problems and solution techniques that arise
+centered systems. Crosslisted with PSYC 6750. in internetworking. Topics include routing, addressing, quality of service,
+CS 6753. Human-Computer Interaction-Professional Preparation and and security.
+Practice. 1 Credit Hour. CS 7263. Advanced Topics in Network Security and Measurement. 3
+Preparation for a professional career in HCI. Hands-on workshops in Credit Hours.
+resume and portfolio building, interviewing, public speaking, team work. Exploration of advanced network security and empirical topics
+HCI career choices and trajectories. and methodologies. Goals: broader understanding of empirical
+CS 6755. Human-Computer Interaction Foundations. 3 Credit Hours. considerations, ability to apply such methodologies to one’s own
+Describes the theory and practice of designing effective and efﬁcient research.
+interactions between people and technology. Students do not receive CS 7280. Network Science: Methods and Applications. 3 Credit Hours.
+credit for both CS 6755 and PSYC 6755. Characteristics of real networks in nature and technology, network
+CS 6756. Human-Computer Interaction Applications. 3 Credit Hours. measurement methods, network analysis, evolving networks, dynamic
+This course supports MS-HCI students in a semester-long team project network processes, co-evolution of structure and function.
+that is research-focused and results in portfolio-ready artifacts. CS 7290. Advanced Topics in Microarchitecture and organization of high-
+CS 6763. Design of Design Environments. 3 Credit Hours. performance processors.. 3 Credit Hours.
+Analysis of design processes; analysis of current design tools at both Low-level organization and hardware algorithms for the implementation
+the user interface and functional levels; procedures for developing better of modern high-performance microprocessors including concept designs
+design tools. Credit not allowed for both CS 6763 and ID 6763 or COA and real-world case studies.
+6763. CS 7292. Reliability and Security in Computer Architecture. 3 Credit
+CS 6764. Geometric Modeling. 3 Credit Hours. Hours.
+Software development course focusing on 3D geometric constructions Hardware support for process isolation, virtualization, debugging, and
+and modeling; emphasizes solid modeling and its role in design. protection from side-channel attacks. Faults and failures, error tolerance,
+Crosslisted with COA 6764. error rate budgeting, lifetime realiability of devices.
+CS 6770. Mixed Reality Experience Design. 3 Credit Hours. CS 7295. GPU Hardware and Software. 3 Credit Hours.
+Introduction to the design of Mixed Reality experiences. Focuses on The course explores GPU software and hardware, covering GPU
+informal design, integration of media theory, HCI and technology issues. programming, optimizations, GPU architecture, compiler techniques, and
+Signiﬁcant group design projects.Credit not awarded for both CS 6770 performance analysis.
+and CS 4770/LMC 4733/6340.
+
+School of Computer Science 9
+
+10 School of Computer Science
+
+CS 7400. Introduction to Quantum Computing. 3 Credit Hours. CS 7510. Graph Algorithms. 3 Credit Hours.
+Provide background on quantum computing and equip students with the Algorithms for graph problems such as maximum flow, matching,
+skills to write code and optimize quantum programs on real quantum network reliability, minimum cuts, covering, coloring, planarity, shortest
+computers. paths, and connectivity. Crosslisted with MATH 7510 and ISYE 7510.
+CS 7450. Information Visualization. 3 Credit Hours. CS 7520. Approximation Algorithms. 3 Credit Hours.
+Study of computer visualization principles, techniques, and tools used for Approximation algorithms for NP-hard optimization problems, design
+explaining and understanding symbolic, structured, and/or hierarchical and analysis techniques for such algorithms. Credit not allowed for both
+information. Includes data and software visualization. CS 7520 and CS 4520.
+CS 7451. Human-Centered Data Analysis. 3 Credit Hours. CS 7525. Algorithmic Game Theory and Economics. 3 Credit Hours.
+This course covers the role of people in data science and visual data Algorithmic aspects of game theory covering topics at the intersection
+analysis, including cognitive processes, bias, perception, and decision- of computer science, economics, and game theory with applications to
+making theories and frameworks. domains such as internet.
+CS 7455. Issues in Human-Centered Computing. 3 Credit Hours. CS 7530. Randomized Algorithms. 3 Credit Hours.
+In-depth focus on theoretical, methodological, conceptual, and technical Techniques for designing and analyzing randomized algorithms,
+issues across the HCC disciplines associated with humans (cognitive, derandomization techniques. Credit not allowed for both CS 7530 and CS
+biological, socio-cultural); design; ethics; and analysis and evaluation. 4530.
+CS 7462. Animal-Centered Computing. 3 Credit Hours. CS 7535. Markov Chain Monte Carlo Algorithms. 3 Credit Hours.
+Explores current research, techniques, and methods in computing as This course studies Markov Chain Monte Carlo algorithms, widely-used
+applied to animals, both domestic and wild. Covers technology for in a variety of scientiﬁc ﬁelds, focusing on mathematical techniques for
+understanding animal cognition and behavior, animal communication, analyzing their convergence rates.
+animal welfare and enrichment, and conservation, as well as ethics of CS 7540. Spectral Algorithms and Representations. 3 Credit Hours.
+computing for animals. Spectral methods mathematics and algorithmic insights driving
+CS 7465. Educational Technology: Design and Evaluation. 3 Credit Hours. applications with large data sets in domains such as web-search,
+Intensive project class in which students design, implement, and information-retrieval, and medical diagnosis and prediction.
+evaluate a piece of educational technology, applying the theory learned in CS 7545. Theoretical Foundations of Machine Learning. 3 Credit Hours.
+Educational Technology: Conceptual Foundations. This course provides a basic arsenal of powerful mathematical tools
+CS 7470. Mobile and Ubiquitous Computing. 3 Credit Hours. for the analysis of learning algorithms, focusing on both statistical and
+Investigates the infrastructure required to develop mobile and ubiquitous computational aspects.
+computing applications and establishes major research themes and CS 7560. Theoretical Foundations of Cryptography. 3 Credit Hours.
+experimental practices. Credit not awarded for both CS 7470 and One-way functions, pseudorandomness, public-key and identity-based
+CS 4605. cryptography, commitment and zero knowledge.
+CS 7476. Advanced Computer Vision. 3 Credit Hours. CS 7616. Pattern Recognition. 3 Credit Hours.
+Advanced topics in computer vision, which includes a deep dive into both This course provides an introduction to the theory and practice of pattern
+the theoretical foundations of computer vision to the practical issues of recognition. It emphasizes unifying concepts and the analysis of realbuilding real systems that use computer vision. Credit will not be awarded world datasets.
+for CS 7476 and CS 7495.
+CS 7626. Introduction to Behavioral Imaging. 3 Credit Hours.
+CS 7490. Advanced Image Synthesis. 3 Credit Hours. An introduction to the use of sensor data and machine learning methods
+Advanced techniques in realistic image synthesis based on the physics of to measure and model human behavior objectively and automatically for
+light. Anti-aliasing, textures, surface reflectance, distribution ray tracing, health applications.
+volume rendering, radiosity, and image-based rendering.
+CS 7630. Autonomous Robotics. 3 Credit Hours.
+CS 7492. Simulation of Biological Systems. 3 Credit Hours. The principles and practice of autonomous robotics including behavior-
+Study different computer simulation methods for use in investigating based design and architectures, adaptive learning and team behavior, and
+biological systems, including bio-molecules, cells and full organisms. the role of perception within robotic systems.
+CS 7496. Computer Animation. 3 Credit Hours. CS 7631. Autonomous Multi-Robot Systems. 3 Credit Hours.
+Motion techniques for computer animation and interactive games In-depth examination of the current research on multi-robot systems.
+(keyframing, procedural methods, motion capture, and simulation) and Students develop and critically analyze a multi-robot system.
+principles for storytelling, composition, lighting, and interactivity.
+CS 7632. Game Artiﬁcial Intelligence. 3 Credit Hours.
+CS 7497. Virtual Environments. 3 Credit Hours. An exploration of how artiﬁcial intelligence is used in modern digital
+An introduction to virtual reality and virtual environments. Issues computer games. Credit will not be awarded for CS 7632 and CS 4731,
+covered will include VR technology, software design, 3D human-computer CS 7632 and LCC 4731 or CS 7632 and LMC 4731.
+interaction, and applications for VR.
+CS 7633. Human-Robot Interaction. 3 Credit Hours.
+CS 7499. 3D Reconstruction and Mapping in Computer Vision, Robotics, Survey of the state of the art in HRI research, introduction to statistical
+and Augmented Reality. 3 Credit Hours. methods for HRI research, research project studio.
+In this course we study the principles and algorithms underlying
+3D Reconstruction and Mapping in Computer Vision, Robotics, and
+Augmented Reality.
+
+10 School of Computer Science
+
+School of Computer Science 11
+
+CS 7634. AI Storytelling in Virtual Worlds. 3 Credit Hours. CS 7650. Natural Language. 3 Credit Hours.
+An exploration of how artiﬁcial intelligence can enable us to use stories Topics include lexical analysis, parsing, interpretation of sentences,
+in virtual worlds for the purpose of entertaining, educatintg, and training semantic representation, organization of knowledge, inference
+human users. mechanisms. Newer approaches combining statistical language
+processing and information retrieval techniques. Credit not allowed forCS 7636. Computational Perception. 3 Credit Hours.
+both CS 7650 and CS 4650.Study of statistical and algorithmic methods for sensing people using
+video and audio. Topics include face detection and recognition, ﬁgure CS 7651. Human and Machine Learning. 3 Credit Hours.
+tracking, and audio-visual sensing. Explores the gap between empirical research on human learning and
+models from machine learning. Covers symbolic, statistical, semanticCS 7637. Knowledge-Based AI. 3 Credit Hours.
+space, neural network, unsupervised, and other approaches.Structured knowledge representation; knowledge-based methods of
+reasoning and learning; problem-solving, modeling and design. CS 7652. Large Language Models. 3 Credit Hours.
+This course aims to explore cutting-edge research topics surroundingCS 7638. Artiﬁcial Intelligence Techniques for Robotics. 3 Credit Hours.
+pre-trained language models, covering their technical foundations,AI techniques with applications to autonomous vehicles. Extensive
+pre-training and post-training techniques, efﬁciency, ﬁne-tuning andprogramming exercises. Topics include probabilistic inference, Kalman/
+adaptation, etc.particle ﬁlters, planning/search algorithms, PID control, SLAM.
+CS 7695. Philosophy of Cognition. 3 Credit Hours.CS 7639. Cyber Physical Design and Analysis. 3 Credit Hours.
+Examines problems in the foundations of cognition in relation to currentCyber Physical Systems (CPS), including examples. Design methods.
+issues in cognitive sciences. Topics include meaning, mental imagery,Formalisms: Different equations, ﬁnite-state machines. Analysis.
+consciousness, and mind/body problem.Formal methods. Design processes, Model-Based Systems Engineering,
+Reference documents and regulations. CS 7711. Health Sensing & Interventions. 3 Credit Hours.
+Through understanding the principles physiology, medical devices andCS 7641. Machine Learning. 3 Credit Hours.
+health technologies, we experiment with and design precision healthMachine learning techniques and applications. Topics include
+sensing and feedback hardware and software.foundational issues; inductive, analytical, numerical, and theoretical
+approaches; and real-world applications. Credit not awarded for both CS 7741. Robotics Professional Preparation. 1 Credit Hour.
+CS 7641 and CS 4641/CSE 6740/ISYE 6740. Preparation for a professional career in Robotics. Local & visiting
+speakers. Program introduction. Technical resume preparation. GTCS 7642. Reinforcement Learning and Decision Making. 3 Credit Hours.
+Robotics labs & resources.Efﬁcient algorithms for multiagent planning, and approaches to learning
+near-optimal decisions using possibly partially observable Markov CS 7742. Robotics Professional Preparation 2. 1 Credit Hour.
+decision processes; stochastic and repeated games; and reinforcement Preparation for a professional career in Robotics. Local & visiting
+learning. speakers. Selecting and applying for Internship. Developing capstone
+project proposal. Public speaking practice and preparation.CS 7643. Deep Learning. 3 Credit Hours.
+This course will cover theory and practice of deep learning, including CS 7743. Robotics Professional Preparation 3. 1 Credit Hour.
+neural network and structured models, optimization algorithms, and Preparation for a professional career in Robotics. Local & visiting
+applications to perception and Artiﬁcial Intelligence. speakers. Interview preparation & career search. Technical report writing
+and presentation.CS 7644. Machine Learning for Robotics. 3 Credit Hours.
+Overview of a portfolio of machine learning techniques useful for robotic CS 7750. Mathematical Foundations of Machine Learning. 3 Credit
+application: from regression to deep learning, applied on simulated real- Hours.
+time mobile robotic applications. Provides the mathematical background for two of the pillars of modern
+data science: linear algebra and applied probability.CS 7646. Machine Learning for Trading. 3 Credit Hours.
+Introduces machine learning based trading strategies. Topics: CS 7751. Probabilistic Graphical Models in Machine Learning. 3 Credit
+Information processing, probabilistic analysis, portfolio construction, Hours.
+generation of market orders, KNN, random forests. Credit not awarded for The course provides an introduction to theory and practice of graphical
+both CS 4646 and CS 7646. models in machine learning. It covers three main aspects; representation,
+probabilistic inference, and learning.CS 7647. Machine Learning with Limited Supervision. 3 Credit Hours.
+Explore advanced techniques in learning from visual data with limited CS 7785. Introduction to Robotics Research. 3 Credit Hours.
+human supervision through study of recently published research papers Familiarizes students with the core areas of robotics; mechanics,
+and completing a semester-long research project. control, perception, AI, and autonomy. Provides an introduction to the
+mathematical tools required in robotics research.CS 7648. Interactive Robot Learning. 3 Credit Hours.
+This course combines lectures in CS (Machine and Reinforcement CS 7790. Cognitive Modeling. 4 Credit Hours.
+Learning) and CogSci with a research seminar to enable students to A hands-on course covering a range of cognitive modeling
+develop learning from demonstration systems. methodologies. It explores the analysis, development, construction, and
+evaluation of models of cognitive processing. Crosslisted with ISYE andCS 7649. Robot Intelligence: Planning. 3 Credit Hours.
+PSYC 7790.We investigate algorithms for robots and complex systems that
+make intelligent decisions. Emphasis on the theoretical and empirical CS 7999. Preparation for Doctoral Qualifying Exams. 1-21 Credit Hours.
+properties of classical, geometric, stochastic/dynamic planning. Consent of the College required.
+
+School of Computer Science 11
+
+12 School of Computer Science
+
+CS 8001. Seminar. 1 Credit Hour.
+Group discussion of advanced topics in information and computer
+science. May not be used by computer science majors for degree credit.
+CS 8740. Robotics Internship. 1-21 Credit Hours.
+Graduate Internship at a partner company, GTRI or a GT Robotics lab.
+CS 8741. Robotics Capstone Project. 3 Credit Hours.
+Teams or individuals apply the knowledge and skills acquired throughout
+the MS program to a faculty supervised robotics project.
+CS 8750. Robotics Research Foundation I. 3 Credit Hours.
+Multidisciplinary research course supervised by two robotics faculty from
+different schools participating in the robotics Ph.D. program.
+CS 8751. Robotics Research Foundation II. 3 Credit Hours.
+Continuation of AE 8751 (Robotics Research Foundation I).
+CS 8795. Colloquium in Cognitive Sciences. 1 Credit Hour.
+Reading of research papers by leading cognitive scientists, attendance
+at their colloquia and meeting with them to discuss research. Crosslisted
+with ISYE and PSYC 8795.
+CS 8801. Special Topics. 1 Credit Hour.
+Special topics of current interest. Treatment of new developments in
+various areas of computing.
+CS 8803. Special Topics. 3 Credit Hours.
+Special topics of current interest. Treatment of new developments in
+various areas of computing.
+CS 8813. Special Topics. 3 Credit Hours.
+CS 8816. Special Topics. 6 Credit Hours.
+CS 8902. Special Problems. 1-21 Credit Hours.
+Small-group or individual investigation of advanced topics in computing.
+Guided study and research.
+CS 8903. Special Problems. 1-21 Credit Hours.
+Small-group or individual investigation of advanced topics in computing.
+Guided study and research.
+CS 8997. Teaching Assistantship. 1-9 Credit Hours.
+For graduate students holding graduate teaching assistantships.
+CS 8998. Research Assistantship. 1-6 Credit Hours.
+For graduate students holding graduate research assistantships.
+CS 8999. Doctoral Thesis Preparation. 1-21 Credit Hours.
+CS 9000. Doctoral Thesis. 1-21 Credit Hours.
+
+12 School of Computer Science
