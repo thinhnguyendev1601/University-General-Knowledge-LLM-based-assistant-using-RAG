@@ -1,0 +1,76 @@
+name: uka
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: university
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in ~/uka/.env}
+      POSTGRES_DB: university
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U university -d university"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:8-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mailpit:                       # catches password-reset emails: http://localhost:8025
+    image: axllent/mailpit:v1.27
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes:
+      - ollama:/root/.ollama
+
+  api:
+    image: ${DOCKERHUB_USERNAME}/uka-api:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    environment:
+      APP_ENV: development       # "production" requires HTTPS; this demo runs on localhost
+      FRONTEND_URL: http://localhost:8080
+      COOKIE_SECURE: "false"
+      DATABASE_URL: postgresql+psycopg://university:${POSTGRES_PASSWORD}@postgres:5432/university
+      SESSION_CACHE_ENABLED: "true"
+      REDIS_URL: redis://redis:6379/0
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      RAG_ENABLED: "true"
+      RAG_LLM: ollama
+      RAG_LLM_MODEL: llama3.2
+      OLLAMA_URL: http://ollama:11434
+    volumes:
+      - hf-cache:/root/.cache/huggingface   # bge-m3 model, downloaded once
+      - rag-index:/app/data/index           # embedding cache
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      ollama: { condition: service_started }
+
+  web:
+    image: ${DOCKERHUB_USERNAME}/uka-web:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"      # only this laptop can open the app
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  ollama:
+  hf-cache:
+  rag-index:
