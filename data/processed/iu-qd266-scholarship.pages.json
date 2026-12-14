@@ -1,0 +1,22 @@
+{
+  "doc_id": "iu-qd266-scholarship",
+  "parser": "pymupdf",
+  "n_pages": 6,
+  "page_starts": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "5c210454b1facc1e317a759f6059324f793841eb23d1f549179b64d1584c55f8",
+  "quality": {
+    "n_chars": 10,
+    "chars_per_page": 1.7,
+    "vi_diacritic_ratio": 0.0,
+    "replacement_chars": 0,
+    "non_letter_ratio": 1.0
+  }
+}

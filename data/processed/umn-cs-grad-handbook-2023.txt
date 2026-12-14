@@ -1,0 +1,2141 @@
+2023-2024 Graduate
+Student Handbook
+
+An electronic version of this document, containing active links to most of the documents and resources
+mentioned, is housed on the department website. To view the current and historical versions of the
+Department of Computer Science & Engineering Graduate Student Handbook, please visit the following
+webpage:
+
+https://www.cs.umn.edu/academics/graduate/grad-handbook-archive
+
+1
+
+TABLE OF CONTENTS
+
+TABLE OF CONTENTS 2
+PREFACE & DEPARTMENT DIRECTORY 4
+INTRODUCTION 5
+DEGREE PROGRAMS 8
+1. Requirements for Computer Science M.S. Degree Programs 8
+a. Plan Declaration 8
+b. Breadth Course Requirement 8
+c. Credit Requirements 10
+Plan A - Thesis Requirement 10
+Plan B - Project Requirement 11
+Plan C - Coursework Only 12
+Master Of Computer Science Degree (MCS) 13
+d. Degree Committees 13
+e. Policies relevant and applicable to all Computer Science M.S. students (Plan A/B/C/MCS) 14
+f. GPAS Planner 15
+g. Computer Science Integrated Program (IDP) Students 16
+2. Requirements for Data Science M.S. and Post-Baccalaureate Certificate Programs 19
+a. Credit Requirements 19
+Minor 22
+b. Data Science Committee 23
+c. GPAS Planner 23
+d. Capstone Project 25
+e. Poster Presentation Requirement 26
+f. Post-Baccalaureate Certificate in Data Science 26
+3. Requirements for the Computer Science Doctoral Degree (Ph.D) Program 29
+a. Credit Requirements 29
+b. Graduate Planning & Audit System (GPAS) Planner 30
+c. Doctoral Qualifying Examination Procedures 30
+Preliminary Written Exam (WPE) 31
+Preliminary Oral Exam (OPE) 32
+Oral Preliminary Exam Scope and Format: 33
+Possible outcomes of the exam: 33
+d. Thesis Proposal Exam Procedures 33
+Committee 34
+e. Final Thesis Exam and Defense 34
+Possible outcomes of the exam 35
+Post Defense 35
+f. Annual Review 35
+FINANCIAL SUPPORT 37
+
+2
+
+a. Teaching Assistantships 37
+b. Research Assistantships 39
+c. Fellowships 41
+d. Doctoral Dissertation Fellowship 41
+e. Employment 41
+REGISTRATION 43
+a. Special Registration Categories for Graduate and Professional 43
+Students 43
+GRAD 999: Graduate School Active Status 43
+CSCI 8333: Advanced Master's Status (full-time equivalency for master's students) 44
+CSCI 8444: Advanced Doctoral Status (full-time equivalency for doctoral students) 45
+CSCI 8666: Doctoral Pre-Thesis Credits 45
+CSCI 8777: Master's Thesis Credits 46
+CSCI 8888: Doctoral Thesis Credits 46
+b. CSCI 5996 Curricular Practical Training (CPT) 47
+Departmental Rules 47
+Eligibility 47
+CPT Approval 47
+DEPARTMENT POLICIES AND PROCEDURES 50
+a. Petitioning for Exemptions 50
+b. Submitting a Policy Exemption Petition and Review Process 50
+1. Course Withdrawals 51
+2. Change of Grading Basis 52
+3. Add a Course Past the Deadline; Change Sections After the add Deadline 52
+TRANSFER COURSES 54
+a. Requesting Transfer Credit for Courses Taken Outside the University 54
+of Minnesota 54
+b. Using Coursework Previously Taken At the University of Minnesota 55
+GENERAL DEPARTMENT OF COMPUTER SCIENCE AND ENGINEERING INFORMATION 57
+CSGSA 57
+Keys and Space 57
+Systems Information 57
+Useful Locations, Hours and Contact Information 58
+APPENDIX A - Degree Progress Guidelines 59
+APPENDIX B - Faculty and Research Areas Link 60
+APPENDIX C - Mental Health and Well-Being Resources 61
+
+3
+
+PREFACE & DEPARTMENT DIRECTORY
+
+The faculty and staff of the Computer Science & Engineering Department wish you all the best in your
+academic endeavors. We look forward to working with you during your time here. Your key department
+contacts are:
+
+Department Head Associate Department Head
+Dr. Mats Heimdahl Dr. Loren Terveen
+Keller 6-201 & 4-192C Keller 4-192
+
+Computer Science (M.S., M.C.S., Ph.D.) Data Science Director of
+Director of Graduate Studies Graduate Studies
+Dr. Stephen Guy Dr. Dan Boley
+Keller 4-192 Keller 6-20
+
+Graduate Programs Manager Senior Graduate Program Coordinator
+Joseph Nieszner Allison Small
+Lind Hall Room 324 Lind Hall Room 324
+
+Chief of Staff Student Services Manager
+Heather Eastlund Luc Nelson
+Keller 4-192 Lind Hall Room 324
+
+Department Office Manager Space and Security Specialist
+Dania Sidhu Aaron Connor
+Lind Hall Room 324 Lind Hall Room 324
+
+Student Services Specialist
+Elise Waters
+Lind Hall Room 324
+
+Computer Science Graduate Faculty Directory
+An up to date faculty roster can be found online through our faculty directory.
+
+Data Science Graduate Faculty Directory
+An up-to-date faculty roster can be found online through our faculty directory.
+
+4
+
+INTRODUCTION
+
+This handbook guides computer science and data science graduate students and their advisors on
+departmental policies and procedures. Users should refer to the Graduate Education Policy (Policy
+Library), University policy as it pertains to their role as a graduate student or advisor, and required
+graduate school & department forms, which will be referenced throughout this handbook. Detailed
+information about the graduate faculty, their research interests, and current research facilities are not
+included in this handbook but can be found on the program websites: www.cs.umn.edu and
+cse.umn.edu/datascience.
+
+Information in this document is intended for students admitted to a Graduate Program in the Department
+of Computer Science & Engineering. While the information contained herein may interest individuals
+applying for admission, it is not intended to present information pertinent to the admissions process.
+Every effort has been made to present this material accurately. Any error or ambiguity will not affect or
+change the rules and processes of the Graduate School, University (GSSP), College, or Department.
+Please email csgradmn@umn.edu if you find any errors or ambiguous information.
+
+Director of Graduate Studies
+The Director of Graduate Studies (DGS) oversees all aspects of their designated graduate program for
+active, enrolled students. The Director of Graduate Studies will meet with students by appointment only.
+The Graduate Program Coordinators (GPC) will be your first point of contact for most questions. Please
+note: General office hours hosted by the DGS are only for instructional purposes pertaining directly to the
+courses they are currently instructing. For urgent requests, you can contact the DGS via email:
+dgs@umn.edu.
+
+Advising
+The Graduate Program Coordinators (GPC) are your first point of contact for assistance with course
+selection, degree milestones, policy questions, department, and University resources, and other general
+questions you may have. The GPCs serve as academic advisors and are available for 30-minute,
+one-on-one meetings to discuss long-term planning and complex situations. Appointments with the
+Graduate Program Coordinators can be scheduled online at csgrad.appointments.umn.edu. To meet with
+the GPCs for a scheduled appointment, come to the Computer Science & Engineering Student Services
+Center in Lind Hall room 324 and check in at the front desk.
+
+Most incoming Ph.D. students will have an assigned faculty advisor of record at the time of matriculation.
+Please contact the Graduate Program Coordinators (csgradmn@umn.edu) if this is not the case.
+
+Masters and Certificate level students are not assigned a faculty advisor at the time of matriculation. The
+DGS or the Graduate Program Coordinators may be listed as the advisor of record for M.S. graduate
+students who do not have an assigned faculty advisor; however, this may not be necessary for every
+student.
+
+5
+
+A faculty advisor is typically determined after taking courses, attending seminars, and engaging in one on
+one discussions with a faculty member. In this way, a student will become acquainted with that faculty
+member and both parties are able to make an educated advisor selection for their academic program. M.S.
+Plan C (coursework only) students and Certificate students will not have an assigned advisor at any point
+during their program.
+
+Only faculty with graduate education responsibilities are eligible to serve as an academic advisor for
+graduate students and must be listed on the Graduate Education Faculty Role List. The advisor-advisee
+relationship is a mutual relationship and your faculty advisor must agree to this role. If the faculty
+member of the student’s choice agrees, then the student will inform the department using the appropriate
+form for their respective program. Further details on this process are included in the Computer Science
+and Data Science sections of the handbook.
+● Ph.D: May change advisors; Should have a research advisor chosen/confirmed by the end of
+their first year.
+● M.S. plan A or B: Should have a faculty advisor chosen prior to the start of their third semester.
+● M.S. plan C, (coursework only), MCS (professional), and certificate: Students will not have a
+faculty advisor.
+All forms that require the DGS signature or approval are to be submitted to the Graduate Program
+Coordinators electronically via email to csgradmn@umn.edu. Unless otherwise specified, all forms will
+then be sent to the Graduate Student Services and Progress Office (GSSP) on the student’s behalf.
+
+6
+
+7
+
+DEGREE PROGRAMS
+
+1. Requirements for Computer Science M.S. Degree Programs
+
+a. Plan Declaration
+All students are defaulted to Plan C upon entrance into the program. Students wishing to pursue one of the
+research-based options are encouraged to declare their plan option (Plan A/B) before they begin their third
+semester in the program. If declaring the Plan A or Plan B option, they must have an official faculty
+advisor of record (see previous section on advising). Written consent from the faculty advisor is required
+to enroll in the Plan B project course or Plan A thesis credits. To declare your plan for Plan B or A, send
+an email request to csgradmn@umn.edu and complete the declaration of advisor Plan B course/Plan A
+thesis access request form. The Graduate Program Coordinators will connect with your proposed faculty
+advisor and provide next steps on registering for the appropriate Plan A thesis credits or the Plan B
+project course.
+
+b. Breadth Course Requirement
+The purpose of the breadth course requirement is to expose students to diverse computer science research
+topics and methods. Master’s students (M.S. and M.C.S.) are required to take three courses, one from
+each area. No courses may be transferred from an outside institution to meet breadth requirements.
+Students must maintain an overall GPA of 3.0 for M.C.S. and 3.25 for M.S. in all courses applied to
+degree requirements, as well as those used to satisfy the breadth requirement. All breadth courses must be
+taken for graduate credit and on the A-F grading basis. Breadth categories and the associated courses are
+listed on the next page.
+
+8
+
+Applications Breadth Theory and Algorithms Architecture, Systems, and
+Breadth Software Breadth
+
+5115: User Interface Design, 5302: Analysis of Numerical 5103: Operating Systems
+Implementation and Evaluation Algorithms
+5104: System Modeling and
+5123: Recommender Systems 5304: Computational Aspects of Matrix Performance Evaluation
+Theory
+5127W: Embodied Computing: Design 5105: Introduction to Distributed
+and Prototyping 5403: Computational Complexity Systems
+
+5125: Collaborative and Social 5421: Advanced Algorithms & Data 5106: Programming Languages
+Computing Structures
+5161: Introduction to Compilers
+5271: Introduction to Computer 5481: Computational Techniques for
+Security Genomics 5204: Advanced Computer Architecture
+
+5461: Functional Genomics, Systems 5525: Machine Learning 5211: Data Communications and
+Biology, and Bioinformatics Computer Networks
+5527 - Deep Learning: Models,
+5471: Modern Cryptography Computation, and Applications 5221: Foundations of Advanced
+Networking
+5511: Artificial Intelligence
+5231: Wireless and Sensor Networks
+5512: Artificial Intelligence II
+5451: Introduction to Parallel
+5521: Introduction to Machine Learning Computing: Architectures, Algorithms,
+and Programming
+5523: Introduction to Data Mining
+5552: Sensing and Estimation in
+5551: Introduction to Intelligent Robotics
+Robotic Systems
+5708: Architecture and Implementation
+5561: Computer Vision of Database Management Systems
+
+5563: Multiview 3D Geometry in 5751: Big Data Engineering and
+Computer Vision Architecture
+
+5607: Fundamentals of Computer 5801: Software Engineering I
+Graphics I
+5802: Software Engineering II
+5608: Fundamentals of Computer
+Graphics II
+
+5609: Visualization
+
+5611: Motion and Planning in Games
+
+5619: Virtual Reality and 3D User
+Interaction
+
+5707: Principles of Database Systems
+
+5715: From GPS and Virtual Globes to
+Spatial Computing
+
+9
+
+c. Credit Requirements
+The M.S. degree in Computer Science requires a minimum of 31 total qualifying credits with the breadth
+course requirement comprising the program core. The related field is defined as non-CSCI courses that
+contribute to a student’s research or career goals in a single department of the College of Science and
+Engineering (e.g., EE, Math, Stat, ISyE, etc.) or other closely related fields as approved by the GPC. Any
+course offered by a department outside of the College of Science and Engineering must be approved for
+use in the program by the GPC before it is taken.
+
+The Minor Field is defined as a minimum of 6 semester credits of coursework outside CSCI in a single
+department of the College of Science and Engineering (e.g., EE, Math, Stat, etc.), Management, Cognitive
+Science and/or other related fields for a designated minor.
+
+Minor requirements for Computer Science M.S. Students are established and enforced by each individual
+outside program; if a student wishes to declare a minor, those requirements must be met and approval
+must be granted by the DGS, or their delegate, from the graduate department in question.
+
+There are three Plan Options for the M.S. degree:
+
+Plan A - Thesis Requirement
+Each student must complete 31 credits of graduate-credit coursework to include a minimum of 21 regular
+course credits, the total of which includes:
+● 16 graduate credits from 5xxx or 8xxx courses with a CSCI designator to include:
+- 3 breadth courses, one from each category (9 credits). No courses may be
+transferred from an outside institution to meet breadth requirements.
+- 6 credits of advanced CSCI coursework as defined by the department.
+- 1 credit of CSCI Colloquium (CSCI 8970)
+● Other graduate-level credits to reach a total of at least 21 course credits.
+● 10 thesis credits (CSCI 8777)
+
+Plan A Committee and Project Defense Requirements: A student’s GPAS Planner should be submitted at
+least one semester before the Plan A project defense. The student and advisor should discuss appropriate
+members for the committee, verify that they have graduate education responsibilities and that they are
+willing to serve. The student must then go online to appoint them to the committee after the GPAS
+Planner has been approved. The student is responsible for ensuring that their committee meets the
+University requirements and includes their advisor, a second program faculty member and a
+representative from an outside program. If the student is pursuing a graduate minor, the outside committee
+member must be from that program.
+
+The Plan A thesis track consists of a final written report and oral defense. The committee will certify that
+the thesis is ready for defense by electronically signing the Thesis Reviewer's Report Form. This online
+form can be found on the degree completion steps checklist and can be requested online any time after
+both the GPAS Planner and committee have been approved by the program and accepted by the GSSP
+
+10
+
+office. The electronic Thesis Reviewer’s Report Form is initiated by the student and should be sent to
+committee members for approval at the time they receive the final thesis if possible. The same committee
+will also serve as the final oral defense committee. Once all committee members have completed the
+thesis reviewers report form, the committee chair is given access to the masters final examination report
+form.
+
+Immediately following the defense, the result is recorded by the committee chair on behalf of the
+committee at large through an electronic masters final examination report form. The student must also
+supply the GSSP office with two unbound copies of the thesis, including any changes required by the
+committee. The Graduate School website has information about formatting of the thesis. After all
+program requirements and steps to graduation have been completed, the degree will be awarded on the
+last day of the month indicated on the student’s application for degree.
+
+Plan B - Project Requirement
+Each student must complete 31 credits of graduate-credit coursework to include:
+● 16 graduate credits from 5xxx or 8xxx courses with a CSCI designator to include:
+- 3 breadth courses, one from each category (9 credits). No courses may be
+transferred from an outside institution to meet breadth requirements.
+- 3 credits of advanced CSCI coursework as defined by the department.
+- 1 credit of CSCI Colloquium (CSCI 89701;not included in the 8xxx level
+coursework credit minimum)
+- 1 Plan B project course (CSCI 8760 3 credits)*
+● Other graduate-level courses to reach a total of at least 31 credits which may include related field
+courses. Any non-CSCI courses must be approved by the Graduate Program Coordinators prior to
+registration.
+
+Plan B Committee and Project Defense Requirements: A student’s GPAS Planner should be submitted at
+least one semester before the Plan B project defense. The student and advisor should discuss appropriate
+members for the committee, verify that they have graduate education responsibilities and that they are
+willing to serve. The student must then go online to appoint them to the committee after the GPAS
+Planner has been approved. The student is responsible for ensuring that their committee meets the
+University requirements and includes their advisor, a second program faculty member and a
+representative from an outside program. If the student is pursuing a graduate minor, the outside committee
+member must be from that program.
+
+The Plan B project track consists of a final written report and oral defense. The committee will determine
+the student is ready for their final oral defense after reviewing the written report. Once the committee is
+fully approved, the committee chair is given access to the masters final examination report form. The
+exam will include a presentation of the student’s project and discussion with questions and answers. The
+duration of the exam will be approximately one hour.
+
+Immediately following the defense, the result is recorded by the committee chair on behalf of the
+committee at large through an electronic masters final examination report form. The Graduate School
+
+11
+
+website has information about formatting of the thesis. After all program requirements and steps to
+graduation have been completed, the degree will be awarded on the last day of the month indicated on the
+student’s application for degree.
+
+* Thesis credits are not accepted for a Plan B, M.S. degree.
+
+Plan C - Coursework Only
+Each student must complete 31 credits of graduate-credit coursework, including:
+● 16 graduate credits from 5xxx or 8xxx courses with a CSCI designator to include:
+- 3 breadth courses, one from each category (9 credits). No courses may be
+transferred from an outside institution to meet breadth requirements.
+- 6 credits of advanced CSCI coursework as defined by the department.
+- 1 credit of CSCI Colloquium (CSCI 8970)
+● Other graduate-level credits to reach a total of at least 31 credits which may include related field
+courses.
+
+Plan C Project Coursework Requirement: In addition to the above requirements, students must complete,
+through their coursework, a total of 100 hours of significant project work. The courses satisfying this
+requirement must include at least one written report and at least one oral presentation that may be
+completed individually or in group activities. Courses that have already been approved to cover this
+requirement are listed on the department’s website. It is the student’s responsibility to ensure that this
+requirement is met.
+
+An approved project based course will have most of the following characteristics:
+● Projects are independent research, design, development, theory, or practice activities,
+completed alone or in groups, and graded for credit by a faculty member authorized to teach
+courses for graduate credit within a course taken by the student for degree credit. A course
+project may fulfill either one-half of the requirements (a half-project of 50-99 hours of
+average expected effort) or the full requirement (a full-project of 100 or more hours of
+average expected effort). Ordinary assignments where all students in the class complete the
+same work do not count towards project credit. It is the instructor's responsibility to indicate
+in the course syllabus whether the course fulfills project requirements, and if so whether the
+project is a half-project or a full-project. In most cases, half-project courses will be 3-credit
+courses where the project accounts for at least half the course grade; full-project courses will
+usually be independent or directed study projects taken for 3 credits (CSCI 8994 is the
+preferred course number).
+● Written reports must be at least 2000 words (or several components within the same course
+totaling at least 2000 words), must report either on a project (as defined above) or on some
+separate research effort, and may be completed individually or in groups.
+● Oral presentations must be at least 5 minutes long (at least 10 minutes for group
+presentations), and must present research (the student's or that of others) or project work by
+the student.
+
+12
+
+● Many of our graduate level courses will qualify as Plan C courses and the student should
+check with the instructor if it is not indicated in the syllabus but seems to contain the
+requisite research component.
+● If a course is not listed on the pre-approved list, the instructor should send an email to the
+Graduate Program Coordinators at csgradmn@umn.edu to certify that their course aligns
+with the Plan C project course requirements. The course will then be added to the list.
+
+Prior to their final semester, students should submit their GPAS Planner, then complete the remaining
+steps to degree completion.
+
+Master Of Computer Science Degree (MCS)
+Each student must complete 31 credits of graduate-credit coursework, including:
+
+● 16 graduate credits from 5xxx or 8xxx courses with a CSCI designator
+- 3 breadth courses (9 credits), no courses may be transferred from an outside
+institution to meet breadth requirements.
+- 1 credit of CSCI Colloquium (CSCI 8970)
+- 6 credits of additional CSCI 5xxx or 8xxx coursework
+● 15 graduate-level credits to reach a total of at least 31 credits which may include additional 5xxx
+or 8xxx CSCI coursework or graduate credits from related field courses.
+
+The M.C.S. degree (Master’s of Computer Science) is our Plan C, coursework-only degree aimed at
+students who are currently working in industry in the U.S. Students in this program typically take most of
+their coursework online (through UNITE) or at night. However, due to limited 8xxx level courses offered
+through UNITE, it is challenging to complete the entirety of degree requirements online. Students should
+expect to visit campus for various reasons connected to a course and degree completion steps.
+
+Each student in the M.C.S. program must satisfy the departmental breadth requirement, however, no M.S.
+research requirements (including the Plan C course project requirement) are required. There is no
+requirement for a final oral examination.
+
+Prior to their final semester, M.C.S. students should submit their GPAS Planner. They can then
+complete the remaining steps to degree completion.
+
+d. Degree Committees
+Your M.S. degree committee must consist of three University of Minnesota-Twin Cities faculty members
+with formal graduate education responsibilities. Two committee members must be from the Computer
+Science Program, including your advisor who serves as committee chair, and one committee member
+from an outside program. If you have a declared minor, the third committee member must be from that
+department. It is the student’s responsibility to discuss appropriate committee members with their faculty
+advisor, establish contact with potential committee members and formalize a final committee with
+Graduate Student Services and Progress (GSSP).
+
+13
+
+All members of an M.S. committee must have graduate education responsibilities and be listed on the
+University of Minnesota’s database. Once members have agreed to serve, the student must submit their
+names on the Examining Committee site. This electronic form is routed for DGS and college for approval
+and then sent to GSSP for final University processing. Committee members cannot be appointed until
+after the GPAS Planner has been approved and recorded in the student’s record.
+
+For Plan A: Committee members serve as a reading committee for the thesis and approve the thesis as
+ready for defense. This committee also administers the final oral examination.
+
+For Plan B: Committee members sit for the oral examination.
+
+Plan C: No committee required.
+
+The GPC should be notified of any committee changes via email. You should provide a written
+justification and a clear explanation as to what change(s) you are requesting, in addition to written support
+from your advisor. The student must then update committee information with GSSP through the
+Examining Committee site before the final exam takes place. If the Final Exam Report form has already
+been initiated by the student and/or advisor, the student must contact GSSP right away.
+
+e. Policies relevant and applicable to all Computer Science M.S. students (Plan
+A/B/C/MCS)
+● University of Minnesota policy states that for Plan B/C students, a minimum of 20 credits must
+be taken while enrolled as a degree-seeking student in the Computer Science graduate program.
+Those 20 credits cannot be applied to degree requirements in any other graduate program outside
+of the department. For Plan A students, a minimum of 12 credits must be taken while enrolled as
+a degree-seeking student in the Computer Science graduate program.
+● All CSCI courses included in the GPAS audit to count towards degree requirements must be taken
+A-F if the A-F grading basis is offered.
+● All credits must be 5xxx or above. 4xxx courses will not be accepted for use in any CSCI M.S. or
+Ph.D. graduate program.
+● Only 3 credits of independent study (5991/8991) or directed research (5994/8994) may be used
+towards a Masters degree without written consent of the faculty advisor and the DGS. If CSCI
+5991/8991 independent study or CSCI 5994/8994 directed research credits are used, a separate
+sheet submitted with the GPAS planner must explain the nature of the research or independent
+study.
+● Of the required course credits for any plan, at least 16 must be computer science program courses
+with a CSCI designator. This includes the 3 required breadth courses and one credit of the CSCI
+Colloquium (CSCI 8970).
+● To satisfy the advanced CSCI Course requirement students must successfully complete the
+designated number of credits for their program from a defined list of courses. Students may
+“double dip” if a course is eligible for both the breadth and advanced course categories.
+
+14
+
+● Students may take graduate level courses in a related field, defined as non-CSCI courses that
+contribute to a student’s research or career goals in a single department of the College of Science
+and Engineering (e.g., EE, Math, Stat, IEOR, etc.). Any course offered through a department
+located outside of the College of Science & Engineering must be approved for use in the program
+by the Graduate Program Coordinators.
+● The Minor Field is defined as a minimum of 6 semester credits of coursework outside CSCI in a
+single department of the College of Science and Engineering (e.g., EE, Math, Stat, IEOR, etc.),
+Management, Cognitive Science and/or other related fields for a designated minor. The minor is
+awarded by that department and their requirements for a minor must be met in order to qualify for
+a minor in that field. You must consult with the Graduate Program Coordinators prior to pursuing
+a graduate minor to ensure it complies with department policies.
+● One credit of the Computer Science Colloquium, CSCI 8790, is mandatory for every M.S. student
+and must appear on a student’s GPAS audit.
+● M.S. students must maintain a GPA of at least 3.25 for all courses listed on their GPAS audit for
+degree requirements and a 3.0 GPA on all coursework taken at the University of Minnesota at the
+graduate level. No course for which the student has received a grade below a C- can count
+towards the degree.
+● Students are expected to maintain a cumulative GPA for courses applicable to their respective
+programs, i.e. a 3.25 for MS and 3.0 for MCS. After every spring semester, a review of Masters
+level Computer Science students will be conducted, and students who fall below their program’s
+GPA requirement will be notified. Students who are below program GPA requirements may be
+asked to connect with a Graduate Programs Coordinator to discuss their progress in the program.
+● There is no foreign language requirement.
+● All requirements for the Master’s degree must be completed and the degree awarded within five
+calendar years after initial enrollment in the graduate program. Students who are unable to
+complete their degree within the time limits because of extraordinary circumstances may submit a
+time extension request for consideration.
+
+f. GPAS Planner
+Graduate education policy requires that every graduate student file a Graduate Planning & Audit System
+(GPAS) Planner for each degree they are pursuing. The GPAS audit reflects:
+●Completed coursework
+●Projected coursework (courses the student plans to take to complete their degree)
+●Transfer coursework as approved by the DGS and/or your academic advisor.
+
+For Master's degree candidates, this plan should be filed prior to the student’s final semester. Courses used
+to obtain the M.S. can be applied to the Computer Science Ph.D. program as well, with the exception of
+CSCI 8760 and CSCI 8777, M.S. thesis credits. To submit your GPAS planner, please refer to instructions
+on One Stop’s website.
+
+15
+
+Once received and approved by the Graduate Program Coordinators, this milestone will be marked as
+complete within the next 1-2 business days. Once this is complete, students can continue with the next
+degree completion step of recording their final exam committee members.
+
+Non-CSCI courses must count for an approved minor or the elective requirement. If these courses are
+from a department outside of the College of Science and Engineering, they need to be pre-approved by
+the GPC.
+
+Only 5xxx and 8xxx level courses will be accepted. No courses for which a student has received a grade
+below a C- may count towards any degree. If CSCI 5991/8991 independent study or CSCI 5994/8994
+directed research credits are used, a separate sheet submitted with the GPAS planner must explain the
+nature of the research or independent study. Consult with the GPC before registering for any class that
+falls outside of CSCI coursework or related fields as outlined by this handbook.
+
+All courses taken from the Department of Computer Science and Engineering must be taken A-F unless
+they are only offered S-N. Courses in other departments may be taken S-N; however, the total number of
+credits taken S-N cannot exceed one-third of the total graded course credits.
+
+Any credits that qualify to be transferred from an outside institution must be approved before the GPAS
+Planner is submitted. Any approved transfer work will be listed with a grade of “S” (pass) and doesn’t
+count towards the student’s GPA. Only credits from accredited schools with comparable graduate degree
+programs will be approved for use in a Department of Computer Science & Engineering graduate degree
+program. There is a limit of 11 credits that can be transferred from an outside institution.
+
+Transfer credits from outside computer science may be approved for supporting program or minor
+program coursework and consultation with the relevant University of Minnesota program may be
+required. Credits transferred from other institutions must be at the graduate level and have been taught by
+faculty authorized to teach graduate courses.
+
+No more than 11 credits of coursework taken as a non-degree seeking student can be transferred to either
+the M.S. or Ph.D. programs.
+
+For a Graduate Degree Checklist, please visit the relevant graduate school site here.
+
+For information on international transfer coursework review, please visit this computer science site on this
+topic.
+
+g. Computer Science Integrated Program (IDP) Students
+In most aspects, students entering the Computer Science MS program through our Integrated Program
+will be treated exactly the same as other Computer Science MS students and will follow the same exact
+policies and procedures detailed above to pursue a Plan A, B, or C. Some specific IDP policies and
+procedures are listed below:
+
+16
+
+IDP Credit Transfer Limit/Minimum Graduate Student Career Time/No Double Dipping Rule
+● Students can transfer a maximum of 16 credits to the graduate program taken during their
+integrated senior undergraduate year.
+● Students must spend a minimum of two semesters as graduate students after the completion of
+their undergraduate degree.
+● Coursework applied to the graduate degree must be taken at the graduate level (i.e., 5xxx or
+above)
+● Credits being applied to the Computer Science Master’s taken while the student is an
+undergraduate for use in the integrated program can also be applied later to a Computer Science
+Ph.D. within our department if a student applies and is admitted.
+● Credits cannot also be applied to the undergraduate degree (i.e., no “double-dipping”).
+● Students may only use credits taken after being officially admitted to the Integrated Program for
+transfer to the graduate degree.
+● Students cannot retake a course for their graduate degree if they have already taken that course as
+an undergraduate student.
+
+Undergraduate Degree Completion Rules
+● The undergraduate degree and graduate degree cannot be awarded simultaneously.
+● Students who become off track to graduate in four years from their bachelor’s program may have
+their admission to the integrated MS program revoked.
+
+Newly Admitted Student Checklist
+To help better understand the process and keep track of necessary steps, students who are admitted to the
+integrated program should use this checklist. Students should email this form
+(z.umn.edu/transfercreditstograd) to csgradmn@umn.edu after the undergraduate degree is cleared to
+move credits to the graduate program. Signatures for this form are needed at the time of student
+submission.
+
+17
+
+18
+
+2. Requirements for Data Science M.S. and Post-Baccalaureate Certificate
+Programs
+
+a. Credit Requirements
+The M.S. in Data Science program provides a strong foundation in the science of Big Data and its
+analysis by gathering in a single program the knowledge, expertise, and educational assets in data
+collection and management, data analytics, scalable data-driven pattern discovery, and the fundamental
+concepts behind these methods.
+
+Students who graduate from this regular 2-year master's program will learn the state-of-the-art methods
+for treating big data, be exposed to the cutting-edge methods and theory forming the basis for the next
+generation of big data technology, and will complete a project demonstrating that they can use the
+fundamental concepts to design innovative methods for new application areas arising from business,
+government, security, medicine, biology, physical sciences, and the environment.
+
+The Data Science M.S. is a Plan B track program with a capstone project culminating in a final written
+report and oral presentation at an annual Data Science Poster Fair. The program requires a total of 31
+credits consisting of 6 credits each from the 3 emphasis areas: statistics, algorithmics, and
+infrastructure/large-scale computing; 1 credit of research colloquium; 3 credits for the capstone project;
+and elective coursework to reach the 31 credit total. In addition, one course for the degree must be one,
+3-credit 8xxx level course. University of Minnesota policy states that for Plan B students, a minimum of
+20 credits must be taken while enrolled as a degree-seeking student in the Data Science graduate program.
+Those 20 credits cannot be applied to degree requirements in any other graduate program, with the
+exception of the Computer Science Ph.D.
+
+Students take 2 courses from each of 3 tracks for a total of 18 credits:
+
+Statistics Track (6-8 cr: take 2 courses, at least 1 of which is from Tier I).
+Tier I Courses
+● STAT 5101 - Theory of Statistics I OR MATH 5651 - Basic Theory of Probability and Statistics
+● STAT 5102 - Theory of Statistics II
+● STAT 5302 - Applied Regression Analysis
+● STAT 5401 - Applied Multivariate Methods
+● STAT 5511 - Time Series Analysis
+● STAT 8051 - Applied Statistical Methods 1: Computing and Generalized Linear Models
+● STAT 8101 - Theory of Statistics I
+● STAT 8102 - Theory of Statistics II
+● PUBH 7401 - Fundamentals of Biostatistical Inference
+● PUBH 7402 - Biostatistics Modeling and Methods
+● PUBH 7440 - Introduction to Bayesian Analysis
+Tier II Courses
+
+19
+
+● AST/STAT 5731 - Bayesian Astrostatistics
+● PUBH 7405 - Biostatistics Regression
+● PUBH 7406 - Advanced Regression and Design
+● PUBH 7407 - Analysis of Categorical Data
+● PUBH 7430 - Statistical Methods for Correlated Data
+● PUBH 7460 - Advanced Statistical Computing
+● PUBH 7485 - Methods for Causal Inference
+● PUBH 8401 - Linear Models
+● PUBH 8432 - Probability Models for Biostatistics
+● PUBH 8442 - Bayesian Decision Theory
+● STAT 5052 - Statistical and Machine Learning
+● STAT 5201 - Sampling Methodology in Finite Populations
+● STAT 5303 - Designing Experiments
+● STAT 5421 - Analysis of Categorical Data
+● STAT 5601 - Nonparametric Methods
+● STAT 5701 - Statistical Computing
+● STAT 8112 - Mathematical Statistics II
+● EE 5531 Probability and Stochastic Processes
+● EE 8581 - Detection and Estimation Theory
+● Any course from a list of STAT/Biostat 5xxx/8xxx classes (but not STAT 5021) with approval.
+
+Algorithmic Track (6 cr: take two courses, at least one of which is from Tier I)
+Tier I Courses
+● CSCI 5521 - Introduction to Machine Learning (formerly Pattern Recognition)
+● CSCI 5523 - Introduction to Data Mining
+● CSCI 5525 - Machine Learning
+● EE 8591 - Predictive Learning from Data
+● PUBH 7475 - Statistical Learning and Data Mining
+● PUBH 8475/STAT 8056 - Statistical Learning and Data Mining
+Tier II Courses
+● CSCI 5302 - Analysis of Numerical Algorithms
+● CSCI 5304 - Computational Aspects of Matrix Theory
+● CSCI 5511 - Artificial Intelligence I
+● CSCI 5512 - Artificial Intelligence II
+● CSCI 5527 - Deep Learning: Models, Computation, and Applications
+● CSCI 5609 - Visualization (renumbered from CSCI 5109)
+● CSCI 8314 - Sparse Matrix Computations
+● CSCI 8581 - Big Data in Astrophysics
+● EE 5239 - Introduction to Nonlinear Optimization
+● EE 5251 - Optimal Filtering and Estimation
+● EE 5389 - Introduction to Predictive Learning
+● EE 5391 - Computing With Neural Networks
+● EE 5542 - Adaptive Digital Signal Processing
+
+20
+
+● EE 5551 - Multiscale and Multirate Signal Processing
+● EE 5561 - Image Processing and Applications
+● EE 5581 - Information Theory and Coding
+● EE 5585 - Data Compression
+● EE 8231 - Optimization Theory
+● IE 5531 - Engineering Optimization I
+● IE 8521 - Optimization
+● IE 8531 - Discrete Optimization
+● IE 8564 - Optimization for Machine Learning
+● Any advanced class in Optimization, Game Theory, or topic related to the listed Algorithmics
+courses (with advisor and DGS approval)
+
+Infrastructure Track (6 cr: take two courses, at least one of which is from Tier I).
+Tier I Courses
+● CSCI 5105 - Introduction to Distributed Systems
+● CSCI 5451 - Introduction to Parallel Computing: Architectures, Algorithms, and Programming
+● CSCI 5707 - Principles of Database Systems
+● CSCI 5708 - Architecture and Implementation of Database Management Systems
+● EE 5351 - Applied Parallel Programming
+● EE 8367/CSCI 8205 - Parallel Computer Organization
+Tier II Courses
+● CSCI 5103 - Operating Systems
+● CSCI 5211 - Data Communications and Computer Networks
+● CSCI 5231 - Wireless and Sensor Networks
+● CSCI 5271 - Introduction to Computer Security
+● CSCI 5715 - From GPS and Virtual Globes to Spatial Computing
+● CSCI 5751 - Big Data Engineering and Architecture
+● CSCI 5801 - Software Engineering I
+● CSCI 5802 - Software Engineering II
+● CSCI 8102 - Foundations of Distributed Computing
+● CSCI 8701 - Overview of Database Research
+● CSCI 8715 - Spatial Databases and Applications
+● CSCI 8725 - Databases for Bioinformatics
+● CSCI 8735 - Advanced Database Systems
+● CSCI 8801 - Advanced Software Engineering
+● EE 5355 - Algorithmic Techniques for Scalable Many-core Computing
+● EE 5371 - Computer Systems Performance Measurement and Evaluation
+● EE 5381 - Telecommunications Networks
+● EE 5501 - Digital Communication
+● Any advanced class in Large-scale data management or analysis, or topic related to the listed
+Infrastructure courses (with advisor and DGS approval)
+
+21
+
+Students must take the remaining credits from the following areas:
+Other graduate-level credits to reach a total of at least 31 regular coursework credits. These may include
+related courses from departments in the College of Science and Engineering and the School of Statistics
+(but not STAT 5021).
+● The following PUBH courses may also be used:
+
+○ PUBH 7445 - Statistics for Human Genetics and Molecular Biology
+
+○ PUBH 7461 - Exploring and Visualizing Data in R
+
+○ PUBH 8445 - Statistics for Human Genetics and Molecular Biology
+
+○ PUBH 8446 - Advanced Statistical Genetics and Genomics
+
+○ PUBH 8472 - Spatial Biostatistics
+
+○ No PUBH 4xxx, 5xxx, or 6xxx level courses can be used as electives
+
+● Capstone Project (3-6 cr): This project (1 or 2 semesters) must be supervised by a faculty
+member, with approval by a faculty committee.
+● Colloquium (1 cr). This seminar is a mix of outside speakers and capstone project presentations.
+● 8xxx level requirement:
+○ If completing a one semester capstone project
+■ Students must take at least one 3 credit 8xxx level course if completing a one
+semester capstone project. One semester of DSCI 8760 will not count towards
+this requirement. The 8xxx level course can be from either one of the three track
+requirements or can be an approved elective.
+○ If completing a two semester capstone project
+■ Students can satisfy the 8xxx level requirement by completing a two semester
+capstone project. This requires students to register for DSCI 8760 for two
+semesters.
+TOTAL CREDITS: 31 credits
+Of the required classes, all credits must be 5xxx level or above.
+
+The Data Science field continues to evolve, which means occasionally, new courses are developed and
+may be able to count towards an emphasis area or elective. The most up-to-date list of courses that can be
+used toward Data Science degree requirements can be found on the curriculum page.
+
+Minor
+Requirements for a minor are established by each program. If a student desires to declare a minor, those
+requirements must be met along with the consent of the DGS of the relevant graduate program. The
+Minor Field is defined as a minimum of 6-semester credits of coursework outside the Data Science
+Program in a single department of the College of Science and Engineering (e.g., EE, Math, Stat, IEOR,
+etc.), Management, Cognitive Science, and/or other related fields for a designated minor. The minor is
+awarded by that department, and their requirements for a minor must be met in order to qualify for a
+minor in that field. You must consult with the Data Science Graduate Program Coordinators prior to
+pursuing a graduate minor to ensure it complies with department policies.
+
+22
+
+GPA
+All M.S. students are expected to maintain a GPA of at least 3.25 for all courses listed on their GPAS
+audit for degree requirements and a GPA of 3.0 for all courses taken while in the program. No course for
+which the student has received a grade below a C- can count towards the degree. There is no foreign
+language requirement for this degree.
+
+All requirements for the master’s degree must be completed and the degree awarded within 5 calendar
+years after initial enrollment in the graduate program. Students who are unable to complete the degree
+within the time limits described due to extraordinary circumstances may submit a time extension request
+to the DGS and the college for an extension of up to 12 months.
+
+b. Data Science Committee
+Your M.S. final exam committee must consist of three University of Minnesota-Twin Cities faculty
+members with formal graduate education responsibilities. Two committee members must be from the
+Data Science Program, including your advisor, who serves as committee chair, and one committee
+member from an outside program. All three members cannot be from the same home department. If you
+have a declared minor, the third committee member must be from that department. It is the student’s
+responsibility to discuss appropriate committee members with their faculty advisor, establish contact with
+potential committee members and formalize a final committee with Graduate Student Services and
+Progress (GSSP).
+
+All members of an M.S. committee must have graduate education responsibilities as mentioned above.
+Once members have agreed to serve, the student must submit their names following the link on the
+Degree Completion Steps checklist. This form is routed for faculty advisor and DGS approval and then
+sent to GSSP for final University approval. Committee members cannot be appointed until after the GPAS
+Planner has been approved and entered into the student’s record.
+
+c. GPAS Planner
+Graduate education policy requires that every graduate student file a Graduate Planning & Audit System
+(GPAS) Planner for each degree they are pursuing. The GPAS audit reflects:
+●Completed coursework
+●Projected coursework (courses the student plans to take to complete their degree)
+●Transfer coursework as approved by the DGS and/or your academic advisor.
+
+For Master's degree candidates, the GPAS planner should be filed prior to the student’s final semester.
+Courses used to obtain the Data Science M.S. can be applied to the Computer Science Ph.D program as
+well, with the exception of DSCI 8760, the Data Science Capstone course. To submit your GPAS planner,
+please refer to instructions on One Stop’s website.
+
+23
+
+Once received and approved by the Graduate Program Coordinators, this milestone will be marked as
+complete within the next 1-2 business days. Once this is complete, students can continue with the next
+degree completion step of recording their final exam committee members.
+
+Courses that do not directly satisfy Data Science program requirements must count for an approved minor
+or elective requirement. If these courses are from a department outside of the College of Science and
+Engineering or School of Statistics, they need to be pre-approved by the GPC.
+
+Only 5xxx and 8xxx level courses will be accepted unless otherwise stated. No courses for which a
+student has received a grade below a C- may count towards any graduate degree. If CSCI/DSCI
+5991/8991 independent study or CSCI/DSCI 5994/8994 directed research credits are used, a separate
+sheet submitted with the GPAS planner must explain the nature of the research or independent study.
+Consult with the GPC before registering for any class that falls outside of DSCI coursework or related
+fields as outlined by this handbook.
+
+All courses taken from a department affiliated with the Data Science program must be taken A-F unless
+they are only offered S-N.
+
+Any credits taken prior to admission into the Data Science program that qualifies to be transferred must
+be approved before the GPAS planner is submitted. Any approved transfer work will be listed on the
+GPAS audit but doesn’t count towards the student’s GPA. Only credits from accredited schools with
+comparable graduate degree programs will be approved for use in the Data Science degree program.
+There is a limit of 11 credits that can be transferred from an outside institution.
+
+Transfer Credits from outside Data Science fields may be approved as supporting program or minor
+program courses and consultation with the relevant University of Minnesota program may be required.
+Credits transferred from other institutions must be at the graduate level (post-baccalaureate), have been
+taken in pursuit of a graduate level degree, and have been taught by faculty authorized to teach graduate
+courses.
+
+No more than 11 credits of coursework taken as a non-degree seeking student can be transferred to either
+an M.S. or Ph.D. program. Graduate credits taken during a student’s undergraduate education cannot be
+counted toward a graduate degree (this includes graduate-level classes).
+
+For the details on the steps students must take to apply to graduate, please visit the graduate school
+website for the Degree Completion Steps checklist.
+
+For information on international transfer coursework review, please visit the department’s site on this
+topic.
+
+24
+
+d. Capstone Project
+Students must complete a capstone project supervised by a faculty member. One of the key features of the
+M.S. in Data Science curriculum is a capstone project that makes the theoretical knowledge gained in the
+program operational in a realistic setting. During the project, you will go through the entire process of
+solving a real-world problem, from collecting and processing real-world data to designing the best method
+to solve the problem, and finally, to implementing a solution. The problems and datasets you’ll engage
+with will come from a real-world environment identical to what you might encounter in industry,
+academia, or government. Examples of projects and the wide variety of topics they cover can be found on
+the Research page.
+
+Students will choose their project in consultation with their advisor. This project can be part of a larger
+research program as described on the Research page, a project supervised by another professor at the
+University, or may be a project associated with the student's ongoing degree program or employment. In
+any case, the Capstone must be a self-contained project that can be presented orally and in writing to the
+public. The project is completed by a written report of approximately 20 to 30 pages and participation in
+an annual Data Science Poster Fair. An oral defense may also be requested by the student's faculty
+advisor. The project will then be reviewed by the student’s final exam committee. In addition to the
+capstone report, students will register for the 3-credit Capstone course during a semester that is deemed
+appropriate by the student and their faculty advisor. A grade of “I” will be entered until the final review is
+completed, at which point, a final grade will be awarded by notifying the DGS of the final result.
+
+To sign up for the Plan B Capstone course (DSCI 8760), students must first identify a faculty advisor and
+agree on a title for the Plan B project. Once this is established, the student will submit the Declaration of
+Advisor and Capstone Project Title Form. This form can also be found on the Data Science website.
+Once submitted, the proposed advisor will be contacted to confirm, and the DGS will review and approve
+the project. The student will be issued a permission number for the course via email. The listed advisor
+then becomes the advisor of record for the student. Please note that the GPAS planner must be submitted
+at least one semester before the capstone project defense.
+
+The student and advisor should discuss and determine appropriate members for the committee and verify
+that they have graduate education responsibilities and are willing to serve. The student should then go
+online to appoint them to the committee after the GPAS planner has been approved. This is the
+committee that will serve as the final exam and Final Project committee. The exam will consist of the
+final written report. The student may also be asked to present their project to the committee, other
+students as part of a seminar, or another forum open to the University community. The Final Exam form
+should be obtained and circulated to the faculty committee members along with the final capstone project
+report. It is the student’s responsibility to ensure this is done. This form is included in the degree
+completion steps checklist, which can be requested any time after the GPAS planner has been approved
+and the final exam committee has been officially recorded. The committee members will indicate their
+satisfaction or dissatisfaction with the defense on the final exam form.
+
+25
+
+e. Poster Presentation Requirement
+Every Data Science M.S. student is required to present their work in a public forum prior to graduation.
+Typically, this is done at the Data Science Poster Fair held every spring semester. There will also be an
+opportunity for students to complete this requirement in the fall as needed. Most students will present a
+research poster based on their capstone project work. Presenting at a different event is possible and should
+be done in close consultation with the Graduate Program Coordinators.
+
+Students should submit their written report to their final exam committee and have a final decision
+recorded as soon as possible following their poster presentation. These can be completed in the following
+semester if needed. If a report is not submitted and a final decision is not recorded by the subsequent
+semester’s program-sponsored poster presentation opportunity, the student will be required to present a
+new poster to reflect updated work on their project. For example, a student who presents at the Spring
+poster fair should complete their written report and have a final decision recorded by their final exam
+committee by the next poster presentation event the subsequent Fall semester.
+
+f. Post-Baccalaureate Certificate in Data Science
+The Post-Baccalaureate Certificate is a program designed for students seeking expertise in methods
+managing and analyzing Big Data in an abbreviated four-course program. The certificate program is a
+valuable alternative for those who do not wish to pursue a full-fledged Masters of Science degree in this
+area. The Data Science Certificate is typically completed in two semesters, and admitted students are free
+to make progress at their own pace. The certificate is typically completed on campus; however, students
+have the option to complete many of the required courses through distance learning using our regular
+courses taken through UNITE. The distance learning courses are taken simultaneously with regular
+on-campus students and carry the same graduate credits as on-campus courses. Courses completed after
+admission to the Certificate program that satisfies program requirements can be applied to the Master’s of
+Science in Data Science if accepted into that program.
+
+Academic Requirements
+The academic program for the Post-Baccalaureate Certificate consists of four courses (a minimum of 12
+credits). Students must complete one Tier I course from each Data Science track. A fourth elective course
+must be listed as a Tier I or Tier II course in any of the three Data Science tracks or a listed elective.
+Students must achieve a 3.0 GPA, including any courses taken to fulfill a missing admissions prerequisite.
+Courses may be taken on-campus or remotely via UNITE. All courses used for the Data Science
+Post-Baccalaureate must be taken on the A-F grading scale. Please note that if a student enrolls in UNITE
+courses during any given semester, they will pay graduate tuition at the resident rate plus a UNITE fee,
+regardless of where the student resides.
+
+Transfer to the M.S. Degree
+Students enrolled in the Certificate program are encouraged to apply for the Data Science M.S. and will
+receive priority consideration, though admission is not guaranteed. Students are expected to complete
+coursework in the Certificate program at a minimum for one semester before consideration for the M.S.
+program. Grades are needed in order to determine one’s eligibility to transfer. Any course taken while in
+
+26
+
+the Certificate program can be applied to the M.S. program if the student is later admitted to the Data
+Science M.S. degree.
+
+Degree requirements for the Data Science M.S. program are different, including a higher minimum GPA
+of 3.25. A student maintaining a minimum GPA of 3.25 in their courses for the Certificate may apply for
+the M.S. degree through the regular admissions cycle and may use all the same application material
+originally submitted as part of an application to the Certificate program, plus a letter from a U of MN
+faculty member. Please be aware that any student who wishes to pursue the M.S. degree after enrolling in
+the Certificate Program will need to complete a new application for the appropriate admit term.
+
+27
+
+28
+
+3. Requirements for the Computer Science Doctoral Degree (Ph.D) Program
+All requirements for the Ph.D degree must be completed in a timely manner. University policy requires
+that all requirements for the doctoral degree must be completed and the degree awarded within eight
+calendar years after initial enrollment in the graduate program. A petition may be submitted to the College
+of Science and Engineering to extend this time limit; an extension is not guaranteed.
+
+a. Credit Requirements
+The Computer Science doctoral program requires a minimum 31 course credits, of which 16 must be
+courses with a CSCI designator taken within the Computer Science program. Mandatory courses include
+5 breadth courses and 1 credit of Colloquium. Credits used to obtain a master's degree may be used to
+obtain a doctoral degree insofar as the mandatory minimum credits within the program are met. The
+University of Minnesota requires that a minimum of 12 credits must be taken at the University after
+beginning a doctoral program, a requirement that can not be waived. This includes transfer students and
+students who have pursued a separate graduate or undergraduate level degree at the University of
+Minnesota. A limit of two courses transferred from an outside institution may be applied to the breadth
+requirement for the Computer Science Ph.D. program with advisor and DGS approval. The specific
+breadth category is approved by the DGS. Remaining approved transfer credits will be used as elective
+credits.
+
+The Ph.D. program also requires at least six credits in a supporting program or 12 credits in a minor field.
+Students who wish to use additional CSCI courses to fulfill the supporting program requirement must
+seek approval from the GPC. A minor must also be approved by the DGS of the program from which the
+minor is taken.
+Each student must complete 55 total credits of graduate-level coursework to include:
+● 16 graduate credits from 5xxx or 8xxx courses with a CSCI designator to include the following
+- 5 breadth courses (15 credits), a limit of two may be transferred from an outside
+institution with DGS approval.Transfer work will not count towards the 16 CSCI
+credit requirement.
+- 1 credit of CSCI Colloquium (CSCI 8970 )
+- CSCI 8001/8002 unless advised otherwise by research advisor (3 credits)
+● 6 credits of supporting program coursework or 12 credits from a minor program
+● Other graduate-level credits to reach a total of at least 31 credits which may include related field
+courses from programs other than CS or courses for a graduate minor.
+● 24 credits of CSCI 8888: Doctoral Thesis Credits
+
+A Computer Science doctoral student may use a maximum of 6 independent study/directed research
+credits (CSCI 5991/8991 independent study or CSCI 5994/8994 directed research) in their plan.
+
+The Graduate School requires a minimum of 24 thesis credits (to be taken after passing the preliminary
+oral exam) in addition to course credits. There is no foreign language requirement for doctoral students in
+the Computer Science program.
+
+29
+
+The Minor Field is defined as a minimum of 12 semester credits of coursework outside CS in a single
+department of the College of Science and Engineering (e.g., EE, Math, Stat, IEOR, etc.), Management,
+Cognitive Science, and/or other related fields for a designated minor. The minor is awarded by that
+department, and their requirements for a minor must be met in order to qualify for a minor in that field.
+The minor must be declared before passing the Preliminary Oral Examination.
+
+The Supporting Program is defined as a minimum of 6-semester credits of coursework outside CSCI in a
+field within the College of Science and Engineering (e.g., EE, Math, Stat, IEOR, etc.), Management,
+Cognitive Science, and other related fields. These courses should contribute to the student’s research or
+career goals. You must consult with the GPC if you are considering courses in a department outside the
+College of Science and Engineering. Students who wish to use additional CSCI courses to fulfill the
+supporting program requirement must seek approval from the GPC.
+
+b. Graduate Planning & Audit System (GPAS) Planner
+All CSCI courses included in the GPAS Planner must be taken A-F if the A-F grading basis is offered. All
+major credits must be 5xxx or above. Students must maintain a minimum GPA of 3.45 on courses
+appearing in the GPAS Planner, and no courses with a grade below a C- can be included. The GPAS
+Planner must be submitted before a student can submit their WPE report, typically prior to the fourth
+semester in the program. Students must complete the courses listed on the doctoral GPAS Planner with a
+GPA of at least 3.45. No course for which a grade below a C- can be counted towards the doctoral degree.
+
+c. Doctoral Qualifying Examination Procedures
+The Written and Oral Preliminary examinations are considered the first department-wide evaluation of a
+student's research ability in the Ph.D. program. Students are expected to take the Written Preliminary
+Examination by the end of their second year in the Ph.D. program (however, with the support of their
+advisor, students may petition the Director of Graduate Studies for an extension).
+
+To be eligible to take the WPE/OPE, students must have an approved GPAS Planner on file with the
+GSSP Office and are expected to have satisfied the Background and Breadth Course Requirements.
+Students are expected to pass the two exams by the end of their third year in the program.
+
+In preparation for the WPE and OPE, all Ph.D. students are expected to take the introduction to research
+courses CSCI 8001/ 8002 (Introduction to Research in Computer Science). Students will be enrolled in
+8001 when they enter the Ph.D. program. These courses are designed to assist students in developing their
+research skills and prepare to begin their first major research project or paper.
+
+WPE/OPE Committee Composition. The written and oral preliminary examination committee consists of
+4 individuals, 3 of which are from their major:
+● The student's faculty advisor, who can not serve as chair.
+● 1 additional faculty member from the Computer Science and Engineering department.
+This individual typically serves as the committee chair.
+
+30
+
+● 1 faculty member from outside of the CSCI department. If you are pursuing a minor, a
+faculty member from that department must be on your committee.
+● 1 committee member appointed by the DGS from a pool of departmental faculty with
+departmental representative duties.
+All members serving on a committee must have Graduate Education Responsibilities.
+
+If it is relevant and feasible, an individual from an outside university or from industry with whom you
+have been collaborating may serve on your committee. In this case, the department requires the following
+material to approve the outside committee member:
+● A short narrative that details why this individual would be a good addition to your committee.
+● A copy of that person’s CV.
+● Written confirmation that they agree to serve on your committee(s).
+
+Upon receipt of this information, the department will request approval of the committee member from the
+Associate Dean of Graduate Education in the College of Science and Engineering. Questions regarding
+this process should be directed to the Graduate Program Coordinators. Once a student's committee has
+been determined, the committee must be officially assigned via an online portal at the graduate school
+website.
+
+The committee assignment cannot be submitted until after you have received notification that your GPAS
+Planner has been approved and entered into a University-wide database. A student's committee must be
+approved by the faculty advisor, the Director of Graduate Studies, and the College.
+
+Preliminary Written Exam (WPE)
+The report must consist entirely of material that is independently written by the student, and the student
+should be the sole author of the report. The report should be of a length similar to a medium-length
+conference publication, that is about 4,000-8,000 words, not including references (equivalent to 6-10
+pages following ACM SIG Proceedings format). A research paper can be attached as an appendix.
+
+After the WPE has been initiated, the student should allow for at least two weeks for the paper to go
+through the review process. Once a decision has been rendered to the Director of Graduate Studies, the
+student will be alerted to the outcome of the examination. A student who passes the WPE may continue
+on to schedule the Preliminary Oral Examination and be given the next steps. A student who does not pass
+the WPE may or may not be given the opportunity to retake the examination depending on the decision of
+the
+WPE committee.
+
+The following examples are the most common WPE report submissions:
+• A written report based on a completed research project that was completed while the student was
+a graduate student at the University of Minnesota. The student must be the sole author listed,
+and the report should provide additional information and context for the research and work
+produced. A (published) research paper can be attached as an appendix but can be ignored by the
+committee.
+
+31
+
+• Literature review. A careful and insightful review of research in the student's specialty. This
+review should demonstrate a student's understanding of key research topics and methods in the
+area and show that the student can identify interesting open research problems and appropriate
+means to address those problems.
+
+To submit your WPE report for review, the WPE paper must be sent electronically to the Graduate
+Program Coordinators as a PDF attachment to a single message. In the body of this email, you must list
+the full name, title, committee role and University email address of each committee member. The GPC
+will then facilitate the review and relay any questions or concerns the committee may have. The review
+committee has two weeks to review and render a decision on whether to pass, pass with reservations, or
+not pass. Occasionally, the committee will need additional time due to travel or workload, and it is the
+student's responsibility to verify the availability of their committee members. Once a decision has been
+rendered, the student will be alerted to the outcome of the examination and given information on the next
+steps.
+
+Possible outcomes of the exam:
+The committee may pass, pass with reservations, or fail the student. If the student fails, the committee
+may or may not choose to give the student another chance to pass the exam. A student who passes the
+WPE may continue to schedule the Preliminary Oral Examination. A student who does not pass the WPE
+may or may not be given the opportunity to retake the examination depending on the decision of the WPE
+committee. If the decision is not to pass and not allow a second attempt, the student will be terminated
+from the Ph.D. program. If a student fails to pass the WPE after two official attempts, the student will be
+terminated from the Ph.D. program.
+
+Preliminary Oral Exam (OPE)
+Following the satisfactory completion of the WPE, a student may officially schedule the time and date for
+the Preliminary Oral Examination. You must schedule the preliminary oral examination with Graduate
+Student Services and Progress (GSSP) online as soon as the date is set, but no later than one week prior to
+the examinations. Once you schedule online, a confirmation email will be sent to your UMN email
+account. At least one week prior to the exam, you will receive an email from GSSP with information
+regarding outstanding oral exam requirements, how to fulfill the requirements, and/or the status of the
+online exam recording form. GSSP verifies that all examination requirements have been completed before
+releasing the doctoral oral exam form. Please note that you are responsible for scheduling and confirming
+the times and places of the examinations with all committee members.
+
+The online reporting form will be completed by the OPE committee chair on behalf of the entire
+committee immediately following the conclusion of the examination. Upon passing the OPE, a student is
+admitted to doctoral candidacy and able to register for doctoral thesis credits. Students must pass the
+Preliminary Oral Examination before the end of the second week of any given semester in order to
+register for thesis credits in that same semester. If this is not attainable, the student should contact the
+GPC to determine if a late add for doctoral thesis credits can be approved. Failure to do so will mean the
+student must wait for the following semester to enroll in doctoral thesis credits.
+
+32
+
+Oral Preliminary Exam Scope and Format:
+The student will present the material contained in their written report to their committee. The committee
+will question the student about the material in the report as well as directly related material. Questions
+may include subjects like methodology, alternative methods of research, ideas for future work, potential
+problems, and obstacles. The committee is encouraged to probe the student's understanding of related
+material and concepts along with their understanding of the WPE material.
+
+Possible outcomes of the exam:
+The committee may pass, pass with reservations or fail the student. A student must receive at minimum a
+3-1 vote to pass the exam. If a student passes the examination “with reservations," the examination
+committee will provide in writing the conditions that must be met in order to remove the reservations
+within 7 days of the examination. If the student fails, the committee may choose to terminate the student
+or vote unanimously to allow the student to retake the examination. A student is allowed, at most, one
+additional opportunity to pass the Oral Preliminary Examination with the same review committee. A
+student should pass the exam within three years of entry into the Ph.D. program. Additional information
+on conducting the Oral Preliminary Examination can be found here.
+
+Relationship to a student’s M.S. research (Plan A Thesis / Plan B Report):
+The same piece of research can be used to satisfy both the M.S. (Plan A or B) oral defense requirement
+and the doctoral Oral Preliminary Exam requirements. The student must inform the committee of their
+intent to use the OPE for their M.S. defense when the exam is scheduled and again immediately before
+the defense begins. The committee may request separate presentations for each degree program.
+If a student chooses to incorporate their M.S. defense into the OPE, there are four possible outcomes of
+the exam:
+• The student can pass both exams.
+• The student can fail both exams.
+• The student can pass the M.S., fail the Oral Preliminary Examination, and be given the option to
+retake the Oral Preliminary Examination.
+• The student can pass the M.S., fail the Oral Preliminary Examination, and not be given the
+option to retake the Oral Preliminary Examination.
+
+d. Thesis Proposal Exam Procedures
+The thesis proposal examination should be taken within 1-2 years after passing the Preliminary Oral
+Examination. This examination should be organized around a presentation of a student’s thesis proposal,
+but exam committee members are entitled to test the full range of a student’s expertise to evaluate
+preparation for thesis research and the suitability of the thesis research plan. Students are required to
+provide a copy of the thesis proposal to the committee at least two weeks prior to the examination date of
+their thesis proposal.
+
+The thesis proposal should be a self-contained document providing an overview of the student’s research
+topic and its objective(s), prior related work, the work that the student has already completed, and the
+
+33
+
+work that is being planned for the remainder of the studies. The suggested length of the thesis proposal is
+25-50 pages in a format meeting the university's thesis formatting guidelines.
+
+Committee
+The committee members for the thesis proposal exam should be the same as the preliminary oral exam,
+although the departmental representative can be replaced. The student, in consultation with their advisor,
+should review the committee and verify committee membership by contacting the graduate coordinator if
+any changes are made.
+
+Committee members may vote to pass, pass with reservations, or fail, and a minimum of three passing
+votes are required to pass the exam. Students who fail the examination may be terminated or may be
+allowed, upon the unanimous recommendation of the committee, to retake the examination. No more than
+one re-examination is allowed and must consist of the same committee members. The thesis proposal
+examination is internally administered; students should confirm the date and time of the exam with their
+committee, submit the committee through the department's online scheduling form, and contact the front
+desk to reserve a space if you require assistance. After you submit your committee, you will be sent a
+Thesis Proposal Exam Reporting Form. You must return the form, with all signatures, to the graduate
+coordinator via email (csgradmn@umn.edu) within 24 hours of the examination. If your exam falls
+outside of the normal business hours, on a weekend or holiday, you must submit your form on the
+following business day.
+
+e. Final Thesis Exam and Defense
+The student is responsible for scheduling the thesis defense with their committee members and notifying
+the GSSP office at least one week prior to their defense date. The GSSP office will grant access for the
+online "Final Oral Examination Report Form” to the chair of the committee; this cannot be the advisor. It
+is wise for the student to verify that this form was received by the Chair of the committee.
+
+The Department of Computer Science requires all Ph.D. students to hold their final thesis defense within
+ninety days of obtaining approval from all assigned committee members on the electronic Reviewers
+Report form, which confirms that the thesis is ready for defense. Those who fail to meet this deadline
+must obtain the signatures of their committee members again to restart the 90-day clock.
+
+The Graduate School has adopted a policy of making any thesis defense for doctoral candidates open and
+available to the public. To ensure complete openness, the Computer Science Program has adopted the
+following policy:
+
+Once the readers have approved the thesis, one copy must be made available for public perusal, preferably
+online. The availability of this copy, along with the time and place of the thesis defense, must also be
+announced in writing through an email message to graduate faculty and students at least one week prior to
+your defense date. This announcement must contain a one-page descriptive abstract of the thesis to be
+defended, the name of the advisor, and the URL of the thesis. This information should be sent to the
+Graduate Coordinator for distribution. The GPC can also answer any last-minute questions at this time.
+
+34
+
+Possible outcomes of the exam
+The thesis defense final oral examination is Pass/Fail. It is important to note that the student only has one
+opportunity to take the final oral examination. To be awarded a Ph. D degree, the student must receive no
+more than one dissenting vote from the total examining committee. Failure to pass the final thesis defense
+will result in a student's termination from the program.
+
+Post Defense
+Following the successful completion of the final thesis exam and oral defense, the student must complete
+a few remaining tasks to receive their degree. All necessary edits and additions to the text of the thesis as
+requested by the committee must be completed before it can be published. All requirements pertaining to
+the submission of thesis copies must be observed, including submitting one hard copy of the thesis and
+signature page, with your advisor’s signature, to the GSSP office. The department also requests a bound
+copy of the thesis. Upon departure, the student must verify their address is correct on their account,
+submit the name of the first employer (after graduation), and return keys for their office and/or the labs.
+
+The GSSP office has provided a document that outlines the Ph.D. Completion Procedures.
+
+f. Annual Review
+University policy mandates that graduate programs conduct an annual review of all Ph.D. students in their
+doctoral programs. During the fall semester, students and their advisors in the Computer Science Ph.D.
+program are required to complete the Annual Review Assessment. All assessments will be reviewed by a
+faculty committee and/or the DGS. Each student's progress will be recorded and compared to
+recommended timelines for completing institutional milestones set by the university, college, and
+department. Those students who deviate considerably from these recommended timelines for completing
+milestones and the generally accepted timeline for degree completion will be discussed by the faculty as a
+whole. If considered appropriate, a student may be required to complete specific tasks within a designated
+timeframe to remain in the program. These tasks and benchmarks will be communicated to the student
+and their faculty advisor in detail.
+
+35
+
+36
+
+FINANCIAL SUPPORT
+
+a. Teaching Assistantships
+The Computer Science and Engineering Graduate Program provides financial support to many of its
+doctoral students through teaching assistant appointments. The number of such appointments fluctuates
+based on a number of financial considerations and variations in enrollment. Unfortunately, not all students
+applying for such appointments can be accommodated.
+
+New students are awarded teaching assistantships as part of the admissions process. Continuing students
+may apply in a later semester to be considered for TA positions. The opening date for application
+submission will be announced through the grad student mailing list. Any continuing students who did not
+apply during the previous spring semester are welcome to submit an application for the current academic
+year anytime during the summer and fall terms. These applications will be pooled with those submitted
+the previous spring and will be considered for any openings that become available during the current
+academic year. TA application forms are available online.
+
+Summer Session teaching assistants are selected from students who have served as teaching assistants in
+the previous academic year. These students will be notified of summer TA opportunities during the
+preceding spring semester.
+
+Appointments are based on a number of criteria. The primary criteria are
+● Language ability and communication skills. TA applicants must be able to speak and write well,
+explain CS concepts clearly, relate well to students, etc. Students whose native language is not
+English must pass the University’s English requirements prior to receiving a TA appointment. See
+the Center for Educational Innovation for more information.
+● Teaching experience and quality of past TA performance. Students with outstanding past
+performance teaching or serving as a TA will be given preference for TA appointments.
+● Departmental need. Each year there are a few courses for which it is difficult to find qualified TAs.
+Applicants with demonstrated experience in these courses will be given preference. The courses that
+fit this profile change each term, and it is not possible to predict future needs.
+● Ph.D. vs. Masters: the department gives preference in TA offers to Ph.D. students. M.S. students are
+considered if there are no suitably qualified Ph.D. students available. (Students currently in the M.S.
+program who are in transition to the Ph.D. program are not considered Ph.D. students until the
+change is officially completed. Moreover, the department usually allows such a change only with
+strong faculty backing, which usually implies that the involved faculty member(s) will support the
+student with a research assistantship, rather than having the student rely on a teaching assistantship.)
+MCS students are not eligible for CS&E TA appointments.
+● Degree Progress: students making substandard progress have lower priority for TA positions.
+
+37
+
+Most appointments are for 50% on a full-time basis; some may be at 25% (or, on rare occasions, for other
+percentages such as 12.5%). A 50% appointment provides a 100% tuition benefit, a 25% appointment
+gives a 50% tuition benefit. For more detailed information, please refer to the Graduate Assistants
+Employment page. Graduate assistant salaries vary from year to year. For current salary figures, please
+see the section on salary ranges.
+
+Tuition benefits are based on the duration, percentage of appointment, and your job classification. The
+benefit you receive is prorated based on this. Generally, you will likely receive a tuition waiver for
+double the percentage of your appointment. For example, a 50% appointment for the entire semester
+would receive a 100% tuition benefit based on the Graduate, and professional tuition structure found here:
+Graduate School's tuition band The tuition waiver you receive will be capped at the highest tuition rate
+you are eligible for. For more detailed information regarding tuition benefits, please refer to the Graduate
+Assistant Employment page.
+
+A 50% appointment for the entire semester will cover 100% of the tuition for the "Graduate and
+Professional" rate listed on this One Stop website. Data Science MS students with assistantships should be
+aware that they will be responsible for any tuition costs if they take a credit load which makes their tuition
+bill higher than the Graduate and Professional rate due to the specific Data Science program per credit
+hourly rate. Data Science tuition rates are listed on One Stop’s website under the College of Science and
+Engineering.
+
+Fifty percent (or half-time) teaching assistants (TAs) are expected to provide an average of 20 hours per
+week of service, and twenty-five percent (or quarter-time) TAs 10 hours. The workload is not constant,
+being lighter some weeks and heavier others, such as the weeks around examinations. A teaching
+assistant's specific duties are assigned by the instructor. These may include but are not limited to
+conducting laboratory or recitation sessions, assisting students with laboratory and homework
+assignments, grading assignments and examinations, and assisting the instructor with the preparation of
+course materials. In addition, depending on a TA's experience with the course materials or the particular
+instructor, the TA may be required to attend the lectures and/or do all the assignments.
+
+Teaching assistants must be enrolled for a minimum of six credits each semester, with the exception of
+doctoral candidates (those who have passed the preliminary oral examination for the Ph.D. degree and
+have completed all Doctoral thesis credits) who must enroll for a minimum of one credit (CSCI 8444).
+Please be aware that additional registration requirements may be imposed by entities outside of the
+Graduate School. International students should check with the International Student & Scholar Services
+office for any additional requirements related to their visa status.
+
+International students on F-1 and J-1 visas are not allowed to be employed more than 20 hours per week
+during the academic year. This is a regulation of the Immigration and Naturalization Service (INS), not
+the University of Minnesota. The INS has unequivocally stated that Assistantships are considered
+employment and are subject to the 20-hour-per-week rule.
+
+38
+
+The Computer Science and Engineering Program participates in TA training and orientation programs that
+are sponsored by the Center for Educational Innovation of the University of Minnesota. Teaching
+assistants will be notified if such programs are mandatory. Even when they are optional, students are
+urged to attend them.
+
+Additional information on teaching assistantships is available in the Graduate TA handbook. This
+includes information on the offer process and criteria that will be useful to prospective TAs, as well as
+rules and teaching tips that current TAs should be aware of.
+
+Teaching Assistantship Departmental Policy:
+As a matter of department policy, TA appointments aim to fulfill the following:
+1. To limit eligibility for graduate TA appointments to six total semesters. This is irrespective of
+the percentage of appointments. However, summer TA appointments are not included in this
+count.
+2. To make as many 50% appointments as possible for the whole academic year as are consistent
+with budgetary prudence and the known and confidently anticipated needs of the Department.
+3. To make the above appointments before the end of the spring semester of the year preceding the
+year of appointment.
+4. To save at least eight appointments for new students and fill the balance of open positions with
+continuing students. New student appointments are made during the admission process based on
+merit.
+5. To allow new students not appointed to file applications for spring consideration.
+6. To make summer appointments from the pool of students who had an appointment during the
+preceding academic year.
+7. To minimize the number of combined RA-TA appointments and split assignments.
+8. To enforce departmental rules regarding eligibility, total percentage of appointment, and degree
+progress in an objective manner consistent with the needs of the Department.
+9. That the total TA/RA support from all sources does not exceed 50% in any semester (including
+summer sessions) for anyone with a CS TA appointment. Exceptions to this policy can be
+granted only by the Department Head in advance and only in extraordinary circumstances.
+10. Students who have a record of cheating will not be given TA appointments.
+
+b. Research Assistantships
+Computer science graduate students are eligible for appointments to the position of research assistant
+through various research grants and contracts held by faculty members. Such appointments are
+recommended by the principal investigators and not by the DGS or the Graduate Program Coordinators.
+Accordingly, students who are interested in being a research assistant (RA) should contact faculty
+members directly and indicate their interest in working with them on their research. Once a student has
+demonstrated their ability to contribute to the research, the possibility of an appointment can be discussed.
+However, most faculty members select research assistants from among their degree advisees and
+outstanding students in their research seminars. Research assistantships count as part of the total
+
+39
+
+departmental support and are similar to TA appointments in regards to the remission of tuition. The
+principal investigator determines the duties of each RA.
+
+Research assistants must be enrolled in a minimum of six credits each semester, with the exception of
+advanced doctoral candidates (those who have passed the preliminary oral examination for the Ph.D.
+degree and completed all 24 Doctoral thesis credits). These students must enroll in a one-credit special
+registration course(CSCI 8444). There may be additional registration requirements imposed by sources
+external to the Graduate School, and international students should check with the International Student &
+Scholar Services Office to ensure their compliance with all visa regulations.
+Graduate Education policy requires that all RAs/TAs be registered as full-time students in each fall and
+spring semester, during which they hold appointments of at least 12.5%. It also requires that all RAs/TAs
+be registered for an appropriate number of credits before the end of the second week of classes. RAs/TAs
+who fail to register by this deadline properly will forfeit their assistantship.
+
+The 100% tuition benefit for graduate assistants working an average of 50% time will be the dollar value
+of the Graduate School's tuition band or the dollar value of the Graduate School's one-credit tuition cost
+depending on the student’s payroll class. For a 25% appointment, the tuition waiver will be a 50% waiver
+of the tuition cost, again depending on the student’s payroll class. For more detailed information, please
+refer to the Graduate Assistant Employment web page.
+
+Tuition benefits are based on the duration, percentage of appointment, and your job classification. The
+benefit you receive is prorated based on this. Generally, you will likely receive a tuition waiver for
+double the percentage of your appointment. For example, a 50% appointment for the entire semester
+would receive a 100% tuition benefit based on the Graduate and professional tuition structure found here:
+Graduate School's tuition band The tuition waiver you receive will be capped at the highest tuition rate
+you are eligible for. For more detailed information regarding tuition benefits, please refer to the Graduate
+Assistant Employment page.
+
+A 50% appointment for the entire semester will cover 100% of the tuition for the "Graduate and
+Professional" rate listed on this One Stop website. Data Science MS students with assistantships should be
+aware that they will be responsible for any tuition costs if they take a credit load which makes their tuition
+bill higher than the Graduate and Professional rate due to the specific Data Science program per credit
+hourly rate. Data Science tuition rates are listed on One Stop’s website under the College of Science and
+Engineering.
+
+It is the student's responsibility to be aware of and in compliance with any policy pertaining to their
+appointment. It is also the student's responsibility to be aware of and pay all non-refundable fees
+associated with their academics. If a student cancels a class after the 100% refund deadline, the student is
+responsible for paying the difference in tuition charges. In addition, if a student registers for more than 14
+credits in any semester, the student will be responsible to pay the tuition charged for any credits beyond
+the 14 credit threshold. Advanced Doctoral students who register for CSCI 8444 (Ph.D. FTE) are only
+eligible to register for that one credit and are the only tuition charges that will be paid by their
+assistantship funding package. Students who need to register for additional credits after completing all
+
+40
+
+thesis credits need to discuss their situation with their academic advisor and the graduate program
+coordinators.
+
+It is department policy that the total TA/RA support from all sources does not exceed 50% in any semester
+for anyone with a departmentally assigned TA appointment. Violating this policy is grounds for
+terminating your TA appointment. Only the Department Head can grant exceptions to this policy in
+advance, and only under extraordinary circumstances. Individuals holding a fellowship may be eligible to
+hold a 25% TA position in addition to the fellowship. Please speak with the graduate program
+coordinators for more information.
+
+c. Fellowships
+College of Science & Engineering Fellowships are only available to new students and are awarded as part
+of the admissions process. The Graduate School also offers a variety of fellowships. For more
+information, visit the Graduate School website.
+
+d. Doctoral Dissertation Fellowship
+The program is allowed to nominate a limited number of candidates for Doctoral Dissertation
+Fellowships. Nominations for these awards must be made through the department. To be eligible,
+nominees must have passed the preliminary oral examination and have satisfied a variety of other
+requirements. If you would like to be nominated for this award, please discuss your eligibility with your
+academic advisor.
+
+e. Employment
+Because of their special skills, computer science students may be able to obtain appointments from other
+departments. If a computer science graduate student receives an appointment from another department,
+they are subject to the salary rates of that department. The Computer Science Program is not directly
+involved with such appointments and students should handle all employment-related affairs directly with
+the department or program concerned. Students with appointments in other departments must inform the
+Computer Science and Engineering department during the first two weeks of classes, as failure to do so
+may result in a loss of current and future support from the Computer Science Program.
+
+The College of Science and Engineering (CSE) Career Center lists employment Opportunities Program
+for graduate students. Details are handled directly by the CSE Career Center located at Lind Hall 105.
+
+41
+
+42
+
+REGISTRATION
+
+Graduate student registration dates can be found on the One Stop Student Services website. Students are
+expected to know their registration queue time during the registration period for each semester. This can
+be found on their MyU homepage or through One Stop. Students are required to know and follow
+University registration deadlines and register each fall and spring semester to maintain active student
+status.
+
+a. Special Registration Categories for Graduate and Professional
+Students
+
+To participate as a graduate student at the University and make progress towards your degree, it is
+required that you maintain active student status. In order to remain active, you must register for courses
+every fall and spring term. If you do not register for every fall and spring term, your student status is
+discontinued (considered inactive), and you must apply for readmission if you wish to return. You can
+read more about active status in the leave of absence and reinstatement policy.
+
+As a graduate student, there may be a time when you need to register solely to meet your registration
+requirements and avoid inactive status. Special registration categories are options to help you remain
+active.
+
+The following special registration categories are restricted to graduate and professional students. Speak
+with your faculty advisor or the GPC for more information or to find out what will work best for your
+situation.
+
+GRAD 999: Graduate School Active Status
+GRAD 999 is a zero-credit, zero-tuition registration option intended for graduate students who have
+completed all coursework and (if applicable) thesis credit requirements and who must maintain
+registration to meet the registration requirement. GRAD 999 enrollment serves only to maintain active
+student status. Students with GRAD 999 enrollment are not eligible for financial aid, and this status
+cannot be used for student loan deferment. Students may not hold graduate assistantships while enrolled
+in GRAD 999.
+
+To register for GRAD 999, you must submit written approval from your advisor in an email to
+csgradmn@umn.edu. You must also specify which term you are requesting this status and when you plan
+to graduate. Students can register for GRAD 999 for a maximum of 4 total semesters.
+While registered for GRAD 999, you can:
+● Meet the active status requirement
+● File graduate GPAS Planner; petition; application for degree
+● Take master's final exam; doctoral prelim written/oral exam; doctoral final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+
+43
+
+● Use U Library resources
+
+If you register for GRAD 999, you are not required to pay the Student Services Fee; however, you may
+elect to do so if you wish to use or support the services covered by the fee.
+
+International students are strongly encouraged to confer with the International Student & Scholar Services
+(ISSS) office if they are considering GRAD 999 registration to discuss how to maintain legal status and
+maintain health benefits.
+
+CSCI 8333: Advanced Master's Status (full-time equivalency for master's students)
+CSCI 8333 is a one-credit registration option for eligible master’s students who must certify full-time
+status to be in compliance with the requirements of the University and/or external agencies (e.g.,
+employment as a graduate assistant; loan deferment). Students eligible for 8333 can be employed in one
+of the low-tuition/low-fringe job classes.
+
+To register for CSCI 8333, contact the Graduate Program Coordinators via email at csgradmn@umn.edu
+and specify what term you are requesting. Applications for Advanced Master’s Status must be submitted
+to GSSP by the following deadlines:
+● August 15th for the following fall term
+● December 15th for the following spring term
+● May 15th for the following summer term
+
+While registered for CSCI 8333, you can:
+● Meet the active status requirement
+● File graduate GPAS Planner; petition; application for degree
+● Take master's final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+● Use U Library resources
+● Hold graduation assistantships
+● Carry health insurance, but only if TA/RA on Graduate Assistant Health Plan
+● Retain legal status (international students)
+● Defer loans
+● Receive financial aid
+
+Graduate Student Services and Progress will review applications to ensure that you hold active status;
+have a college-approved GPAS planner on file; have completed all coursework included on the GPAS
+audit – with grades posted to the transcript (exception: Plan B project registrations); and, if you are a
+Master’s Plan A student, that you have completed the 10-credit master’s thesis credit (8777) requirement.
+Upon approval of the 8333 application, the Office of the Registrar will notify you via email (with a copy
+to your DGS).
+
+44
+
+CSCI 8444: Advanced Doctoral Status (full-time equivalency for doctoral students)
+CSCI 8444 is a one-credit registration option for eligible doctoral students who must certify full-time
+status to be in compliance with the requirements of the University and/or external agencies (e.g.,
+employment as a graduate assistant; loan deferment). Students eligible for CSCI 8444 can be employed in
+one of the low-tuition/low-fringe job classes.
+
+Applications for Advanced Doctoral Status must be submitted to the student’s graduate program office for
+review and approval by the DGS. Your advisor must also review the application to determine whether you
+are making satisfactory degree progress. Note: you must submit an application for CSCI 8444 Advanced
+Doctoral Status registration to your graduate program office prior to every term you intend to register for
+CSCI 8444.
+
+While registered for CSCI 8444, students can:
+● Meet the active status requirement
+● File GPAS Planner; petition; application for degree
+● Take doctoral final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+● Use U Library resources
+● Hold graduation assistantships
+● Carry health insurance, but only if TA/RA on Graduate Assistant Health Plan
+● Retain legal status (international students)
+● Defer loans
+● Receive financial aid
+
+In addition to completing all degree program coursework, you will become eligible to apply for the CSCI
+8444 Advanced Doctoral Status registration option the term after you:
+● Successfully complete the preliminary written examination.
+● Successfully complete the preliminary oral examination; signed examination form on file with the
+Graduate Student Services and Progress (GSSP) Office.
+● Complete all coursework included on the GPAS Planner, with grades posted to the transcript.
+● Completed 24 doctoral thesis credits.
+
+CSCI 8666: Doctoral Pre-Thesis Credits
+CSCI 8666 is a registration option for graduate students who must be registered for a specific number of
+credits (usually to be in compliance with the requirements of the University and/or external agencies such
+as employment as a graduate assistant, loan deferment, etc.), and for whom neither coursework
+registration nor the other special registration categories are an option.
+
+Students can register for CSCI 8666 on their own. International students should meet with an ISSS
+advisor to determine if this is an option prior to enrolling in the course.
+
+While registered for CSCI 8666, you can:
+
+45
+
+● Meet the active status requirement
+● File graduate GPAS Planner; petition; application for degree
+● Take doctoral prelim written/oral exam; doctoral final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+● Use U Library resources
+● Hold graduation assistantships
+● Carry health insurance
+● Retain legal status (international students)
+● Defer loans
+● Receive financial aid
+
+CSCI 8777: Master's Thesis Credits
+CSCI 8777 registration is only available for Plan A M.S. students during the semester(s) in which they are
+working on their Plan A Thesis project. CSCI 8777 cannot be used to meet any degree requirements other
+than the Plan A master’s thesis credit requirement. Grades are not assigned to 8777 registrations.
+
+Students must contact the Graduate Program Coordinators (csgradmn@umn.edu) to request access to this
+course and must have an approved GPAS planner on file before permission will be given. Approval from
+the student's faculty advisor may also be requested.
+
+While registered for CSCI 8777, you can:
+● Meet the active status requirement
+● File graduate GPAS Planner; petition; application for degree
+● Take master's final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+● Use U Library resources
+● Hold graduation assistantships
+● Carry health insurance
+● Retain legal status (international students)
+● Defer loans
+● Receive financial aid
+
+CSCI 8888: Doctoral Thesis Credits
+All doctoral candidates (i.e., doctoral students who have passed their preliminary oral examination) are
+required to register for 24-semester credits of CSCI 8888. To become eligible for Doctoral Thesis Credits,
+a student must successfully pass both the WPE and OPE and enter Advanced Doctoral Status. Once
+achieved, a student can register for CSCI 8888 on their own.
+
+While registered for CSCI 8888, you can:
+● Meet the active status requirement
+● File GPAS Planner; petition; application for degree
+● Take doctoral prelim written/oral exam; doctoral final exam
+● Submit degree clearance materials (e.g., exam forms, thesis)
+
+46
+
+● Use U Library resources
+● Hold graduation assistantships
+● Carry health insurance
+● Retain legal status (international students)
+● Defer loans
+● Receive financial aid
+
+b. CSCI 5996 Curricular Practical Training (CPT)
+Departmental site on CPT
+
+Curricular Practical Training (CPT) is a program that allows international students to gain work
+experience that is beneficial to their education. Students receive academic credit for their work
+experience; however, the credit cannot be included in the GPAS audit and does not count towards the
+credits required for the degree which is being pursued.
+
+CPT is a separate program from Optional Practical Training (OPT), which can be used after graduation,
+and does not involve academic credit. Computer Science graduate students pursue a CPT opportunity for
+3 reasons:
+1. CPT can provide good experience in the workplace.
+2. The time spent in CPT, if less than 12 months of full-time work, does not count against a
+student’s OPT time limit.
+3. Financial support is often unavailable, especially during the summer, and CPT
+internships can pay normal wages.
+
+Departmental Rules
+The use of CPT is subject to 2 departmental rules:
+1. The experience needs to be one that advances the student's training in the field in which the
+student is pursuing a degree.
+2. CPT is not to delay academic progress.
+
+Eligibility
+A student becomes eligible for CPT after 2 semesters of CS graduate coursework. To be eligible for CPT,
+the student must be in good academic standing, and the student must not delay progress towards their
+degree because of the CPT opportunity. Other government or university-mandated eligibility must be
+followed, and understanding/adherence to rulesets outside of the department is the student's responsibility.
+Students who have completed one semester of academic-year CPT (Fall or Spring) are ineligible for a
+second academic-year semester of CPT. They may still undertake Summer CPT up to the
+government/university limit.
+
+CPT Approval
+Students must take the following steps to have a CPT opportunity approved:
+
+47
+
+● Students should complete the CPT online workshop through the ISSS office and complete all
+student sections of the required CPT paperwork.
+● Students then submit their completed paperwork and a copy of their offer letter for employment
+to the front desk in room 4-192 Keller Hall.
+● The Graduate Program Coordinators will review and complete both the advisor and instructor
+portion of the CPT paperwork. Your faculty advisor should not sign any CPT-related documents
+or be involved in any other aspect of the process for CPT.
+● If approved, the Graduate Program Coordinators will send a permission number to add CSCI
+5996 for a specified semester in addition to any additional instructions to the student via their
+University of Minnesota email.
+● Students must register for CSCI 5996 online using the permission number given to them. This
+must be done prior to submitting the final paperwork to ISSS.
+● After enrolling in CSCI 5996, the student must bring the completed CPT paperwork to the ISSS
+office.
+
+CSCI 5996 is a one-credit course taken pass/fail. CSCI 5996 will not count for credits or requirements in
+our graduate program. Please be aware of the following:
+● Students taking Academic Year CPT may not hold concurrent TA or RA appointments.
+● Students with full-time Summer CPT may not hold concurrent TA or RA appointments.
+
+48
+
+49
+
+DEPARTMENT POLICIES AND PROCEDURES
+
+The Department of Computer Science & Engineering, The College of Science & Engineering and the
+University of Minnesota have policies about course registration, academic performance, and scholastic
+integrity. For most policies, exemptions are only granted in the case of documented extenuating
+circumstances.
+
+a. Petitioning for Exemptions
+You may at some time face an unexpected situation that makes it tough to handle academics and the rest
+of your life. Your academic advisor and the GPC are here to help you meet those challenges that are
+temporarily impacting your personal well-being and academic achievement. You may petition for a policy
+exemption that would help you face such an extenuating circumstance.
+
+What’s an extenuating circumstance? Typically accepted extenuating circumstances are temporary illness
+or disabling injury, violence or abuse, depression or anxiety, chemical dependency, and death in the
+family. Issues that are not typically considered extenuating circumstances include a heavy work schedule,
+family commitments, not having appropriate prerequisite knowledge for the course, poor performance,
+and scheduling conflicts.
+
+b. Submitting a Policy Exemption Petition and Review Process
+After submission, your petition will be reviewed by a committee. This body generally meets once per
+week during the academic year and bi-weekly in the summer. Please submit your petition and related
+documentation via email to csgradmn@umn.edu. Your petition should be clear and concise, as you will
+not be meeting with the committee in person. Explanations and personal statements should not exceed
+one page typed. Please be sure to submit all appropriate documentation to support your petition including,
+but not limited to, medical and/or legal documents that can support your request. Incomplete petitions,
+including those without a signature or supporting documentation, may result in an automatic denial.
+
+You will be notified of a decision within two weeks of submitting your petition and supporting
+documentation. There is no guarantee of approval, regardless of circumstances, supporting
+documentation, or faculty support. If your particular exemption request is not listed, please consult with
+your academic advisor.
+
+Petitions for the following exemptions to university, department, or college policy must be completed
+using the Graduate Student Petition unless otherwise noted.
+
+50
+
+1. Course Withdrawals
+No approval is required to drop a course during the first 10 weeks of regular full-term fall and spring
+classes (4 weeks for 7-week courses; summer deadlines vary based on how many weeks the course runs);
+however, a “W” will appear on the transcript for any course dropped after the second week of the term.
+After the withdrawal deadline, students must petition to withdraw. Complete petitions must include:
+● A personal statement detailing your extenuating circumstances.
+● An explanation of why you were unable to withdraw by the 10th week of the semester, as well as
+a timeline of events that show how your circumstances changed after the withdrawal deadline that
+prevented you from successfully completing the course.
+○ If you are requesting to only withdraw from a few courses (selective withdrawal vs. full
+withdrawal), you must also demonstrate how your circumstances did not impact the
+courses you wish to remain enrolled in.
+The following documentation is required, in addition to a personal statement:
+● Medical Supplement form (if requesting withdrawal due to medical/health circumstances). View
+the Medical Supplement form (PDF).
+● Proof of non-completion emails from instructors sent directly to csgradmn@umn.edu that include
+your last date of attendance and verification that you did not take the final exam or equivalent for
+the course.
+● Other supporting documentation you think is important which may include obituaries,
+supplemental letters from healthcare providers, copies of plane tickets, etc.
+
+Other information to consider:
+● Examples of extenuating circumstances include, but are not limited to: illness, accident, or family
+emergency.
+● Petitions for late withdrawal with no logical extenuating circumstances will be denied.
+● Selective withdrawals are rarely approved.
+● If approved, future petitions to withdraw from courses past the withdrawal deadline due to the
+same circumstances will not be approved.
+● If you are receiving financial aid during the semester for which you wish to withdraw, please
+speak with a One Stop Student Services counselor as there may be negative implications.
+● International students will need to be approved for a reduced course load before course
+withdrawals can be processed. Read more about how to request a reduced course load.
+
+51
+
+2. Change of Grading Basis
+No approval is required to change the grading basis of a course through the first two weeks of the
+semester (A-F to S/N or S/N to A-F). After the add/drop/change grade basis deadline, students must
+petition to change their grade basis. Complete petitions must include:
+● An explanation of why you would like the grading basis changed.
+● An explanation of why you were unable to adjust the grading basis within the first two weeks of
+the semester.
+● Changing a course, regardless of the grading basis, to Audit after the second week of the semester
+is not allowed.
+Petitions for late grade basis change are rarely approved. The University of Minnesota and the
+Department of Computer Science & Engineering consider most of these requests to be transcript
+manipulation.
+
+3. Add a Course Past the Deadline; Change Sections After the add Deadline
+No approval is required to add a course through the first week of the semester. Complete petitions must
+include:
+● An explanation of why you were unable to add a course or change sections prior to the deadline.
+● The specific course you want to take (including section number and five-digit course code).
+● The instructor’s recommendation and signature. A printed email confirmation is also acceptable.
+
+Other information to consider:
+● It is your responsibility to make up any work you missed while you were not enrolled in the
+course.
+● If approved, there will be additional steps you must take to be enrolled in the course. You will be
+given specific instructions at that time.
+
+52
+
+53
+
+TRANSFER COURSES
+
+a. Requesting Transfer Credit for Courses Taken Outside the University
+of Minnesota
+All graduate students in the Department of Computer Science & Engineering graduate program can
+request to use transfer coursework taken at a previous institution to satisfy program requirements.
+Approval is not guaranteed, and any request must be submitted with the proper documentation and meet
+certain guidelines.
+To request the use of transfer coursework for your degree, you must submit a TRANSFER REQUEST
+FORM. The following documents are required
+● Complete a Graduate Student Petition form detailing the transfer request, equivalent CSCI
+courses, and what requirement each course will fulfill. If your transfer request is to satisfy
+elective requirements, you must list the comparable course from the appropriate University of
+Minnesota department and obtain confirmation from that department that the courses are
+equivalent. If you are requesting multiple courses, please list them all on a single petition form. If
+you have an assigned advisor, this form must be signed by that advisor.
+● A course syllabus from the term you took the course is strongly preferred. If this is not available,
+a course description in English can be accepted.
+● An unofficial transcript showing grades for each course and a grading scale explanation if the
+grading scale is different from what is used at The University of Minnesota.
+● If the coursework is from an international institution, you must provide an English language
+version of all documentation and a grade/credit equivalency guide.
+
+To consider a transfer request, coursework must meet the following guidelines
+● The course(s) must be on a graduate-level transcript. Courses taken while pursuing a bachelor's
+degree, or equivalent, will not be considered.
+● You must have received the equivalent of a “C” or better in the course.
+
+Limitations on the use of transfer coursework
+● For students pursuing a Computer Science Plan B/C or Data Science Master’s Degree, University
+of Minnesota policy requires that a minimum of 20 credits be taken after a student begins that
+specific graduate degree program. Because of this, the maximum number of credits that can be
+transferred to satisfy program requirements is 11. The actual number of credits that can be used
+will be determined during the review process. It is not possible to “split” credits from a single
+course, you must use all or none from any given individual course transferred from another
+institution.
+● For students pursuing a Computer Science Ph.D. and Master's Plan A, University of Minnesota
+policy requires that a minimum of 12 credits be taken after a student begins that specific graduate
+degree program. Because the program requires that 16 credits be taken in the department, the
+maximum number of credits that can be transferred to satisfy program requirements is 15.
+
+54
+
+● For students pursuing a certificate program or the Computer Science minor, transfer coursework
+cannot be used to satisfy program requirements.
+● No courses may be transferred from an outside institution to meet breadth requirements for the
+Computer Science M.S. and M.C.S. programs. All approved transfer credits will be used as
+elective credits.
+● A limit of two courses transferred from an outside institution may be applied to the breadth
+requirement for the Computer Science Ph.D. program with the advisor and DGS approval. The
+specific breadth category is approved by the DGS. The remaining approved transfer credits will
+be used as elective credits.
+
+b. Using Coursework Previously Taken At the University of Minnesota
+If you are currently or have previously been enrolled in a graduate program through a different
+department at the University of Minnesota, you may be able to use some of those course credits to satisfy
+program requirements in your Computer Science or Data Science degree. Not all previously taken
+coursework will be eligible for use in the Computer Science Department; you must consult with the
+Graduate Program Coordinators to determine what can be used.
+
+Limitations on the use of coursework taken prior to your CSCI department admit term.
+● For students pursuing a Computer Science or Data Science Master’s Degree, University of
+Minnesota policy requires that a minimum of 20 credits be taken after a student begins that
+specific graduate degree program. Because of this, the maximum number of credits that can be
+transferred to satisfy program requirements is limited to a maximum of 11. The actual number of
+credits eligible to be used may be lower.
+● For students pursuing a Computer Science Ph.D., the University of Minnesota policy requires that
+a minimum of 12 credits be taken after a student begins that specific graduate degree program.
+Because the program requires that 16 credits be taken in the department, the maximum number of
+credits that can be transferred to satisfy program requirements is 15.
+● For students pursuing a certificate program or the Computer Science minor, transfer coursework
+can not be used to satisfy program requirements.
+
+To request the use of University of Minnesota coursework taken outside of your pursuit of a Department
+of Computer Science & Engineering graduate degree, you must submit a request in writing to
+csgradmn@umn.edu for review.
+
+55
+
+56
+
+GENERAL DEPARTMENT OF COMPUTER SCIENCE AND
+ENGINEERING INFORMATION
+
+CSGSA
+All computer science graduate students are automatically members of the Computer Science Graduate
+Student Association (CSGSA). The CSGSA holds regular meetings throughout the school year. These
+meetings are a forum for graduate students to voice any concerns or ideas they might have about
+improving the graduate program and graduate student life. The CSGSA also plans several social events
+throughout the year. The CSGSA has representation on several departmental committees. For more
+information, please see their website.
+
+Keys and Space
+All computer science graduate students have access to the graduate students' computer lab (2-216
+Keller Hall) and the William Munro Graduate Student Lounge (2-212 Keller Hall). These facilities are
+available to graduate students for their research and study. Access is available via U card. You must
+request access.
+
+Systems Information
+All computer science graduate students are entitled to accounts on the departmental machines in the
+graduate computer labs. New students will be provided with this account prior to their first term. No
+action will be necessary to receive this account. If for some reason students don’t receive this account
+by the first day they should contact csgradmn@umn.edu and csehelp@umn.edu.
+
+Information about the departmental computing systems and staff is available online. All graduate
+students will be automatically enrolled in the graduate listserv for departmental announcements.
+
+The Computer Science graduate computer lab is located in room 2-216. For information about
+equipment located in the room please review this link. All the other laboratories in Keller Hall are
+under the direction of various faculty members. Accounts on equipment in these laboratories must be
+arranged through the respective professors in charge of each of them.
+
+57
+
+Useful Locations, Hours and Contact Information
+
+Department of Computer Science & Engineering Office
+
+8:00 - 4:30 M-F*
+4-192 Keller Hall
+200 Union St SE
+Minneapolis, MN 55455
+(612) 625-4002
+
+Graduate Admissions
+
+8:00 - 4:30- M-F*
+309 Johnston Hall
+101 Pleasant St SE
+Minneapolis, MN 55455
+(612) 625-3014
+
+Graduate Student Services and Progress Office (GSSP)
+gssp@umn.edu
+8:00 – 4:00 – M-F*
+333 Robert H. Bruininks Hall
+222 Pleasant Street SE
+Minneapolis, MN 55455
+(612) 625-3490
+
+Graduate Assistant Employment Office
+
+8:00-4:30 M-F*
+200 Donhowe
+319 15th Ave SE
+Minneapolis, MN 55455
+(612) 624-7070
+
+*Hours subject to change
+
+58
+
+APPENDIX A - Degree Progress Guidelines
+
+Figure 1: SUGGESTED TIMELINE FOR PH.D. STUDENTS. Note that most of the
+dates are guidelines, i.e., they are suggested, not required. The requirements for taking
+and passing the Written and Oral Preliminary Exams are exceptions: the exams must be
+attempted during the second year and passed no later than the end of the third year.
+** The time frame from when the Written Report or Paper is submitted to the
+committee to when the Preliminary Oral Exam is passed should be no more than two
+months.**
+
+59
+
+APPENDIX B - Faculty and Research Areas Link
+
+Faculty list with contact information and homepages:
+Computer Science & Engineering Faculty
+
+Data Science Faculty
+
+Computer Science research areas
+
+Data Science research areas
+
+Computer Science Faculty with Graduate Education Responsibilities
+
+60
+
+APPENDIX C - Mental Health and Well-Being Resources
+
+Please reach out to our Graduate Program Coordinators for any assistance you may need with navigating
+campus resources.
+
+Mental Health Counseling at the U of M
+
+Boynton Mental Health
+● In-person and telehealth appointments available for students.
+● Schedule by calling 612-624-1444
+● A full list of services they provide can be found on their website, including individual, couples,
+and group therapy, crisis consultation, and referral support.
+● 10 sessions per year limit for individual therapy
+
+Student Counseling Services
+● Private and confidential counseling is offered for a variety of concerns, including personal issues,
+academic difficulties, and career uncertainty.
+● Counseling groups, including for dissertation and thesis support
+● Affinity groups in collaboration with U of M campus partners
+
+Let’s Talk
+● Informal virtual and in-person drop-in consultations for U of M students throughout the academic
+year. No appointment is necessary.
+● A good fit for those unsure about counseling and wonder what it’s like to talk with a counselor,
+those not seeking ongoing counseling but would like a perspective from a counselor
+
+Mental Health Services in the Twin Cities
+
+● Hennepin County mental health support
+● Ramsey County mental health support
+● Mental Health Minnesota: Peer-to-peer approach to mental health recovery, support and wellness.
+Calls are answered by our team of professionally trained Certified Peer Specialists, who have
+first-hand experience living with a mental health condition.
+● Walk-In Counseling Center: Free, anonymous counseling with professional counselors who
+volunteer their time. No appointment is needed.
+
+Well-Being Resources
+
+Care Program
+
+61
+
+● Meet with a Care Manager to get support and resources as you navigate the University and pursue
+academic and personal goals. Care Managers operate in a non-clinical capacity and do not
+provide formal counseling or therapy to students
+
+BIPOC Mental Health Collective
+
+● Open to UMN students (undergraduate and graduate), staff, and faculty. A space for Black,
+Indigenous, Latinx, Middle Eastern and North African (MENA), Desi, Asian, and/or People of
+Color voices, experiences, and stories.
+
+Gender and Sexuality Center for Queer and Trans Life (GSC)
+
+● Resources on health services dedicated to LGBTQ students on and off campus:
+https://gsc.umn.edu/health-care/health-services
+● Offers multiple programs that span across four main areas: education, outreach, advocacy and
+support: https://gsc.umn.edu/programs
+
+Student Academic Success Services
+
+● Academic coaching. Individual appointments are available. Coaching appointments are 30
+minutes long, offered in-person and on Zoom.
+● Graduate student workshop series: https://sass.umn.edu/self-help
+● More info on coaching: https://sass.umn.edu/academic-skills-coaching
+
+De-stress
+
+● Free, one-on-one confidential stress check-ins with trained student helpers who know first-hand
+the stresses of college and grad school. We’ll talk through great ways to manage the stresses of
+student life. Email destress@umn.edu
+
+Earl E. Bakken Center for Spirituality and Healing
+
+● Wellbeing series, mindfulness programs, free webinars
+
+Nutrition Appointments (Boynton Health Services telehealth)
+
+● Meet with a registered dietitian nutritionist for help setting goals to maintain a healthy diet.
+Consultations offer information, advice, and support to help manage health concerns through
+nutrition.
+
+Group fitness classes from RecWell
+
+● yoga, cycling, cardio, strength training, dance, etc.
+
+Disability Resource Center (DRC)
+
+62
+
+● Help with academic, physical, and technological access and accommodations.
+
+PAWS (Pet Away Worry & Stress)
+
+● Sessions feature registered therapy animal teams—including dogs, bunnies, cats, chickens, and
+other therapy animals.
+● Free and open to the University of Minnesota community.
+
+63

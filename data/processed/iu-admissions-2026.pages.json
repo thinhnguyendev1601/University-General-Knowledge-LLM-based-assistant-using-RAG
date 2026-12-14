@@ -1,0 +1,42 @@
+{
+  "doc_id": "iu-admissions-2026",
+  "parser": "pymupdf",
+  "n_pages": 26,
+  "page_starts": [
+    0,
+    1575,
+    3629,
+    5587,
+    7462,
+    8515,
+    9810,
+    11003,
+    12511,
+    14293,
+    15605,
+    16703,
+    18485,
+    20404,
+    22014,
+    22733,
+    23036,
+    23756,
+    24166,
+    24792,
+    25933,
+    26826,
+    27580,
+    28230,
+    29439,
+    30588
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "f3b9b4d978553da415adc566015068ee07fc656d7e37e0ae76ab32861ca0940a",
+  "quality": {
+    "n_chars": 30893,
+    "chars_per_page": 1188.2,
+    "vi_diacritic_ratio": 0.2129,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.194
+  }
+}

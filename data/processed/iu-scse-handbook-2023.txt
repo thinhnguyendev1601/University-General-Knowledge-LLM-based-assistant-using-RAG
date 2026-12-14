@@ -1,0 +1,1451 @@
+School of Computer Science and Engineering
+International University
+Vietnam National University, Ho Chi Minh City
+
+This handbook contains all administrative and practical
+processes operated exclusively at the School of Computer
+Science and Engineering. Students need to be aware of them
+in order to study and participate in all school activities
+effectively.
+
+The programs and services provided in this handbook are
+applied from September 2023. For our academic policies
+herein are subject to review and evaluation, the School of
+Computer Science and Engineering reserves the right to make
+changes at any time.
+
+School of Computer Science and Engineering
+
+International University
+
+Vietnam National University, Ho Chi Minh City
+
+Quarter 6, Linh Trung Ward, Thu Duc City, Ho Chi Minh City
+
+Phone: (8428) 37244270 - 3232
+
+Website: https://it.hcmiu.edu.vn
+
+2
+
+TABLE OF CONTENT
+
+I. Introduction 5
+
+II. Academic Calendar 6
+
+III. Survival Tips 7
+
+IV. Academic Resource 9
+
+Academic Advisor 9
+
+IU Library 9
+
+IU Canteen and Cafeteria 9
+
+SCSE Students Research Room 9
+
+SCSE Laboratories 10
+
+V. Academic Requirements to Earn a Bachelor’s Degree 11
+
+General Graduation Requirements 11
+
+Curriculum 11
+
+Computer Science 12
+
+Information Technology 15
+
+Computer Engineering 15
+
+Networking Engineering 18
+
+Data Science 21
+
+Degree Awards 24
+
+VI. Student Research 25
+
+Computer Vision and Image Processing (CVIP) 25
+
+Audio and Image Processing in System (AIPS) 25
+
+Geometric Modeling, Computer Graphics & Medical Image Processing (GCIP) 26
+
+Internet of Things (IoT) 26
+
+Information Security 26
+
+Software Engineering and Empirical Data Science (SEEDS) 27
+
+VII. Academic Procedures 28
+
+Scholarship 28
+
+Entrance Scholarship 28
+
+3
+
+Encouragement Scholarship 28
+
+Specialization Selection 28
+
+Course Registration 29
+
+Summer Internship 29
+
+English Certificate for Graduation 30
+
+Pre-thesis and Thesis 30
+
+Request for the Grade Appeal 30
+
+Request for the I-grade 30
+
+Student Email and Blackboard 31
+
+Request for the Transcript 31
+
+Request for Temporary Leave/Leave and Continuing Study 31
+
+Academic Probation 32
+
+Academic Suspension 32
+
+Request for the Military Service Exemption/ Personal Income Tax Deduction 32
+
+VIII. Career and job opportunities 33
+
+Career Services 33
+
+Job Opportunities 33
+
+Master Program 34
+
+IX. Important contact information 35
+
+Academic Advisors 35
+
+Offices 35
+
+4
+
+I. Introduction
+The document will describe an overview of the undergraduate program in the School
+of Computer Science and Engineering (SCSE) at International University, Vietnam
+National University in Ho Chi Minh City (HCMIU). It includes mission, course list,
+curriculum roadmap & description, course description, and twinning programs, job
+opportunities, educational objectives, program outcomes.
+The SCSE is one of the four schools built in the first days at the HCMIU. The faculty
+of our School are graduated from the famous Universities all over the world (see at
+https://it.hcmiu.edu.vn/faculty/).
+At present, we have the programs both in undergraduate and graduate, includes the
+following programs:
+● Bachelor of Engineer in Information Technology
+● Bachelor of Science in Computer Science
+● Bachelor of Science in Data Science
+● Master’s degree in Information Technology Management
+● Master’s degree in Information Technology.
+These programs are also articulated by several prestigious overseas universities, such
+as the University of the West of England (UWE) in UK, Binghamton University (BU)
+in USA, the University of Nottingham (UN) in UK, Deakin University (DU) in
+Australia.
+
+Graduates are equipped with firm IT fundamentals and practiced with modern
+technologies. They will have strong professional skills and solid knowledge in
+Information Technology, abilities to use English effectively in international working
+environments, excellent teamwork and communication skills. Lectures are taught by
+highly qualified professors and lecturers. English textbooks are published by
+worldwide publishers and they are currently used by several top universities. Faculty
+members use advanced teaching methods that combine theoretical lectures and
+
+5
+
+laboratory practices with the support of modern facilities. Students apply knowledge
+to solve problems in a modern, well-equipped, and energetic learning environment.
+
+6
+
+II. Academic Calendar
+
+● Welcome Freshmen is an orientation event that will help new students to
+explore the campus, meet new people and connect to resources. By enjoying
+large-scale and small-group activities, you can get to know IU and SCSE,
+explore IU cultures,... - all planned to help you transition to campus.
+● A specialization(*) is a focused major of study. IT students will register for
+the specialization at the end of the first year.
+● Course Registration(*): From the second year, students have to register for
+courses to study in the semester. We highly recommend you follow the
+program curriculum. Be careful with your selection because it may affect your
+plan as well as the final achievement of your degree.
+● Military Education: In the summer semester of the second year, usually in
+August, students will take a one-month military education. The military
+education will be organized at the Center for National Defense and Security
+Training - Vietnam National University Ho Chi Minh City.
+● Internship(*): In the summer semester of the third year, students will take a
+12-week internship.
+● Pre-thesis and Thesis(*): Students will register for a thesis in the final year
+which is a piece of research and writing on a narrow topic. The student works
+with a supervisor to get his/her guidance and support throughout the course
+of the research.
+● Graduation Ceremony: Each year, there are two graduation assessments,
+usually in May and August. And the graduation ceremony will be held in
+November.
+
+(*): More information will be mentioned in part "Academic Procedure"
+
+7
+
+III. Survival Tips
+Get to know your campus
+
+It is really helpful to walk around International University and National University
+Campus to get to know your way around. There are many free - and yet very useful
+resources that you can use to support your study and student life: IU Library, The
+central library, IU canteens and cafeterias, self-study rooms/corners, IU
+Clinic...Besides, you definitely want to know all the interesting places and beautiful
+scenes for your romantic life afterward. Just take your time to make an adventure!
+
+Keep in touch with your advisor
+
+Every entering student at the School of Computer Science is assigned an academic
+advisor, who is willing to help you with school procedures, study strategy, career
+orientation...and even your life matters. In case your advisor doesn’t know the
+answer to one of your questions, they probably know where to find that answer. Your
+job is to establish a good relationship with your advisor so that you can draw on that
+wealth of knowledge and experience.
+
+Ask for help when you need it
+
+This is true in all aspects of your life. If you're having trouble keeping up with your
+studies, talk to your academic advisor or lecturers. If you don't speak out about it,
+things will only become worse as more deadlines loom.
+
+Similarly, if your stress arises from financial problems, it's really important for you to
+reach out and get some help. At International University, we have flexible policies
+and support to help students who are in trouble.
+
+If you need advice in your life matters, you can talk to your friends, your advisor, or
+anyone in the school that you think can help you out. Just don't keep silent and bear
+it yourself.
+
+Use your free time wisely
+
+Depending on your registered courses, you may only be required to attend school for
+a few days per week. Even while you'll have more time for work, seeing friends,
+playing games, and sleep-in, you'll still need to schedule study time (even outside of
+peak exam periods) and relax. If you have a free period between classes, take
+advantage of it by participating in club activities. or improving your English (Don't
+forget about the English requirements for graduation). Have a free day during the
+week? Why not organize a part-time job or join a practical project to get experience?
+
+8
+
+Befriend with your schoolmates
+
+Make an attempt to get to know your classmates: If you're taking one of International
+University's "popular" classes, you'll likely run into a few familiar faces. Making new
+acquaintances is one of the finest parts of starting university, whether you're
+surrounded by friends or on your own. You never know, you may make a lifelong
+buddy. Don't be scared to strike up a conversation in class or arrange a catch-up
+session after a lecture.
+
+Join at least one club
+
+You should join at least one club during your time in university. You can choose
+academic clubs such as SCSE research groups, Youth Union, or other clubs at IU
+such as Team of Office of Student Affairs (TOSA), Social Work Team, English Club
+(IEC), Student Recruitment Campaign, IU Art Teams, and so on. By joining clubs
+you can improve your technical skills (for academic clubs), soft skills, make new
+friends, and so on. However, you should consider carefully, don't let group
+membership affect your studies
+
+Improve your study habits
+
+The study habits you've developed in high school may not work as well in university.
+You can, however, build on those habits to make your study habits more
+disciplined—because you will need to! You will have more responsibility in
+university, but you will also have more independence. Nowadays, it's very simple to
+find online courses that will help you improve both your major skills and your soft
+skills (some of them are free or have special sales for students). Taking an online
+course also eliminates the need to commute to class, which means less time spent on
+the bus and more time spent studying in your preferred location: your bedroom,
+study, the café across the street, or even the gym. Don't be afraid to enroll in these
+courses to broaden your horizons.
+
+9
+
+IV. Academic Resource
+Academic Advisor
+
+Academic Advising at IU is offered to support your academic progress toward
+earning your bachelor’s degree. Your academic advisor will help guide your
+educational decisions such as specialization registration, study strategy, career goals,
+course registration, and also your personal matters. Students will be required to meet
+their assigned academic advisors at least once a semester prior to registering for the
+next semester. Students should contact their academic advisors when needed, join
+the group (maybe on social networks) that your advisor created.
+
+IU Library
+
+Established in 2003, IU Library has become an integral part of the University for
+supporting vibrant learning, teaching, and research culture. The Library consists of 2
+floors, with more than 1,000 square meters, modern equipment, and an automated
+library management system.
+
+The strength of the IU Library is in its collection. The printed collection, which
+includes textbooks and monographs, has evolved over a decade and thus provides
+students with a great variety of resources. Library users can also access well-known
+academic databases such as InfoTrac, Springer Link, Taylor & Francis, ProQuest,
+IEEE, ACS, and Wiley. Besides, every IU-affiliated user is eligible to access IUL
+institutional repository - an online Thesis Database.
+
+IU Canteen and Cafeteria
+
+IU has built up a 1600m2 canteen located on the ground floor with 7 stalls serving
+breakfast, lunch, and refreshment for all IU students, faculty, and staff during resting
+time. Currently, students can choose Vietnamese traditional dishes from H&D, BigU,
+Cơm Việt, and Bánh Việt; Western and Asian dishes from the Food Republic and
+Sushi Cười.
+
+Besides, there are also coffee and smoothies’ corners at The Foresta (floor 2, block
+A1), and beverages such as milk tea, coffee, and pastries at The Coffee Story (floor 4,
+block A2). Drinks can also be found at The Zero which is located next to IU Canteen.
+
+SCSE Students Research Room
+
+Located at LA1.611, SCSE Student Research Room provides the open working space
+for all the research groups of SCSE. Students are provided with a modern projector,
+whiteboard, and equipment cabinet. Besides, they are free to store their research
+tools such as 3D printers, sensors, cameras...(even their favorite coffee maker and
+fridge).
+
+10
+
+SCSE Laboratories
+
+There are mainly 5 labs in the School of Computer Science and Engineering equipped
+with modern computers and teaching devices: LA1.604 - Data Science, LA1.605 -
+Operating System, LA1.606 - Networking, LA1.607 - Software Engineering, and
+LA1.608 - Database System. They support lab sections not only for students in the
+SCSE but also for students in other departments and schools of HCMIU. Some of
+your university's big events (such as IU Gaming Tour, IU TopCoder, Research
+Seminars, Youth Union's activities) are also hosted in these labs.
+
+11
+
+V. Academic Requirements to Earn a Bachelor’s
+Degree
+General Graduation Requirements
+
+● Had accumulated the required credits of courses including a thesis.
+● Earned a total GPA ≥50/100 points and without any course had
+a grade < 50/100
+● The total time of study for the SCSE program is ≤6 years
+● Passed English proficiency with scores of TOEFL iBT ≥61 or
+IELTS ≥5.5
+● Fulfilled Military training requirement
+● Participated in all 3 civil activities:
+○ Entrance political session
+○ Midterm political session
+○ Exit political session
+
+Curriculum
+
+When a student is first admitted to a program at IU, he/she is required to indicate
+his/her level of English proficiency. Students can show proof of an English
+proficiency exam taken no later than 2 years or take an English placement test
+administered by IU (Note: this requirement is not applied to students who graduated
+from a high school whose educational program is in English). Depending on the
+obtained scores student is placed into two main groups:
+
+● AE1 group: Students take Advanced English course 1 and courses of the SCSE
+program in their 1st semester.
+● Intensive English (IE) group: Student takes Intensive English courses first.
+
+Some notions you need to know:
+
+● Prerequisite: If course A is the prerequisite course of course B, you need to
+take and pass course A before registering for course B.
+● Co-requisite: If the relationship between course A and course B is a
+co-requisite, you should take two courses at the same time.
+● Previous: If course A is the previous course of course B, you need to take
+course A before registering for course B. In this case, passing course A is not
+required.
+● Elective: An elective course is a course that students can choose from a
+number of optional courses in the curriculum.
+● Free-elective: A free elective course is a course where students can choose
+any courses provided in any IU program.
+
+12
+
+The following tables show the typical roadmaps for students in the AE1 group.
+
+Computer Science
+
+Sub. ID Year 1. Sem 1 Credits Sub. ID Year 1. Sem 2 Credits
+
+MA001IU Calculus 1 4 PH013IU Physics 3 3
+
+EN008IU Listening AE1 2 PH016IU Physics 3 laboratory 1
+
+EN007IU Writing AE1 2 EN012IU Speaking AE2 2
+
+IT064IU Introduction to Computing 3 EN011IU Writing AE2 2
+
+IT116IU C/C++ Programming 4 IT069IU Object-Oriented Programming 4
+
+PT001IU Physics 1 2 IT153IU Discrete Mathematics 3
+
+IT091IU Computer Networks 4
+
+Total 17 Total 19
+
+Sub. ID Year 2. Sem 1 Credits Sub. ID Year 2. Sem 2 Credits
+
+MA003IU Calculus 2 4 PT001IU Physical Training 1 3
+
+IT154IU Linear Algebra 3 IT089IU Computer Architecture 4
+
+Algorithms and Data
+IT013IU 4 IT090IU Object-Oriented Analysis and Design 4
+Structures
+
+Principles of Database
+IT079IU 4 IT093IU Web Application Development 4
+Management
+
+PH015IU Philosophy Marx -Lenin 3 Elective 1 4
+
+Marxist – Leninist Political
+PE016IU 2
+Economy
+
+Total 20 Total 19
+
+13
+
+Sub. ID Year 3. Sem 1 Credits Sub. ID Year 3. Sem 2 Credits
+
+PT002IU Physical Training 2 3 IT076IU Software Engineering 4
+
+Probability, Statistic & Random
+MA026IU 3 IT159IU Artificial Intelligence 4
+Process
+
+PE017IU Scientific Socialism 2 PE021IU General law 3
+
+Principles of Programming
+IT092IU 4 Free elective 3
+Languages
+
+Elective 2 4 PE018IU History of Vietnamese Communist Party 2
+
+Elective 3 4 IT120IU Entrepreneurship 3
+
+Total 20 Total 19
+
+Sub. ID Year 3. Sem 3 Credits
+
+IT082IU Internship 3
+
+Sub. ID Year 4. Sem 1 Credits Sub. ID Year 4. Sem 2 Credits
+
+IT017IU Operating Systems 4 Students with a GPA < 70: choose thesis
+
+PE019IU Ho Chi Minh's Thoughts 2 IT058IU Thesis 10
+
+Students with a GPA < 70: choose Special Study of the Field 2 +
+IT083IU Special Study of the Field 3
+2 electives (students choose 8-credit electives)
+
+Elective CS4 4 IT168IU Special Study of the Field 2 3
+
+History of Vietnamese
+PE018IU 2 Elective 4
+Communist Party
+
+IT120IU Entrepreneurship 3 Elective 4
+
+Total 19 Total 10
+
+Total number of credits: 136 or 137 credits
+
+Electives:
+
+Sub.ID Course Credits Sub.ID2 Course2 Credits2
+
+IT160IU Data Mining 4 IT164IU Cloud computing 4
+
+IT130IU Digital Image Processing 4 IT165IU Security Technology and 4
+Implementation
+
+IT114IU Software Architecture 4 IT166IU Software Quality Verification and 4
+Validation
+
+IT096IU Net-centric Programming 4 IT167IU Game Application Development 4
+
+14
+
+IT094IU Information System 4 IT150IU Blockchain 4
+Management
+
+IT056IU IT Project Management 4 IT156IU Development & Operation 4
+(DevOps)
+
+IT024IU Computer Graphics 4 IT138IU Data Science and Visualization 4
+
+IT157IU Deep Learning 4 PE008IU Critical Thinking 3
+
+IT134IU Internet of Things 4 IT044IU Human Computer Interaction 4
+
+IT133IU Mobile Application 4
+Development
+
+15
+
+16
+
+17
+
+Information Technology
+
+Computer Engineering
+
+Sub. ID Year 1. Sem 1 Credits Sub. ID Year 1. Sem 2 Credits
+
+EN007IU Writing AE1 2 EN011IU Writing AE2 2
+
+EN008IU Listening AE1 2 EN012IU Speaking AE2 2
+
+IT064IU Introduction to Computing 3 IT067IU Digital Logic Design 3
+
+IT116IU C/C++ Programming 4 IT069IU Object-Oriented Programming 4
+
+MA001IU Calculus 1 4 IT099IU Digital Logic Design Laboratory 1
+
+PT001IU Physical Training 1 3 IT153IU Discrete Mathematics 3
+
+PH013IU Physics 1 2
+
+Total 18 17
+
+Sub. ID Year 2. Sem 1 Credits Sub. ID Year 2. Sem 2 Credits
+
+IT013IU Algorithms and Data Structures 4 IT074IU Electronic Devices 3
+
+IT068IU Principle of Electrical Engineering I 3 IT089IU Computer Architecture 4
+
+IT098IU Principle of Electrical Engineering I 1 IT091IU Computer Networks 4
+Laboratory
+
+IT154IU Linear algebra 3 IT101IU Electronic Devices Laboratory 1
+
+MA003IU Calculus 2 4 MA026IU Probability, Statistic & Random 3
+Process
+
+PE015IU Philosophy Marx - Lenin 3 PE017IU Scientific Socialism 2
+
+PE016IU Marxist – Leninist Political 2
+Economy
+
+Total 20 17
+
+Sub. ID Year 3. Sem 1 Credits Sub. ID Year 3. Sem 2 Credits
+
+IT017IU Operating Systems 4 Elective 1 4
+
+IT079IU Principles of Database Management 4 IT105IU Digital System Design 3
+
+Digital System Design
+IT128IU Micro-processing Systems 3 IT106IU 1
+Laboratory
+
+Micro-processing Systems
+IT129IU 1 IT115IU Embedded Systems 3
+Laboratory
+
+PH014IU Physics 2 2 IT127IU Embedded Systems Laboratory 1
+
+PT002IU Physical Training 2 3 PH015IU Physics 3 3
+
+PH016IU Physics 3 Laboratory 1
+
+18
+
+PE018IU History of Vietnamese 2
+Communist Party
+
+PE019IU Ho Chi Minh’s Thoughts 2
+
+Total 17 20
+
+Sub. ID Year 3. Sem 3 Credits
+
+IT082IU Internship 3
+
+Credit
+Sub. ID Year 4. Sem 1 Sub. ID Year 4. Sem 2 Credits
+s
+
+Elective 2 4 IT083IU Special Study of the Field 3
+
+IT103IU Digital Signal Processing 4 IT120IU Entrepreneurship 3
+
+IT110IU Concepts in VLSI Design 3 IT134IU Internet of Things 4
+
+IT126IU Concepts in VLSI Design Lab. 1 PH012IU Physics 4 2
+
+Engineering Ethics and
+IT159IU Artificial Intelligent 4 PE020IU 3
+Professional Skills
+
+Total 16 15
+
+Sub. ID Year 5. Sem 1 Credit
+s
+
+IT058IU Thesis 10
+
+PE021IU General Law 3
+
+Total 13
+
+Total number of credits: 156 credits
+
+Electives
+
+Sub.ID Course Name Credits Sub.ID Course Name Credits
+
+IT163IU Optimization and Applications 4 IT130IU Digital Image Processing 4
+
+IT024IU Computer Graphics 4 IT160IU Data Mining 4
+
+IT045IU Network Design and Evaluation 4 IT133IU Mobile Application 4
+Development
+
+IT056IU IT Project Management 4 IT138IU Data Science and 4
+Visualization
+
+IT076IU Software Engineering 4 IT139IU Scalable and Distributed 4
+Computing
+
+IT090IU Object-Oriented Analysis and 4 IT140IU Fundamental Concepts of 4
+Design Data Security
+
+19
+
+IT092IU Principles of Programming 4 IT143IU Big Data Technology 4
+Languages
+
+IT093IU Web Application Development 4 IT144IU Business Process Analysis 4
+
+IT094IU Information System 4 IT145IU Decision Support Systems 4
+Management
+
+IT096IU Net-Centric Programming 4 IT147IU Mobile Cloud Computing 4
+
+IT114IU Software Architecture 4 IT150IU Blockchain 4
+
+IT117IU System and Network Security 4 IT156IU Development & Operation 4
+(DevOps)
+
+IT122IU Introduction to Wireless 4 IT157IU Deep Learning 4
+Network
+
+IT125IU System and Network 4 IT158IU UI Design and Evaluation 4
+Administration
+
+IT166IU Software Quality Verification 4 IT131IU Theoretical Models in 4
+and Validation Computing
+
+IT167IU Game Application Development 4 IT160IU Data Mining 4
+
+PE008IU Critical Thinking 3 IT165IU Security Technology and 4
+Implementation
+
+20
+
+21
+
+22
+
+Networking Engineering
+
+Sub. ID Year 1. Sem 1 Credits Sub. ID Year 1. Sem 2 Credits
+
+EN007IU Writing AE1 2 EN011IU Writing AE2 2
+
+EN008IU Listening AE1 2 EN012IU Speaking AE2 2
+
+IT064IU Introduction to Computing 3 IT067IU Digital Logic Design 3
+
+IT116IU C/C++ Programming 4 IT069IU Object-Oriented Programming 4
+
+MA001IU Calculus 1 4 IT099IU / EE054IU Digital Logic Design Lab 1
+
+PT001IU Physical Training 1 3 IT153IU Discrete Mathematics 3
+
+PH013IU Physics 1 2
+
+Total 18 17
+
+Sub. ID Year 2. Sem 1 Credits Sub. ID Year 2. Sem 2 Credits
+
+IT013IU Algorithms and Data Structures 4 IT089IU Computer Architecture 4
+
+IT079IU Principles of Database Management 4 IT091IU Computer Networks 4
+
+IT154IU Linear algebra 3 IT093IU Web Application Development 4
+
+MA003IU Calculus 2 4 MA026IU Probability, Statistic & Random 3
+Process
+
+PE015IU Philosophy Marx - Lenin 3 PE017IU Scientific Socialism 2
+
+PE016IU Marxist – Leninist Political Economy 2
+
+Total 20 17
+
+Sub. ID Year 3. Sem 1 Credits Sub. ID Year 3 Sem 2 Credits
+
+IT017IU Operating System 4 Elective 1 4
+
+IT096IU Net-Centric Programming 4 IT094IU Information System Management 4
+
+IT125IU System & Network Administration 4 IT117IU System and Network Security 4
+
+PH014IU Physics 2 2 PH015IU Physics 3 3
+
+PT002IU Physical Training 2 3 PH016IU Physics 3 Laboratory 1
+
+PE018IU History of Vietnamese Communist 2
+Party
+
+PE019IU Ho Chi Minh’s Thoughts 2
+
+Total 17 20
+
+Sub. ID Year 3. Sem 3 Credits
+
+IT082IU Internship 3
+
+23
+
+Sub. ID Year 4. Sem 1 Credits Sub. ID Year 4. Sem 2 Credits
+
+Elective 2 4 Elective 3 4
+
+IT120IU Entrepreneurship 3 IT083IU Special Study of the Field 3
+
+IT139IU Scalable and Distributed 4 IT134IU Internet of Things 4
+Computing
+
+IT159IU Artificial Intelligent 4 PE020IU Engineering Ethics and 3
+Professional Skills
+
+PH012IU Physics 4 2
+
+Total 17 14
+
+Sub. ID Year 5. Sem 1 Credits
+
+IT058IU Thesis 10
+
+PE021IU General Law 3
+
+Total 13
+
+Total number of credits: 156 credits
+
+Electives
+
+Sub.ID Course Name Credits Sub.ID Course Name Credits
+
+IT163IU Optimization and Applications 4 IT127IU Embedded Systems Laboratory 1
+
+IT024IU Computer Graphics 4 IT128IU Micro-processing Systems 3
+
+IT045IU Network Design and Evaluation 4 IT129IU Micro-processing Systems 1
+Laboratory
+
+IT056IU IT Project Management 4 IT130IU Digital Image Processing 4
+
+IT068IU Principles of Electrical 3 IT160IU Data Mining 4
+Engineering I
+
+IT074IU Electronics Devices 3 IT133IU Mobile Application Development 4
+
+IT076IU Software Engineering 4 IT138IU Data Science and Data 4
+Visualization
+
+IT090IU Object-Oriented Analysis and 4 IT140IU Fundamental Concepts of Data 4
+Design Security
+
+IT092IU Principles of Programming 4 IT143IU Big Data Technology 4
+Languages
+
+IT098IU Principles of Electrical 1 IT144IU Business Process Analysis 4
+Engineering I Laboratory
+
+24
+
+IT101IU Electronics Devices Laboratory 1 IT145IU Decision Support Systems 4
+
+IT103IU Digital Signal Processing 4 IT164IU Cloud Computing 4
+
+IT105IU Digital System Design 3 IT150IU Blockchain 4
+
+IT106IU Digital System Design Laboratory 1 IT156IU Development & Operation 4
+(DevOps)
+
+IT110IU Concepts in VLSI Design 3 IT157IU Deep Learning 4
+
+IT126IU Concepts in VLSI Design 1 IT158IU UI Design and Evaluation 4
+Laboratory
+
+IT122IU Introduction to Wireless Network 4 PE008IU Critical Thinking 3
+
+IT114IU Software Architecture 4 IT160IU Data Mining 4
+
+IT115IU Embedded Systems 3 IT166IU Software Quality Verification and 4
+Validation
+
+IT131IU Theoretical Models in Computing 4 IT167IU Game Application Development 4
+
+Free elective 4 3
+
+25
+
+26
+
+27
+
+Data Science
+
+Sub. ID Year 1. Sem 1 Credits Sub. ID Year 1. Sem 2 Credits
+
+MA001IU Calculus 1 4 MA026IU Probability, Statistic & Random Process 3
+
+EN007IU Writing AE1 3 IT154IU Linear Algebra 3
+
+EN008IU Listening AE1 3 EN011IU Writing AE2 2
+
+IT135IU Introduction to Data Science 2 EN012IU Speaking AE2 2
+
+IT149IU Fundamentals of Programming 3 PE015IU Philosophy Marx - Lenin 3
+
+IT069IU Object-Oriented Programming 4
+
+Total 15 17
+
+Sub. ID Year 2. Sem 1 Credits Sub. ID Year 2. Sem 2 Credits
+
+PE016IU Marxist-Lenin Political 2 PE017IU Scientific Socialism 2
+Economy
+
+IT151IU Statistical Methods 3 PE021IU General law 3
+
+IT013IU Algorithms and Data Structures 4 IT079IU Principles of Database Management 4
+
+IT159IU Artificial Intelligence 4 IT171IU Statistical Learning 4
+
+IT140IU Fundamental Concepts of Data 4 IT136IU Regression Analysis 4
+Security
+
+PT001IU Physical Training 1 3
+
+Total 17 20
+
+Sub. ID Year 3. Sem 1 Credits Sub. ID Year 3. Sem 2 Credits
+
+PE018IU History of Vietnamese Communist Party 2 PE019IU Ho Chi Minh's Thoughts 2
+
+IT138IU Data Science and Data Visualization 4 IT172IU Machine Learning 4
+
+IT160IU Data Mining 4 IT157IU Deep Learning 4
+
+IT139IU Scalable and Distributed Computing 4 Elective 4
+
+IT137IU Data Analysis 4 Elective 4
+
+Total 18 18
+
+Sub. ID Year 4. Sem 1 Credits Sub. ID Year 4. Sem 2 Credits
+
+IT083IU Special Study of the Field 3 IT082IU Internship 3
+
+IT173IU Big Data Analytics 4 GPA >= 70
+
+28
+
+Free Elective 4 IT058IU Thesis 10
+
+Students with a GPA < 70: choose Special Study of the
+Elective 3
+Field 2 + 2 electives (students choose 8-credit electives)
+
+PT002IU Physical Training 2 3 IT168IU Special Study of the Field 2 3
+
+Elective 4
+
+Elective 3
+
+Total 17 13
+
+Total number of credits: 135 credits
+
+Electives
+
+Sub. ID Elective Credits Sub. ID Elective Credits
+
+IT144IU Business Process Analysis 4 IT150IU Blockchain 4
+
+IT145IU Decision Support Systems 4 IT152IU Data Mining for IoT 4
+
+IT169IU Time Series Analysis 4 IT120IU Entrepreneurship 2
+
+IT146IU Theory of Networks 4 IT163IU Optimization and Applications 4
+
+IT056IU IT Project Management 4 IT076IU Software Engineering 4
+
+IT094IU Information System Management 3 IT153IU Discrete Mathematics 3
+
+IT164IU Cloud Computing 4 IT170IU Natural Language Processing 4
+
+29
+
+30
+
+Degree Awards
+
+At the graduation, depending on the accumulated GPA, a student may receive
+
+the following awards:
+
+● Gold medal: Excellent grade. Note: Only one student/year obtains this award
+● Silver medal: Very Good grade. Note: Only one student/year obtains this
+award
+● Women Technical Award: for female students with a GPA of 80. There is no
+limitation on the number of the recipients
+
+Level Grade Point Average (GPA)
+
+On 100 points Letter grades On 4 points
+
+Excellent 90≤ 𝐺𝑃𝐴 ≤100 A+ 4.0
+
+Very good 80≤ 𝐺𝑃𝐴 < 90 A 3.5
+
+Good 70≤ 𝐺𝑃𝐴 < 80 B+ 3.0
+
+Average Good 60≤ 𝐺𝑃𝐴 < 70 B 2.5
+
+Ordinary 50≤ 𝐺𝑃𝐴 < 60 C 2.0
+
+Notes: To earn the grade level “Excellent” or “Very Good”, a student must not only
+obtain the required GPA as indicated above but also must satisfy the following
+
+conditions; otherwise he/she will be downgraded to one level lower:
+
+● The total time until graduation is not higher than the regular requirement (4
+years).
+● If a student re-took the same courses more than once, the total credits of these
+courses must not be higher than 5% of the total of the regular requirements.
+● During the study time, the student must not receive an academic punishment
+of Warning or higher from IU.
+
+31
+
+VI. Student Research
+Besides the studying activities at the SCSE, students are encouraged to join in the
+student research groups depending on their abilities and hobbies. The research fields
+at our School are various, not limited and subdivided into the following research
+groups:
+
+Computer Vision and Image Processing (CVIP)
+
+The Computer Vision and Image Processing Laboratory was established in 2012 and
+has been directed by Dr. Ha Viet Uyen Synh. Our group mainly focuses on
+developing algorithms to replicate the abilities of human vision by electronically
+perceiving and understanding images or video. In general, we analyze and process
+high-dimensional data from the real world in order to produce numerical or symbolic
+information, e.g., in the form of decisions. Our work aims to release vision-based
+solutions for surveillance systems using static cameras. Specific topics we are
+interested in and researching currently are Computer and Machine Vision, Image
+Processing, Motion Estimation, Optical Flow, Occlusion Detection, Applications of
+Machine Learning and Deep Learning in these topics.
+
+Besides research activities, our lab has kept organizing and training a group of
+self-motivated students who are big fans of algorithmic programming. Our purpose
+is to create a prestigious academic environment for students who aim to solve
+challenging problems in the National Olympiad in Informatics for Vietnamese
+Students and the International Collegiate Programming Contest (ICPC). More
+importantly, our vision is to encourage students to learn, research scientific
+problems, and empower teamwork in collaborative and integrated environments.
+
+More information can be reached at: https://hcmiu-cvip.github.io/
+
+Audio and Image Processing in System (AIPS)
+
+We are interested in these fields such as: Audio and Image Processing; Tracking,
+Monitoring; Objects Recognition and Classification. Coming with our AIPS group,
+Machine Learning and Deep Learning are applied to build these reality systems of
+Speech Recognition, Object Tracking, Recognition and Classification.
+
+Contact:
+
+● Dr. Huynh Kha Tu (hktu@hcmiu.edu.vn)
+● Dr. Ly Tu Nga (ltnga@hcmiu.edu.vn)
+
+32
+
+Geometric Modeling, Computer Graphics & Medical
+Image Processing (GCIP)
+
+Computer Graphics, Medical image processing, Virtual Reality (VR) & Augmented
+Reality (AR) Applications and Machine Learning are trends in research fields
+nowadays. These research topics are led by Dr. Nguyen Van Sinh and partners, both
+in Vietnam Universities and Universities abroad.
+Contact:
+● Dr. Nguyen Van Sinh (nvsinh@hcmiu.edu.vn)
+● Msc. Tran Khai Minh (tkminh@hcmiu.edu.vn)
+● More information in https://it.hcmiu.edu.vn/user/nvsinh/
+
+Internet of Things (IoT)
+
+We are in the era of the Fourth Industrial Revolution (Industry 4.0) where
+technology changes the way that humans live, interact and communicate with each
+other. The Internet of Things (IoT) describes the network of physical objects, so
+known as, “things” — that are embedded with sensors, software, and other
+technologies that are used for the purpose of connecting and exchanging data with
+other devices and systems over the Internet. IoT is one of the key components of this
+Industry 4.0.
+IoT has changed our world. IoT-related transformations involve smart cities, smart
+homes, smart healthcare, smart grids, smart agriculture, smart transportation, and
+the smart industry. Various research and studies have been conducted to enhance the
+technology by utilizing IoT. However, there are still numerous challenges and issues
+that must be addressed before the IoT can reach its full potential. These problems
+must be addressed in different areas of the IoT, including applications, challenges,
+technology enabling, social and environmental impacts, etc. The research of our team
+aims to fill the gap in the field of IoT.
+Contact:
+● Assoc. Prof. Vo Thi Luu Phuong (vtlphuong@hcmiu.edu.vn), Dr. Lê Duy Tân
+(ldtan@hcmiu.edu.vn), or advanced-iot-team@hcmiu.edu.vn (using your IU
+student email only).
+● Fanpage: https://www.facebook.com/hcmiuiot/
+
+Information Security
+
+SCSE Information Security Lab is the place for students who are interested in
+computer and network security. In this lab, students work, learn, and research
+together on a host of security domains like web security, network security, software
+security, reverse engineering, social engineering, cryptography, etc. Every year,
+students have the chance to participate in many security competitions in the form of
+CTF (Capture the flag games) in order to hone their skills and gain more experience.
+Join this lab, students will gain knowledge and experience to prepare themself for
+future industrial work. Students from all majors (CS, IT, DS) are welcome to join the
+lab.
+
+33
+
+Contact: Dr. Le Hai Duong (lhduong@gmail.com / lhduong@hcmiu.edu.vn)
+
+Software Engineering and Empirical Data Science
+(SEEDS)
+This lab includes two clubs: Software Engineering and Empirical Data Science.
+Software Engineering (SE) Club is a club for software engineering and technology
+enthusiasts.
+New technologies like DevOps, Blockchain, and recently MLOps evolve rapidly. It is
+exciting and challenging at the same time; no single developer can work alone and
+master them. We need to work together.
+Therefore, the goal of the Software Engineering club is to provide a place, a
+discussion forum for students to learn and practice different software engineering
+technologies by solving practical problems.
+Members of the club could join different competitions each year like Hackaton and
+Startup contests or could join projects to build useful softwares for our school and
+our society.
+Besides, the Empirical Data Science (EDS) Club is a joint club guiding students on
+the skills of data analysis and data mining along with statistical methods and modern
+machine learning methods, such as deep learning, sequence mining, etc.
+Data science solutions: Recommender systems, Search engines, Data mining, etc.
+By joining the lab of SEEDS, students can learn the skills of research and developing
+software applications in interesting fields.
+Contact:
+● SE: Dr. Tran Thanh Tung (tttung@hcmiu.edu.vn)
+● EDS: Dr. Nguyen Thi Thanh Sang (nttsang@hcmiu.edu.vn)
+Website: https://it.hcmiu.edu.vn/seeds-lab/
+
+34
+
+VII. Academic Procedures
+Scholarship
+
+Entrance Scholarship
+Students who received the entrance scholarship will keep their scholarships for the
+next semester if they meet the requirements scholarship:
+● No course is failed in the semester (includes physical training courses and
+military courses)
+● Semester GPA ≥70
+
+Encouragement Scholarship
+Each semester, top students with the highest GPA will receive a scholarship from the
+IU.
+The minimum requirements are:
+● Register at least 12 credits/semester (fall and spring semester) and 6 credits
+(summer semester)
+● Complete the Academic English 1 (AE1).
+● No course is failed in that semester (includes physical training courses and
+military courses)
+● Semester GPA ≥70
+Number and Value of scholarship:
+● Spring and Fall semester: 40 scholarships with the value is 600 USD/
+scholarship
+● Summer semester: 20 scholarships with the value is 300 USD/ scholarship
+
+Specialization Selection
+
+After completing the first year of the program, students in the Information
+Technology program are allowed to choose their specializations. Specialization is
+the research area that students are interested in and wish to continue with for the
+final thesis. School of Computer Science and Engineering currently offers two
+specializations:
+● Network Engineering
+● Computer Engineering
+Once specialization is chosen, students have to take the required courses for each
+specialization, relevant elective courses, and final thesis
+
+Contact: Academic Advisor
+
+35
+
+Course Registration
+
+From the second year, students have to do the course registration in which you select
+the courses in the curriculum that are suitable for you.
+
+❖Process
+
+○ Preparation
+■ The registration time is informed by the Office of Academic Affairs
+(via Edusoftweb) and the School of Computer Science and
+Engineering.
+■ Make your own decision on the course selection.
+
+○ In registration time
+■ Course registration can be completed online by using the university
+link https://hcmiu.edu.vn/edusoftweb/ (username and password
+will be created by the university)
+■ In the fall and spring semesters, students have to register from a
+minimum of 14 credits (standard) to a maximum of 24 credits in
+one semester, except for the final semester (in the 4th year). In the
+summer semester, the maximum number of credits is 12.
+■ The subject registration must be approved by the academic
+advisors.
+
+○ In the add/drop week: The first week of the semester is the add/drop
+week. Students can add new courses or drop courses during this time.
+
+❖Contact: Academic supervisors and secretaries
+
+Summer Internship
+Students are allowed to register for a summer internship before the academic year
+when they aim to apply for the thesis.
+❖Objectives:
+
+○ To develop skills in the application of theory to practical work situations;
+
+○ To develop skills and techniques directly applicable to their careers;
+
+○ To provide students the opportunity to get involved with industry before
+graduation.
+
+❖Internship duration: 12 weeks (full-time or part-time working)
+❖Contact: Academic advisors
+
+36
+
+English Certificate for Graduation
+
+IELTS TOEFL iBT TOEIC Cambridge Exam BEC BULATS
+
+5.5 61 600 First FCE Business Vantage
+(Listening+Reading)
+270
+(Speaking +Writing)
+
+Pre-thesis and Thesis
+
+❖Pre-thesis: Students at final year can register for the pre-thesis
+
+❖Thesis: Any student who wants to register for the thesis must meet the
+following conditions:
+○ Accumulate successfully at least 90% of the total credits:
+
+■ Data Science: 109 credits
+
+■ Computer Science: 120 credits
+
+■ Information Technology:
+- Network Engineering: 126 credits
+- Computer Engineering: 125 credits
+○ English Certificate
+
+❖Contact: Supervisor
+
+Request for the Grade Appeal
+
+In the case that students want to review the examination score, student send the
+request to the Office of Undergraduate Academic Affairs
+
+Request for the I-grade
+
+❖Process
+
+○ In the case that students are unable to take the final examination, students
+
+can contact the Office of Undergraduate Academic Affairs to request the
+I-grade.
+
+○ After completing the procedure, students can retake the exam in the next
+
+semester.
+
+❖Contact: the Office of Undergraduate Academic Affairs
+
+37
+
+Student Email and Blackboard
+
+❖Student email: International University collaborates with Microsoft to
+
+provide students with free email service. Please visit
+
+http://mail.office365.com and log in using the following credentials:
+Email address: <Student ID.student.hcmiu.edu.vn>
+Password: <Provided by Center of Information Services>
+
+We highly recommend you use this email account when contacting our university.
+
+❖Blackboard: Students will use Blackboard during your study
+
+(https://blackboard.hcmiu.edu.vn) :
+User name: <Student ID>
+
+Password :<Provided by Center of Information Services>
+
+❖If you have any problems related to the email or Blackboard, please send the
+
+request to the Center for Information Services via the link:
+
+https://cis.hcmiu.edu.vn/gui-yeu-cau
+
+Request for the Transcript
+
+Depend on the purpose of the transcript, there are two procedures:
+
+- In case you need the transcript to apply for a part-time job, internship position, or
+
+scholarship...the transcript must be signed by the University. You can get this kind of
+transcript by contacting the Office of Undergraduate Academic Affair.
+- If you only need the transcript for your parents, unofficial references, keeping track
+
+of your study. You may ask the secretary at the school office (or just view your
+
+transcript on EdusoftWeb).
+
+Request for Temporary Leave/Leave and Continuing Study
+
+❖Temporary leave and leave
+
+○ Students get the form at the Office of the Undergraduate Academic Affairs
+
+○ Students fill the form and submit it at the School of Computer Science and
+
+Engineering
+
+○ After getting the acceptance from School of Computer Science and
+
+Engineering, students receive the form and submit it to the Office of the
+Undergraduate Academic Affairs
+
+○ Contact: The Office of Undergraduate Academic Affairs and secretaries
+
+38
+
+❖Continuing study: When students want to continue study after temporary
+
+leave, students contact the secretary for making the request
+
+Academic Probation
+
+Any student who encounters one of the following issues will be taken into
+
+consideration for academic matters:
+
+○ Insufficient credits as required by the specialization in one semester
+
+○ The cumulative GPA < 35
+
+○ Two consecutive cumulative GPAs < 50
+
+The decision of admonishment will be informed to the students. Those students must
+
+contact the secretary.
+
+Academic Suspension
+
+Any student who is in one of the below cases will be asked to suspense his/her study
+temporarily:
+
+○ The time limit for the study is overdue
+
+○ Drop out of university more than one semester without the approval of IU
+
+○ Have been admonished more than 2 times
+
+○ Not register for any course for each semester
+
+○ Have not paid the tuition fees on time
+
+The decision of admonishment will be informed to the students. Those students must
+contact the secretary.
+
+Request for the Military Service Exemption/ Personal
+Income Tax Deduction
+
+❖Process:
+○ Students visit the link: https://it.hcmiu.edu.vn / Tìm hiểu/ Mẫu giấy
+
+chứng nhận sinh viên, and follow the instruction.
+■ Note: Please choose the Vietnamese language when visiting this link to
+
+get the form.
+❖After one week, you can get your form at the department office (A1.610).
+❖During the online learning, your form will be sent to your email (pdf file).
+
+● Contact: Secretaries
+
+39
+
+40
+
+VIII. Career and job opportunities
+Career Services
+
+IU Job Hub
+Homepage: https://iujobhub.com/
+IU Job Hub specialized in job searching on the Internet tallying with International
+University students. We would like to create a connection among current students,
+alumni, and enterprises. The students can search for job vacancies through the Job
+Hub. The employers can become known to the best students by posting a vacancy on
+IU Job Hub. We will provide the professional tool to search for your ideal job
+according to various categories.
+
+Enterprise Activities
+We have built up extensive relationships with enterprises through a variety of
+enterprise activities organized within the year. In this long-term program, we would
+like to introduce the working culture of different enterprises, various recruiting
+programs of well-known companies, many external scholarships for IU students, and
+field trips.
+
+IU Job Fair
+With the aim of introducing various career opportunities to the entire IU population,
+the big event “IU Job Fair” is organized annually in the middle of the year with
+participants from 20 enterprises and hundreds of job vacancies. This is a great
+chance for students to scan job vacancies and find the ideal job on a festive day. On
+the other hand, the enterprises have a good opportunity to choose some of the best
+students in our university.
+
+Job Opportunities
+
+Bachelors of Computer Science can participate in analysis, design, and development
+of software and information systems in professional software companies such as
+DXC, FSOFT, IBM, TMA Solutions, TPS Solutions, Robert Bosch, Microsoft...or
+government agencies, research institutes, science and technology institutes.
+
+Bachelors of Networking Engineering can design and administer computer networks
+and information systems in enterprises, banks, domestic and foreign securities
+centers such as HSBC, BIDV, Viettel... Bachelors of Computer Engineering are
+capable of participating in activities in companies specialized in the field of
+microprocessors, microcontrollers, IC design, embedded software, automatic control
+devices and robots such as Intel, Renesas, Viettel, FPT...
+
+Bachelors of Data Science can work in the analysis, design, and development of
+intelligent data mining software for businesses, government agencies, research
+institutes, or software development companies. such as DXC, FSOFT, IBM, TMA
+Solutions, TPS Solutions, Robert Bosch, Microsoft...or operating in different fields
+related to data analysis, mining, and processing.
+
+41
+
+Master Program
+
+The IU’s Master of Information Technology Management (MITM) degree is a
+program designed primarily for working professionals who seek a hands-on,
+laboratory-based program to broaden and deepen their knowledge of new and
+emerging information technologies, the application and integration of these
+technologies, and the administrative practices used in the effective management of
+these technologies. Delivered in English and designed on credit basis, the program’s
+curriculum reflects the latest trend in postgraduate IT education. The program
+combines lectures, case studies, team projects, and research studies while training
+materials are selected among the latest textbooks used at leading IT schools in the
+world.
+
+Designed on credit basis, the MITM program of International University takes
+approximately one and a half-year. The program provides students with advanced
+knowledge on information technology and information systems, and management
+skills of these disciplines. There are two methods of study: Coursework and
+Research.
+
+More information can be reached at:
+https://it.hcmiu.edu.vn/master-of-engineering-in-information-technology-manage
+ment/
+
+42
+
+IX. Important contact information
+Academic Advisors (For intake 2023)
+
+● IU PROGRAM:
+○ Dr. Vi Chi Thanh (vcthanh@hcmiu.edu.vn)
+● TWINNING PROGRAM:
+Dr. Nguyen Trung Ky(ntky@hcmiu.edu.vn)
+
+Offices
+
+School of Computer Science Office of Academic Affairs
+and Engineering Room: O2.708
+Room: A1.610 Telephone: (028) 37244270 ext: 3777,
+Telephone: (028) 37244270 ext. 3232 3229
+Email: cse@student.hcmiu.edu.vn Website: https://ouaa.hcmiu.edu.vn
+Website: https://it.hcmiu.edu.vn
+Facebook:
+https://www.facebook.com/groups/HCMIU.CSE
+
+CSE-Youth Student Unions Office of Financial and Planning
+Room: A1.612 Room: O2.701
+Email: ityouthunion@iuyouth.edu.vn Telephone: (028) 37244270 ext: 3420,
+Facebook: https://www.facebook.com/cseiu.info 3311
+
+Office of Student Affairs Office of Graduate Affairs
+Room: O1. 105 Room: O2.609
+Telephone: (028) 37244270 ext. 3334, 3826 Telephone: (028) 37244270 ext: 3120
+Website: http://oss.hcmiu.edu.vn
+
+Center for Information Services University Clinic
+Room: O1.312 Room: A2.310
+Telephone: (028) 37244270 ext. 3366, 3367, 3377
+Website: https://cis.hcmiu.edu.vn
+
+IU Library IU Canteen
+Telephone: (028) 37244270 ext. 3241 Telephone: (028) 37244270 ext. 3250,
+Website: https://library.hcmiu.edu.vn/ 3251
+Website:
+https://canteen.hcmiu.edu.vn
+
+43
+
+44

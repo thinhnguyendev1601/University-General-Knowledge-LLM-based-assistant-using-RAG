@@ -1,0 +1,1128 @@
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Trường Đại Học Quốc Tế - Đại học quốc gia TP.HCM (028) 37244270 info@hcmiu.edu.vn
+
+
+
+(https://tuyensinh.hcmiu.edu.vn)
+
+Tìm kiếm...
+
+HCMIU (https://tuyensinh.hcmiu.edu.vn/)
+/ Phương thức xét tuyển (https://tuyensinh.hcmiu.edu.vn/category/phuong-thuc-xet-tuyen/)
+/ Phương thức 01
+
+THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026
+
+| 15/02/2026(https://tuyensinh.hcmiu.edu.vn/2026/02/15/) 9:30 pm
+
+1. Đối tượng, điều kiện tuyển sinh:
+Thí sinh đáp ứng quy định đối tượng và điều kiện theo Quy chế tuyển sinh của Bộ Giáo dục và
+Đào tạo (GD&ĐT) và Quy chế tuyển sinh của Trường ĐHQT.
+
+2. Mô tả phương thức tuyển sinh
+a) Phương thức 1: Xét tuyển thẳng, ưu tiên xét tuyển theo Quy chế tuyển sinh của Bộ
+GD&ĐT
+
+Chỉ tiêu: 1%.
+Đối tượng xét tuyển: Theo Quy chế tuyển sinh của Bộ GD&ĐT.
+Nguyên tắc xét tuyển: Thí sinh đủ điều kiện xét tuyển thẳng sẽ được xét tuyển vào ngành
+đúng trước theo chính sách ưu tiên tại Khoản 7, sau đó mới được xét tuyển vào ngành
+gần. Trường hợp có nhiều thí sinh hợp lệ hơn chỉ tiêu, Hội đồng tuyển sinh Trường sẽ xét
+theo thứ tự đạt giải từ cao xuống thấp.
+b) Phương thức 2: Xét tuyển tổng hợp
+
+Công thức tổng quát:
+Điểm xét tuyển = Điểm học lực + Điểm cộng (nếu có) + Điểm ưu tiên (nếu có)
+
+Thang điểm xét tuyển là 100.
+Điểm học lực gồm 3 thành phần là điểm thi Tốt nghiệp THPT 2026, điểm thi ĐGNL 2026,
+và điểm Học bạ nhân với các hệ số tương ứng.
+Điểm học lực = k1*THPT + k2*ĐGNL + k3*Học bạ
+
+Trong đó:
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 1/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+THPT là điểm thi tốt nghiệp THPT = (Tổng điểm thi 3 môn tốt nghiệp THPT theo tổ
+hợp xét tuyển)/30 x 100. Tổ hợp môn sử dụng để tính điểm THPT phải phù hợp với
+tổ hợp môn xét tuyển của ngành đào tạo mà thí sinh đăng ký xét tuyển.
+ĐGNL là điểm thi ĐGNL của ĐHQG-HCM = Điểm thi ĐGNL/1200 x 100.
+Học bạ là điểm học bạ = (Tổng điểm trung bình các môn (cuối năm lớp 10,11 và 12)
+theo tổ hợp xét tuyển)/30 x 100. Tổ hợp tính điểm Học bạ phải giống tổ hợp tính
+điểm THPT. Trường hợp môn học trong tổ hợp xét tuyển không đủ 06 học kỳ cấp
+THPT theo năm do thay đổi lựa chọn môn học thì sử dụng kết quả học tập môn học
+khác gần lĩnh vực thay thế.
+Các hệ số k như sau:
+k1: 30-40%;
+k2: 40-50%;
+k3: 10-20%;
+Công thức tính Điểm học lực cho từng đối tượng như sau:
+
+Công thức tính
+STT Đối tượng
+Điểm học lực
+
+1 Thí sinh tốt nghiệp THPT 2026
+
+1.1 Có điểm thi ĐGNL 2026 k1*THPT + k2*ĐGNL + k3*Học bạ
+
+1.2 Không có điểm ĐGNL 2026 k1*THPT + k2*(Hs3*THPT) + k3*Học bạ
+
+2 Thí sinh tốt nghiệp THPT 2025 trở về trước
+
+2.1 Có điểm thi tốt nghiệp THPT 2026 và điểm k1*THPT + k2*ĐGNL + k3*(Hs4*THPT)
+ĐGNL 2026
+
+2.2 Chỉ có điểm thi tốt nghiệp THPT 2026 k1*THPT + k2*(Hs3*THPT) + k3*(Hs4*THPT)
+
+2.3 Chỉ có điểm thi ĐGNL 2026 k1*(Hs1*ĐGNL)+ k2*ĐGNL + k3*(Hs2*ĐGNL)
+
+3 Thí sinh tốt nghiệp chương trình THPT nước ngoài được công nhận trình độ tương
+đương với THPT của Việt Nam do các đơn vị chức năng xác định: k1*(Hs5*Học bạ)+
+k2*Phỏng vấn + k3*Học bạ
+
+ 
+
+Một số lưu ý quan trọng:
+Các hệ số quy đổi (Hs1 – Hs5) trong các công thức tại bảng trên là các hệ số quy
+đổi điểm thành phần trong điểm học lực và chỉ áp dụng cho các trường hợp đã
+liệt kê trong bảng trên. Thí sinh có thể tham khảo các hệ số quy đổi dự kiến sau:
+Hệ số quy đổi từ điểm ĐGNL sang THPT: Hs1 = 1.28.
+Hệ số quy đổi từ điểm ĐGNL sang Học bạ: Hs2 = 1.31.
+Hệ số quy đổi từ điểm THPT sang ĐGNL: Hs3 = 0.78.
+Hệ số quy đổi từ điểm THPT sang Học bạ: Hs4 = 1.02.
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 2/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+Hệ số quy đổi từ điểm Học bạ sang THPT: Hs5 = 1.
+Các hệ số quy đổi điểm thành phần chính thức sẽ được công bố khi có dữ liệu điểm
+thi của năm 2026.
+Đối với các thí sinh sử dụng chứng chỉ ngoại ngữ để miễn thi tốt nghiệp môn Tiếng
+Anh và đăng ký xét tuyển đại học vào trường ĐHQT, thí sinh được quy đổi kết quả
+chứng chỉ ngoại ngữ thành điểm môn Tiếng Anh trong tổ hợp xét tuyển theo bảng
+quy đổi sau:
+
+IELTS TOEFL TOEIC Cambridge CEFR Điểm
+Academic iBT quy
+đổi Nghe & Nói & Viết
+Đọc
+
+>=7.0 >=94 >=850 >=310 >=185 C1 – C2 10.0
+
+6.5 79 – 93 785 – 845 280 – 300 176 – 184 B2+ 9.5
+
+6.0 60 – 78 650 – 780 250 – 270 169 – 175 B2 9.0
+
+5.5 46 – 59 550 – 645 200 – 240 160 – 168 B1+ 8.5
+
+5.0 35 – 45 450 – 545 160 – 190 154 – 159 B1 8.0
+
+ 
+
+Thí sinh đã sử dụng chứng chỉ ngoại ngữ quy đổi điểm môn ngoại ngữ trong tổ
+hợp xét tuyển thì không được sử dụng chứng chỉ ngoại ngữ cho điểm khuyến khích.
+Điểm cộng Tổng điểm cộng không vượt quá 10 điểm (theo thang điểm 100), bao gồm:
+điểm thưởng, điểm xét thưởng và điểm khuyến khích. Chi tiết điểm cộng được quy định
+tại Điểm a, Khoản 5, được cộng trước khi cộng điểm ưu tiên.
+Điểm ưu tiên:
+Đối với thí sinh đạt (Điểm học lực + Điểm cộng) < 75 điểm, thì được hưởng mức
+Điểm ưu tiên theo quy định tại Khoản 7.
+Đối với thí sinh đạt (Điểm học lực + Điểm cộng) >= 75 điểm, thì Điểm ưu tiên =
+[(100 – Điểm học lực – Điểm cộng)/25] x mức Điểm ưu tiên được hưởng tại Khoản 7.
+Nguyên tắc xét tuyển: Thí sinh sẽ được xét tuyển theo Điểm xét tuyển từ cao xuống thấp
+cho đến khi hết chỉ tiêu từng ngành.
+3. Quy tắc quy đổi độ lệch điểm ngưỡng đầu vào và điểm trúng tuyển giữa các tổ
+hợp, phương thức xét tuyển
+Đối với chương trình đào tạo do Trường ĐHQT cấp bằng: Thí sinh có Điểm xét tuyển từ
+50 điểm trở lên.
+Đối với chương trình liên kết đào tạo với đại học nước ngoài:
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 3/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+Thí sinh có Điểm xét tuyển từ 50 điểm trở lên.
+Thí sinh phải có chứng chỉ tiếng Anh quốc tế tương đương tối thiểu IELTS 5.5, hoặc
+phải có trình độ tối thiểu bậc 4 theo khung năng lực ngoại ngữ 6 bậc dùng cho Việt
+Nam hoặc trình độ tiếng Anh tương đương B2 theo Khung tham chiếu Châu Âu
+(CEFR).
+Những thí sinh chưa đáp ứng chứng chỉ tiếng Anh theo tiêu chuẩn trên sẽ được
+trúng tuyển có điều kiện. Nếu sinh viên nhập học, sinh viên phải tham gia kỳ thi
+tiếng Anh đầu vào do Trường tổ chức. Sinh viên trúng tuyển có điều kiện phải tự
+học tiếng Anh hoặc theo học những lớp bồi dưỡng tiếng Anh do Trường tổ chức.
+Sinh viên trúng tuyển có điều kiện phải đạt tiêu chuẩn tiếng Anh đầu vào dành cho
+chương trình liên kết đào tạo với nước ngoài nêu trên trong thời gian tối đa 12
+tháng tính từ thời điểm có quyết định đủ điều kiện trúng tuyển. Sau thời gian này,
+sinh viên chưa đủ điều kiện Tiếng Anh sẽ bị loại khỏi chương trình.
+4. Số lượng tuyển sinh
+
+Tên chương Mã Chỉ Phương Tổ hợp
+Mã xét trình, ngành, ngành/ Tên ngành, tiêu thức tính
+TT
+tuyển nhóm ngành nhóm nhóm ngành (dự tuyển Điểm
+xét tuyển ngành kiến) sinh học lực
+
+TỔNG CHỈ TIÊU TUYỂN SINH 2300
+
+CÁC NGÀNH ĐÀO TẠO ĐẠI HỌC DO TRƯỜNG ĐHQT CẤP BẰNG 1930
+
+1 7220201 Ngôn ngữ Anh 7220201 Ngôn ngữ 110 Phương D01,
+Anh thức 1, 2 D09,
+D10,
+D14,
+D15
+
+2 7340101 Quản trị kinh 7340101 Quản trị kinh 290 Phương A01,
+doanh doanh thức 1, 2 D01,
+D07,
+3 7340115 Marketing 7340115 Marketing 140 D09,
+D10, 4 7340122 Thương mại điện 7340122 Thương mại 50
+X25 tử điện tử
+
+5 7340201 Tài chính – Ngân 7340201 Tài chính - 170
+hàng Ngân hàng
+
+6 7340301 Kế toán 7340301 Kế toán 60
+
+7 7310101 Kinh tế (Phân tích 7310101 Kinh tế (Phân 80
+dữ liệu trong kinh tích dữ liệu
+tế) trong kinh tế)
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 4/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Tên chương Mã Chỉ Phương Tổ hợp
+Mã xét trình, ngành, ngành/ Tên ngành, tiêu thức tính
+TT
+tuyển nhóm ngành nhóm nhóm ngành (dự tuyển Điểm
+xét tuyển ngành kiến) sinh học lực
+
+8 7480201 Công nghệ thông 7480201 Công nghệ 50 Phương A00,
+tin thông tin thức 1, 2 A01,
+X06,
+9 7480101 Khoa học máy 7480101 Khoa học máy 50 X10,
+tính tính X26
+
+10 7460108 Khoa học dữ liệu 7460108 Khoa học dữ 50
+liệu
+
+11 7460112 Toán ứng dụng 7460112 Toán ứng 50
+(Kỹ thuật tài dụng (Kỹ
+chính và quản trị thuật tài chính
+rủi ro) và quản trị rủi
+ro)
+
+12 7460201 Thống kê (Thống 7460201 Thống kê 30
+kê ứng dụng) (Thống kê ứng
+dụng)
+
+13 7420201 Công nghệ sinh 7420201 Công nghệ 100 Phương A00,
+học sinh học thức 1, 2 B00,
+B08,
+14 7540101 Công nghệ thực 7540101 Công nghệ 40 C08,
+phẩm thực phẩm D07,
+D12, 15 7440112 Hóa học (Hóa 7440112 Hóa học (Hóa 40
+D13 sinh) sinh)
+
+16 7520301 Kỹ thuật hóa học 7520301 Kỹ thuật hóa 60
+học
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 5/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Tên chương Mã Chỉ Phương Tổ hợp
+Mã xét trình, ngành, ngành/ Tên ngành, tiêu thức tính
+TT
+tuyển nhóm ngành nhóm nhóm ngành (dự tuyển Điểm
+xét tuyển ngành kiến) sinh học lực
+
+17 7510605 Logistics và Quản 7510605 Logistics và 150 Phương A00,
+lý chuỗi cung ứng Quản lý chuỗi thức 1, 2 A01,
+cung ứng B00,
+B08,
+18 7520118 Kỹ thuật hệ thống 7520118 Kỹ thuật hệ 40 D01,
+công nghiệp thống công D07
+nghiệp
+
+19 7520207 Kỹ thuật điện tử – 7520207 Kỹ thuật điện 80
+viễn thông tử - viễn
+thông
+
+20 7520216 Kỹ thuật điều 7520216 Kỹ thuật điều 90
+khiển và tự động khiển và tự
+hóa động hóa
+
+21 7520212 Kỹ thuật y sinh 7520212 Kỹ thuật y sinh 80
+
+22 7520121 Kỹ thuật không 7520121 Kỹ thuật 50
+gian (Phân tích và không gian
+ứng dụng dữ liệu (Phân tích và
+lớn) ứng dụng dữ
+liệu lớn)
+
+23 7580201 Kỹ thuật xây 7580201 Kỹ thuật xây 40
+dựng dựng
+
+24 7580302 Quản lý xây dựng 7580302 Quản lý xây 30
+dựng
+
+CÁC NGÀNH ĐÀO TẠO LIÊN KẾT VỚI TRƯỜNG ĐẠI HỌC NƯỚC 370
+NGOÀI
+
+1 7220201_WE3 Ngôn ngữ Anh 7220201 Ngôn ngữ 20 Phương D09,
+(CTLK với ĐH Anh thức 1, 2 D10,
+West of England) D01,
+(3+1) D14,
+D15
+2 7220201_WE4 Ngôn ngữ Anh 60
+(CTLK với ĐH
+West of England)
+(4+0)
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 6/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Tên chương Mã Chỉ Phương Tổ hợp
+Mã xét trình, ngành, ngành/ Tên ngành, tiêu thức tính
+TT
+tuyển nhóm ngành nhóm nhóm ngành (dự tuyển Điểm
+xét tuyển ngành kiến) sinh học lực
+
+3 7340101_AND Quản trị kinh 7340101 Quản trị kinh 30 Phương A01,
+doanh (CTLK với doanh thức 1, 2 D01,
+ĐH Andrews) D07,
+(4+0) D09,
+D10,
+4 7340101_MQ Quản trị kinh 20 X25
+doanh (CTLK với
+ĐH Macquarie)
+(2+1;2+1.5)
+
+5 7340101_SY Quản trị kinh 20
+doanh (CTLK với
+ĐH Sydney) (2+2)
+
+6 7340101_WE Quản trị kinh 20
+doanh (CTLK với
+ĐH West of
+England) (2+2)
+
+7 7340101_WE4 Quản trị kinh 60
+doanh (CTLK với
+ĐH West of
+England) (4+0)
+
+8 7340201_MQ Tài chính (CTLK 7340201 Tài chính - 20
+với ĐH Ngân hàng
+Macquarie) (2+1)
+
+9 7340301_MQ Kế toán (CTLK với 7340301 Kế toán 10
+ĐH Macquarie)
+(2+1)
+
+10 7480201_WE4 Công nghệ thông 7480201 Công nghệ 30 Phương A00,
+tin (CTLK với ĐH thông tin thức 1, 2 A01,
+West of England) X26,
+(4+0) X06,
+X10
+11 7480201_MQ Công nghệ thông 20
+tin (CTLK với ĐH
+Macquarie) (2+1)
+
+12 7480201_DK Công nghệ thông 20
+tin (CTLK với ĐH
+Deakin)
+(2+2/3+1)
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 7/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Tên chương Mã Chỉ Phương Tổ hợp
+Mã xét trình, ngành, ngành/ Tên ngành, tiêu thức tính
+TT
+tuyển nhóm ngành nhóm nhóm ngành (dự tuyển Điểm
+xét tuyển ngành kiến) sinh học lực
+
+13 7420201_WE2 Công nghệ sinh 7420201 Công nghệ 20 Phương A00,
+học (CTLK với ĐH sinh học thức 1, 2 B00,
+West of England) B08,
+(2+2) C08,
+D07,
+14 7420201_WE4 Công nghệ sinh 20 D12,
+học định hướng Y D13
+Sinh (CTLK với
+ĐH West of
+England) (4+0)
+
+Chú thích:
+
+A00: Toán, Vật lí, Hoá học
+
+A01: Toán, Vật Lí, Tiếng Anh
+
+B00: Toán, Hóa học, Sinh học
+
+B08: Toán, Sinh học, Tiếng Anh
+
+C08: Ngữ Văn, Hóa học, Sinh học
+
+D01: Ngữ văn, Toán, Tiếng Anh
+
+D07: Toán, Hóa học, Tiếng Anh
+
+D09: Toán, Lịch sử, Tiếng Anh
+
+D10: Toán, Địa lí, Tiếng Anh
+
+D12: Ngữ Văn, Hóa học, Tiếng Anh
+
+D13: Ngữ Văn, Sinh học, Tiếng Anh
+
+D14: Ngữ văn, Lịch sử, Tiếng Anh
+
+D15: Ngữ văn, Địa lí, Tiếng Anh
+
+X06: Toán, Tin học, Vật lí
+
+X10: Toán, Tin học, Hoá học
+
+X25: Toán, Tiếng Anh, Giáo dục kinh tế và pháp luật
+
+X26: Toán, Tin học, Tiếng Anh
+
+5. Các thông tin cần thiết khác để thí sinh dự tuyển vào Trường ĐHQT:
+a) Điểm cộng: Tổng điểm cộng không vượt quá 10 điểm (theo thang điểm 100), bao gồm:
+điểm thưởng, điểm xét thưởng và điểm khuyến khích.
+
+Điểm thưởng đối với các thí sinh được xét tuyển thẳng theo quy định tại Quy chế tuyển
+sinh của Bộ GD&ĐT nhưng không sử dụng quyền tuyển thẳng được cộng mức điểm
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 8/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+theo các thang như sau:
+
+Giải Học sinh giỏi/Khoa học kỹ Điểm cộng
+thuật
+
+Giải Quốc tế 10.0
+
+Giải Nhất cấp Quốc gia 9.0
+
+Giải Nhì cấp Quốc gia 8.0
+
+Giải Ba cấp Quốc gia 7.0
+
+ 
+
+Điểm xét thưởng (tổng điểm không vượt quá 5 điểm) dành cho các đối tượng sau:
+Thí sinh học tập tối thiểu 02 năm tại 149 trường THPT theo danh sách ở Phụ lục I
+(https://tuyensinh.hcmiu.edu.vn/wp-content/uploads/2026/05/Phu-luc-1-DM-
+truong-THPT.pdf) và có điểm trung bình học lực 03 năm THPT từ Tốt trở lên. (chỉ áp
+dụng cho thí sinh tốt nghiệp năm 2026), cộng tối đa 5 điểm.
+Thí sinh được cộng tối đa 5 điểm khi có các thành tích đặc biệt (thời gian đạt giải
+không quá 2 năm tính đến thời điểm xét tuyển) trong các trường hợp sau:
+Giải thưởng học sinh giỏi: Giải khuyến khích cấp Quốc gia; các giải cấp
+Tỉnh/Vùng.
+Giải thưởng cuộc thi Khoa học Kỹ thuật (VISEF) do Bộ GD&ĐT tổ chức: Giải
+Khuyến khích cấp Quốc gia; các giải cấp Tỉnh/Vùng.
+Cuộc thi Sáng tạo Thanh thiếu niên, Nhi đồng toàn quốc: Quỹ Hỗ trợ Sáng tạo
+Kỹ thuật Việt Nam (VIFOTEC), Bộ Khoa học và Công nghệ, phối hợp cùng
+Trung ương Đoàn TNCS Hồ Chí Minh.
+Cuộc thi Lập trình và Nghiên cứu khoa học (FPT Edu ResFes).
+Các cuộc thi Sáng tạo Robot, Robotics Việt Nam (Robocon).
+Cuộc thi Khoa học Kỹ thuật cấp Sở GD&ĐT.
+Giải thưởng Sinh viên Nghiên cứu khoa học – Euréka.
+Điểm khuyến khích (tổng điểm không vượt quá 5 điểm)
+Thí sinh có các chứng chỉ IELTS Academic hoặc chứng chỉ tương đương (còn thời
+hạn tính đến thời điểm xét tuyển)được cộng thêm mức điểm như sau:
+
+IELTS TOEFL TOEIC Cambridge CEFR Điểm
+Academic iBT cộng
+Nghe & Đọc Nói & Viết
+
+>=7.0 >=94 >=850 >=310 >=185 C1 – C2 5.0
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 9/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+IELTS TOEFL TOEIC Cambridge CEFR Điểm
+Academic iBT cộng
+Nghe & Đọc Nói & Viết
+
+6.5 79 – 93 785 – 845 280 – 300 176 – 184 B2+ 4.5
+
+6.0 60 – 78 650 – 780 250 – 270 169 – 175 B2 4.0
+
+5.5 46 – 59 550 – 645 200 – 240 160 – 168 B1+ 3.5
+
+5.0 35 – 45 450 – 545 160 – 190 154 – 159 B1 3.0
+
+Thí sinh đã sử dụng chứng chỉ ngoại ngữ quy đổi điểm môn ngoại ngữ trong tổ
+hợp xét tuyển thì không được sử dụng chứng chỉ ngoại ngữ cho điểm khuyến khích.
+b) Các thông tin khác (chi phí đào tạo, mức thu học phí, mức thu dịch vụ tuyển sinh và
+khoản thu dịch vụ khác cho lộ trình cả khóa học, từng năm học; chính sách học bổng,
+miễn giảm học phí, hỗ trợ tài chính và các chính sách ưu đãi, hỗ trợ khác cho người học)
+ 
+Mức thu học phí dự kiến cho các chương trình đào tạo do Trường ĐHQT cấp bằng như
+sau:
+
+STT Ngành đào tạo Số học kỳ Học phí mỗi
+học kỳ
+(Số lần đóng
+học phí)
+
+1 Ngành Quản trị Kinh doanh 8 27.000.000
+
+2 Ngành Marketing 8 27.000.000
+
+3 Ngành Tài chính Ngân hàng 8 27.000.000
+
+4 Ngành Kế toán 8 27.000.000
+
+5 Ngành Kinh tế 8 27.000.000
+
+6 Ngành Thương mại Điện tử 8 27.000.000
+
+7 Ngành Ngôn ngữ Anh 8 27.000.000
+
+8 Ngành Công nghệ Thông tin 9 29.500.000
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 10/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Ngành đào tạo Số học kỳ Học phí mỗi
+học kỳ
+(Số lần đóng
+học phí)
+
+9 Ngành Khoa học Dữ liệu 8 29.500.000
+
+10 Ngành Khoa học Máy tính 8 29.500.000
+
+11 Ngành Thống kê 8 29.500.000
+
+12 Ngành Toán ứng dụng 8 29.500.000
+
+13 Ngành Kỹ thuật Hệ thống Công nghiệp 8 29.500.000
+
+14 Ngành Logistics & Quản lý Chuỗi cung 8 29.500.000
+ứng
+
+15 Ngành Công nghệ Sinh học 8 32.000.000
+
+16 Ngành Hóa học (Hóa sinh) 8 32.000.000
+
+17 Ngành Công nghệ Thực phẩm 9 32.000.000
+
+18 Ngành Kỹ thuật Hóa học 9 32.000.000
+
+19 Ngành Kỹ thuật Y sinh 9 32.000.000
+
+20 Ngành Quản lý Xây dựng 9 32.000.000
+
+21 Ngành Kỹ thuật Xây dựng 9 32.000.000
+
+22 Ngành Kỹ thuật Điều khiển và Tự động 9 32.000.000
+hóa
+
+23 Ngành Kỹ thuật Điện tử Viễn thông 9 32.000.000
+
+24 Ngành Kỹ thuật Không gian 9 32.000.000
+
+Ghi chú:
+
+Nhà trường thu học phí theo năm học vào đầu mỗi học kỳ và chỉ áp dụng cho các
+môn học lần đầu. Mỗi năm gồm 2 học kỳ chính (Học kỳ 1 và Học kỳ 2). Tổng cộng 8
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 11/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+lần đóng cho toàn khóa học 4 năm, 9 lần đóng cho toàn khóa học 4,5 năm. Học phí
+được giữ nguyên trong toàn khóa học, không tăng so với mức học phí đã công bố
+tại thời điểm tuyển sinh đầu vào.
+Đối với các môn học lại và học cải thiện điểm, sinh viên đóng theo mức học phí của
+khóa tuyển sinh đang theo học môn đó.
+Đối với sinh viên học vượt: Đăng ký học vượt để rút ngắn thời gian và tốt nghiệp
+sớm, vẫn phải đóng đủ học phí tương ứng với các học kỳ theo quy định của toàn
+bộ chương trình đào tạo.
+Mức thu học phí dự kiến cho các chương trình liên kết đào tạo với Đại học nước ngoài
+như sau:
+
+STT Ngành đào tạo Mức thu học phí
+trung bình/năm
+(VNĐ)
+
+1 Ngôn ngữ Anh (LK với ĐH West of England – Anh) (3+1) 70.000.000
+
+2 Ngôn ngữ Anh (LK với ĐH West of England – Anh) (4+0) 90.000.000
+
+3 Quản trị kinh doanh (LK với ĐH Macquarie – Úc) (2+1;2+1.5) 60.000.000
+
+4 Quản trị kinh doanh (LK với ĐH Sydney – Úc) (2+2) 50.000.000
+
+5 Quản trị kinh doanh (LK với ĐH West of England – Anh) (2+2) 70.000.000
+
+6 Quản trị kinh doanh (LK với ĐH West of England – Anh) (4+0) 100.000.000
+
+7 Tài chính (LK với ĐH Macquarie – Úc) (2+1) 50.000.000
+
+8 Kế toán (LK với ĐH Macquarie – Úc) (2+1) 50.000.000
+
+9 Công nghệ thông tin (LK với ĐH West of England – Anh) (4+0) 100.000.000
+
+10 Công nghệ thông tin (LK với ĐH Macquarie – Úc) (2+1) 85.000.000
+
+11 Công nghệ thông tin (LK với ĐH Deakin – Úc) (2+2) chuyên ngành 70.000.000
+Kỹ thuật máy tính và Kỹ thuật mạng
+
+12 Công nghệ thông tin (LK với ĐH Deakin – Úc) (3+1) chuyên ngành 90.000.000
+Kỹ thuật máy tính và Kỹ thuật mạng
+
+13 Công nghệ sinh học (LK với ĐH West of England – Anh) (2+2) 70.000.000
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 12/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Ngành đào tạo Mức thu học phí
+trung bình/năm
+(VNĐ)
+
+14 Công nghệ sinh học định hướng Y sinh (LK với ĐH West of England 90.000.000
+– Anh) (4+0)
+
+Ghi chú:
+
+Bảng trên là học phí ước tính trung bình mỗi năm, học phí thực tế mỗi học kỳ dựa
+trên số tín chỉ sinh viên đăng ký.
+Mức thu học phí đối với các môn cơ sở ngành và chuyên ngành 2 năm đầu:
+2.050.000VNĐ/tín chỉ
+Mức thu học phí chương trình liên kết 4+0 với ĐH West of England năm 3:
+3.750.000VNĐ/tín chỉ
+Mức thu học phí chương trình liên kết 2,5+1,5 và 3+1 với ĐH Deakin sau năm thứ 2
+là 375.000VNĐ/tín chỉ
+Mức thu học phí chương trình liên kết 4+0 với ĐH Andrews (áp dụng theo tỷ giá
+đầu học kỳ) .
+Chính sách học bổng: Hằng năm Trường ĐHQT dành tối thiểu 8% nguồn thu học phí để
+cấp học bổng cho sinh viên.
+Miễn giảm học phí, hỗ trợ tài chính và các chính sách ưu đãi, hỗ trợ khác cho người học:
+Học bổng doanh nghiệp, chính sách miễn giảm theo quy định của nhà nước.
+6. Tổ chức tuyển sinh
+a) Phương thức 1: Xét tuyển thẳng, ưu tiên xét tuyển của Bộ GD&ĐT
+
+Thời gian đăng ký và nộp hồ sơ (dự kiến): Từ ngày 01/6/2026 đến ngày 20/6/2026.
+Hướng dẫn đăng ký và nộp hồ sơ:
+Bước 1: Truy cập trang web: http://thisinh.hcmiu.edu.vn/
+(http://thisinh.hcmiu.edu.vn/)để điền thông tin đăng ký trong thời gian quy định.
+Bước 2: Sau khi đăng ký thành công, thí sinh in phiếu đăng ký, dán ảnh, ký tên và
+xác nhận của trường THPT.
+Bước 3: Nộp bộ hồ sơ giấy trực tiếp hoặc gửi chuyển phát nhanh về địa chỉ: Trường
+ĐHQT – Phòng Đào tạo Đại học (O2.708), Khu phố 33, Phường Linh Xuân, Thành
+phố Hồ Chí Minh.
+ Hồ sơ đăng ký xét tuyển: 
+Phiếu đăng ký xét tuyển thẳng/ưu tiên xét tuyển được in từ hệ thống đăng ký sau
+khi hoàn thành bước 1 và bước 2 của hướng dẫn đăng ký xét tuyển.
+Bản sao công chứng học bạ 3 năm THPT.
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 13/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+Bản sao công chứng chứng nhận đạt giải.
+Bản sao công chứng căn cước công dân.
+b) Phương thức 2: Xét tuyển tổng hợp
+
+– Thời gian đăng ký: Từ ngày 02/7 đến 17 giờ 00 ngày 14/7/2026.
+
+– Cách đăng ký xét tuyển: Thí sinh đăng ký nguyện vọng xét tuyển trên Hệ thống thông tin
+của Bộ GD&ĐT.
+
+7. Chính sách ưu tiên
+Chính sách ưu tiên theo đối tượng, theo khu vực được xác định theo Quy chế của Bộ
+GD&ĐT, thí sinh được hưởng mức điểm ưu tiên khu vực, ưu tiên đối tượng theo thang
+điểm 100 như sau:
+Mức điểm ưu tiên áp dụng cho khu vực 1 (KV1) là 2,5 điểm, khu vực 2 nông thôn
+(KV2-NT) là 1,67 điểm, khu vực 2 (KV2) là 0,83 điểm; khu vực 3 (KV3) không được
+tính điểm ưu tiên
+Mức điểm ưu tiên áp dụng cho nhóm đối tượng UT1 (gồm các đối
+tượng 01 đến 03) là 6,66 điểm và cho nhóm đối tượng UT2 (gồm các đối tượng
+04 đến 06) là 3,33 điểm;
+Xét tuyển thẳng, ưu tiên xét tuyển theo quy chế tuyển sinh đại học, cao đẳng chính quy
+năm 2026 của Bộ GD&ĐT:
+Anh hùng lao động, Anh hùng lực lượng vũ trang nhân dân, Chiến sĩ thi đua toàn
+quốc được tuyển thẳng vào tất cả các chương trình đào tạo của Nhà trường.
+Thí sinh đạt giải nhất, nhì, ba trong kỳ thi chọn học sinh giỏi quốc gia hoặc là thành
+viên của đội tuyển quốc gia dự thi Olympic quốc tế, đã tốt nghiệp THPT được đăng
+ký tuyển thẳng vào đại học theo các ngành phù hợp môn đạt giải/dự thi như sau:
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+1 Toán Tất cả các nhóm ngành
+
+2 Tiếng Anh Tất cả các nhóm ngành
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 14/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+3 Vật lý Quản trị kinh doanh
+
+Marketing
+
+Thương mại điện tử
+
+Tài chính – Ngân hàng
+
+Kế toán
+
+Kinh tế (Phân tích dữ liệu trong kinh tế)
+
+Công nghệ thông tin
+
+Khoa học máy tính
+
+Khoa học dữ liệu
+
+Toán ứng dụng (Kỹ thuật tài chính và quản trị rủi ro)
+
+Thống kê (Thống kê ứng dụng)
+
+Công nghệ sinh học
+
+Công nghệ thực phẩm
+
+Hóa học (Hóa sinh)
+
+Kỹ thuật hóa học
+
+Logistics và Quản lý chuỗi cung ứng
+
+Kỹ thuật hệ thống công nghiệp
+
+Kỹ thuật điện tử – viễn thông
+
+Kỹ thuật điều khiển và tự động hóa
+
+Kỹ thuật y sinh
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 15/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+Kỹ thuật không gian (Phân tích và ứng dụng dữ liệu
+lớn)
+
+Kỹ thuật xây dựng
+
+Quản lý xây dựng
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 16/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+4 Hóa học Quản trị kinh doanh
+
+Marketing
+
+Thương mại điện tử
+
+Tài chính – Ngân hàng
+
+Kế toán
+
+Kinh tế (Phân tích dữ liệu trong kinh tế)
+
+Công nghệ thông tin
+
+Khoa học máy tính
+
+Khoa học dữ liệu
+
+Toán ứng dụng (Kỹ thuật tài chính và quản trị rủi ro)
+
+Thống kê (Thống kê ứng dụng)
+
+Công nghệ sinh học
+
+Công nghệ thực phẩm
+
+Hóa học (Hóa sinh)
+
+Kỹ thuật hóa học
+
+Logistics và Quản lý chuỗi cung ứng
+
+Kỹ thuật hệ thống công nghiệp
+
+Kỹ thuật điện tử – viễn thông
+
+Kỹ thuật điều khiển và tự động hóa
+
+Kỹ thuật y sinh
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 17/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+Kỹ thuật không gian (Phân tích và ứng dụng dữ liệu
+lớn)
+
+Kỹ thuật xây dựng
+
+Quản lý xây dựng
+
+5 Sinh học Công nghệ sinh học
+
+Công nghệ thực phẩm
+
+Hóa học (Hóa sinh)
+
+Kỹ thuật hóa học
+
+Kỹ thuật y sinh
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 18/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+6 Tin học Công nghệ thông tin
+
+Khoa học máy tính
+
+Khoa học dữ liệu
+
+Toán ứng dụng (Kỹ thuật tài chính và quản trị rủi ro)
+
+Thống kê (Thống kê ứng dụng)
+
+Kỹ thuật hóa học
+
+Logistics và Quản lý chuỗi cung ứng
+
+Kỹ thuật hệ thống công nghiệp
+
+Kỹ thuật điện tử – viễn thông
+
+Kỹ thuật điều khiển và tự động hóa
+
+Kỹ thuật y sinh
+
+Kỹ thuật không gian (Phân tích và ứng dụng dữ liệu
+lớn)
+
+Kỹ thuật xây dựng
+
+Quản lý xây dựng
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 19/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+STT Tên môn thi Tên ngành đào tạo
+học sinh giỏi
+
+7 Ngữ văn Quản trị kinh doanh
+
+Marketing
+
+Thương mại điện tử
+
+Tài chính – Ngân hàng
+
+Kế toán
+
+Kinh tế (Phân tích dữ liệu trong kinh tế)
+
+Ngôn ngữ Anh
+
+8 Địa lý Ngôn ngữ Anh
+
+9 Lịch sử Ngôn ngữ Anh
+
+Thí sinh đạt giải nhất, nhì, ba trong Cuộc thi khoa học kỹ thuật cấp quốc gia hoặc
+trong đội tuyển quốc gia dự Cuộc thi khoa học kỹ thuật quốc tế (các đề tài phù hợp
+với các ngành của Trường ĐHQT), đã tốt nghiệp THPT được tuyển thẳng vào đại học
+theo đúng ngành hoặc ngành gần của môn mà thí sinh đã đạt giải. Hội đồng tuyển
+sinh Trường sẽ quyết định ngành được tuyển thẳng căn cứ vào đề tài đạt giải.
+Ngành được ưu tiên xét tuyển: Hội đồng tuyển sinh Trường quyết định ngành được
+ưu tiên xét tuyển cho thí sinh căn cứ vào nguyện vọng của thí sinh và điều kiện chỉ
+tiêu xét tuyển từng ngành.
+8. Lệ phí xét tuyển
+Thí sinh thực hiện theo hướng dẫn và quy định của Bộ GD&ĐT.
+
+9. Việc thực hiện các cam kết đối với thí sinh
+
+TIN NỔI BẬT
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 20/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+(https://tuyensinh.hcmiu.edu.vn/truong-dai-hoc-quoc-te-to-chuc-ngay-hoi-viec-lam-job-fair-2026-vao-
+thu-nam-14-5-2026/)
+
+TRƯỜNG ĐẠI HỌC QUỐC TẾ TỔ CHỨC NGÀY HỘI VIỆC LÀM – JOB FAIR 2026 VÀO THỨ NĂM
+
+14/5/2026 (https://tuyensinh.hcmiu.edu.vn/truong-dai-hoc-quoc-te-to-chuc-ngay-hoi-viec-lam-
+
+job-fair-2026-vao-thu-nam-14-5-2026/)
+
+7d ago Sự kiện (https://tuyensinh.hcmiu.edu.vn/category/su-kien/)
+
+Ngày hội việc làm do Trường Đại học Quốc tế – ĐHQG-HCM tổ chức
+
+Sinh
+viên
+(https://tuyensinh.hcmiu.edu.vn/sinh-vien-viet-nam-co-bai-bao-a-tai-hoi-nghi-hang- Việt
+Nam dau-the-gioi-ve-nguoi-may/)
+có
+bài
+báo
+A*
+tại
+hội
+nghị
+hàng
+đầu
+thế
+giới
+về
+người-
+máy
+(https://tuyen
+vien-
+viet-
+nam-
+co-
+bai-
+bao-
+a-
+tai-
+hoi-
+nghi-
+hang-
+dau-
+the-
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 21/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+gioi-
+ve-
+nguoi-
+may/)
+6 May, 2026
+
+Trường
+ĐH
+(https://tuyensinh.hcmiu.edu.vn/truong-dh-quoc-te-dhqg-hcm-mo-rong-co-hoi-va- Quốc
+Tế nang-cao-chat-luong-dau-vao-trong-tuyen-sinh-2026/)
+–
+ĐHQG-
+HCM:
+Mở
+rộng
+cơ
+hội
+và
+nâng
+cao
+chất
+lượng
+đầu
+vào
+trong
+tuyển
+sinh
+2026
+(https://tuyen
+dh-
+quoc-
+te-
+dhqg-
+hcm-
+mo-
+rong-
+co-
+hoi-
+va-
+nang-
+cao-
+chat-
+luong-
+dau-
+vao-
+trong-
+tuyen-
+sinh-
+2026/)
+5 May, 2026
+
+ADMISSIONS
+FOR
+INTERNATIONAL
+APPLICANTS
+(https://tuyensinh.hcmiu.edu.vn/admissions-for-international-applicants/) (https://tuyensinh.hcmiu.edu.v
+for-international-
+applicants/)
+24 April, 2026
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 22/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+NGUYỄN
+ĐÀO
+(https://tuyensinh.hcmiu.edu.vn/nguyen-dao-tuyen-duong-top-20-miss-world-viet-nam- TUYÊN
+DƯƠNG 2025-hanh-trinh-truong-thanh-tai-iu/)
+–
+TOP
+20
+MISS
+WORLD
+VIỆT
+NAM
+2025
+&
+HÀNH
+TRÌNH
+TRƯỞNG
+THÀNH
+TẠI
+IU
+(https://tuyen
+dao-
+tuyen-
+duong-
+top-
+20-
+miss-
+world-
+viet-
+nam-
+2025-
+hanh-
+trinh-
+truong-
+thanh-
+tai-
+iu/)
+17 April, 2026
+
+BÁO CHÍ VIẾT GÌ VỀ CHÚNG TÔI
+
+(https://tuyensinh
+dong-tu-van-
+huong-nghiep-
+cua-truong-dai- (https://tuyensinh
+hoc-quoc-te-tai- campus-tour-
+cac-diem-
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 23/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+muc-so-thi-moi- truong-thpt-
+truong-hoc-tap- sang-16-3/)
+chat-luong-cao/)
+Hoạt động tư vấn hướng nghiệp của
+IU CAMPUS TOUR: MỤC SỞ THỊ MÔI Đại học Quốc tế tại các điểm trường T
+TRƯỜNG HỌC TẬP CHẤT LƯỢNG CAO sáng 16/3
+(https://tuyensinh.hcmiu.edu.vn/iu-campus- (https://tuyensinh.hcmiu.edu.vn/hoat
+tour-muc-so-thi-moi-truong-hoc-tap-chat- tu-van-huong-nghiep-cua-truong-da
+luong-cao/) quoc-te-tai-cac-diem-truong-thpt-sa
+Quý phụ huynh thân mến, cánh cổng Đại 3/)
+học không chỉ là nơi con bắt đầu hành trình Hoạt động tư vấn hướng nghiệp của T
+tri Đại học Quốc tế tại các điểm trường T
+sáng 16/3 ?
+Xem chi tiết 
+(https://tuyensinh.hcmiu.edu.vn/iu-campus- Xem chi tiết 
+tour-muc-so-thi-moi-truong-hoc-tap-chat- (https://tuyensinh.hcmiu.edu.vn/hoat
+luong-cao/) tu-van-huong-nghiep-cua-truong-da
+quoc-te-tai-cac-diem-truong-thpt-sa
+3/)
+
+CỰU SINH VIÊN NÓI GÌ VỀ TRƯỜNG
+
+Tính đến tháng 10.2022, trường Đại học Quốc tế đã có 15 khóa tốt nghiệp bậc Đại học với 7108 cử
+nhân và kỹ sư, 11 khóa tốt nghiệp bậc Sau Đại học với 900 Thạc sĩ, Tiến sĩ.
+ 1 / 10 
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 24/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+
+Nguyễn Hưng Quang Khải Lê Phạm
+Lý Phương Thanh Huy chương Vàng kỳ thi "Toán Tốt nghiệ
+học Không biên giới "năm 2018 Học bổng toàn phần của Viện Ngành C
+và nhiều giải thưởng khác Hàn lâm Khoa học Áo ngành Lo
+Bộ môn Toán - Trường Đại học Khoa Quản trị Kinh doanh - cung ứng
+Quốc tế Trường Đại học Quốc tế tế
+
+Xem chi tiết > Xem chi tiết > Xem chi (https://tuyensinh.hcmiu.edu.vn/sinh- (https://tuyensinh.hcmiu.edu.vn/sinh- (https://tuye
+vien/nguyen-hung-quang-khai/) vien/ly-phuong-thanh/) vien/le-pham
+
+LIÊN HỆ
+
+Trường Đại học Quốc Tế - Đại học Quốc gia TP.HCM
+
+Địa chỉ: Khu đô thị ĐHQG-HCM, Khu phố 33, Phường Linh Xuân, Thành
+
+phố Hồ Chí Minh.
+
+Điện thoại: (028) 37244270
+
+Hotline tư vấn hướng nghiệp: 0898 326 501
+
+Hotline tư vấn phương thức & hồ sơ xét tuyển: 0839 464 270 – 0825 844
+
+270
+
+Fax: (028) 37244271
+
+Email: info@hcmiu.edu.vn
+
+(https://tuyensinh.hcmiu.edu.vn)
+
+I&U, Together We Make
+
+Differences
+(https://www.facebook.com/IUVN
+ UHCMC)
+(https://www.youtube.com/iuvnu
+ hcmc)
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 25/26
+
+5/15/26, 4:24 PM THÔNG TIN TUYỂN SINH ĐẠI HỌC NĂM 2026 - HCMIU
+(https://www.instagram.com/iuvn
+ u.hcmc/)
+(https://www.tiktok.com/@iuvnu.
+ hcmc)
+
+Bản quyền của Trường Đại học Quốc Tế – Đại học Quốc gia TP.HCM
+
+https://tuyensinh.hcmiu.edu.vn/tuyen-sinh/thong-tin-tuyen-sinh-dai-hoc-nam-2026-du-kien/ 26/26

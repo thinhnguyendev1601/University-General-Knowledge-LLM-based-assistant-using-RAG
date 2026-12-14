@@ -1,0 +1,30 @@
+{
+  "doc_id": "iu-reg-credit-2021-vi",
+  "parser": "pymupdf",
+  "n_pages": 14,
+  "page_starts": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "a1f856adee1d3ba51b81d3b74bd9904d735257018cb7805f44443777863b2c53",
+  "quality": {
+    "n_chars": 26,
+    "chars_per_page": 1.9,
+    "vi_diacritic_ratio": 0.0,
+    "replacement_chars": 0,
+    "non_letter_ratio": 1.0
+  }
+}

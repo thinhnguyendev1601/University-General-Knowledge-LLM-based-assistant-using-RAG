@@ -1,0 +1,40 @@
+{
+  "doc_id": "moet-tt56-2026",
+  "parser": "pymupdf",
+  "n_pages": 24,
+  "page_starts": [
+    0,
+    1763,
+    3883,
+    6403,
+    8642,
+    11368,
+    13830,
+    16143,
+    18758,
+    21307,
+    23403,
+    25354,
+    27388,
+    28971,
+    31246,
+    33759,
+    36002,
+    38226,
+    38228,
+    38230,
+    38232,
+    38234,
+    38236,
+    38238
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "96f355b6ec788ba30cc0175d14578f16c8381c35c486381ffc4338c3dca0daf2",
+  "quality": {
+    "n_chars": 38238,
+    "chars_per_page": 1593.2,
+    "vi_diacritic_ratio": 0.3133,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.052
+  }
+}

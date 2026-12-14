@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CI/CD guide - University Knowledge Assistant</title>
+<style>
+  :root {
+    --bg: #f7f7f5; --card: #ffffff; --ink: #1d1d1f; --quiet: #5f6368; --line: #e3e3df;
+    --accent: #1a5fb4; --accent-soft: #e8f0fb; --good: #2e7d32; --good-soft: #e8f5e9;
+    --warn: #a15c00; --warn-soft: #fff4e0; --code: #0f1720; --code-ink: #e6edf3;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  .layout { display: grid; grid-template-columns: 270px 1fr; min-height: 100vh; }
+  nav { position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 20px 16px; border-right: 1px solid var(--line); background: var(--card); }
+  nav h1 { font-size: 15px; margin: 0 0 4px; }
+  nav .sub { font-size: 13px; color: var(--quiet); margin-bottom: 14px; }
+  .bar { height: 8px; background: var(--line); border-radius: 99px; overflow: hidden; }
+  .bar > div { height: 100%; width: 0; background: var(--good); transition: width .3s; }
+  .bar-label { font-size: 12px; color: var(--quiet); margin: 6px 0 16px; }
+  nav a { display: flex; gap: 8px; align-items: center; padding: 6px 8px; border-radius: 6px; color: var(--ink); text-decoration: none; font-size: 14px; }
+  nav a:hover { background: var(--accent-soft); }
+  nav a .dot { width: 18px; height: 18px; flex: none; border-radius: 50%; border: 1.5px solid var(--line); font-size: 11px; display: grid; place-items: center; color: var(--quiet); }
+  nav a.done .dot { background: var(--good); border-color: var(--good); color: #fff; }
+  nav .reset { margin-top: 16px; font-size: 12px; color: var(--quiet); background: none; border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; cursor: pointer; }
+  main { padding: 28px 40px 80px; width: 100%; min-width: 0; max-width: 1040px; margin: 0 auto; }
+  /* Wide and ultrawide screens (e.g. 2560 or 3440 px): wider column, slightly larger text, still centred */
+  @media (min-width: 1800px) {
+    body { font-size: 17px; }
+    .layout { grid-template-columns: 320px 1fr; }
+    main { max-width: 1280px; padding-top: 40px; }
+    pre { font-size: 14px; }
+  }
+  @media (min-width: 2800px) {
+    body { font-size: 18px; }
+    .layout { grid-template-columns: 360px 1fr; }
+    main { max-width: 1480px; }
+    pre { font-size: 15px; }
+    nav a { font-size: 15px; }
+  }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 22px 26px; margin-bottom: 22px; scroll-margin-top: 16px; }
+  h2 { margin: 0 0 6px; font-size: 22px; }
+  h3 { font-size: 16px; margin: 20px 0 6px; }
+  .lead { color: var(--quiet); margin: 0 0 12px; }
+  .step-num { color: var(--accent); font-weight: 700; margin-right: 6px; }
+  .why { background: var(--accent-soft); border-radius: 8px; padding: 10px 14px; font-size: 14.5px; margin: 10px 0; }
+  .warn { background: var(--warn-soft); border-radius: 8px; padding: 10px 14px; font-size: 14.5px; margin: 10px 0; }
+  .ok { background: var(--good-soft); border-radius: 8px; padding: 10px 14px; font-size: 14.5px; margin: 10px 0; }
+  .task { display: flex; gap: 10px; align-items: flex-start; padding: 8px 0; border-top: 1px dashed var(--line); }
+  .task:first-of-type { border-top: none; }
+  .task input { margin-top: 5px; width: 17px; height: 17px; accent-color: var(--good); flex: none; }
+  .task .body { flex: 1; min-width: 0; }
+  .task.checked > .body > p:first-child { color: var(--quiet); }
+  pre { position: relative; background: var(--code); color: var(--code-ink); padding: 14px 16px; border-radius: 8px; overflow-x: auto; font: 13px/1.55 ui-monospace, "Cascadia Code", Consolas, monospace; margin: 8px 0; }
+  pre .v { background: #2b4c7e; color: #fff; border-radius: 3px; padding: 0 3px; }
+  pre .c { color: #8b949e; }
+  .copy { position: absolute; top: 8px; right: 8px; font-size: 12px; padding: 3px 9px; border-radius: 5px; border: 1px solid #3b4450; background: #1f2933; color: #e6edf3; cursor: pointer; }
+  .copy:hover { background: #2d3a48; }
+  code { font: 13.5px ui-monospace, Consolas, monospace; background: #f0f0ec; padding: 1px 5px; border-radius: 4px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14.5px; margin: 10px 0; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: #f3f3ef; font-weight: 600; }
+  .pick { outline: 2px solid var(--good); outline-offset: -2px; background: var(--good-soft); }
+  .values { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+  .values label { font-size: 13px; color: var(--quiet); display: block; }
+  .values input { width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 6px; font: 14px ui-monospace, Consolas, monospace; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .tabs button { border: 1px solid var(--line); background: #fff; border-radius: 6px; padding: 5px 10px; font: 13px ui-monospace, Consolas, monospace; cursor: pointer; }
+  .tabs button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .tabdesc { font-size: 14.5px; margin: 8px 0 0; }
+  .flow { display: flex; flex-wrap: wrap; align-items: stretch; gap: 0; margin: 14px 0 4px; }
+  .flow .node { flex: 1 1 120px; border: 1.5px solid var(--line); border-radius: 10px; padding: 10px; text-align: center; background: #fff; cursor: pointer; font-size: 13.5px; }
+  .flow .node:hover { border-color: var(--accent); }
+  .flow .node b { display: block; font-size: 14px; }
+  .flow .node.ci { border-color: #7aa6dd; }
+  .flow .node.cd { border-color: #79b77d; }
+  .flow .arrow { align-self: center; padding: 0 6px; color: var(--quiet); font-size: 18px; }
+  .legend { font-size: 13px; color: var(--quiet); }
+  .legend span { display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: -1px; margin: 0 4px 0 10px; }
+  details { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 8px 0; }
+  details summary { cursor: pointer; font-weight: 600; }
+  details[open] summary { margin-bottom: 6px; }
+  @media (max-width: 860px) { .layout { grid-template-columns: 1fr; } nav { position: static; height: auto; } main { padding: 16px; } .values { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<div class="layout">
+<nav>
+  <h1>CI/CD setup guide</h1>
+  <div class="sub">University Knowledge Assistant</div>
+  <div class="bar"><div id="progress"></div></div>
+  <div class="bar-label" id="progress-label">0 of 0 tasks done</div>
+  <div id="toc"></div>
+  <button class="reset" id="reset">Reset my progress</button>
+</nav>
+
+<main>
+
+<!-- ============ OVERVIEW ============ -->
+<section id="overview" data-title="Overview">
+  <h2>How it works</h2>
+  <p class="lead">Each push runs the tests. When tests pass on <code>main</code>, GitHub builds two Docker images and pushes them to Docker Hub. It then logs in to your Ubuntu laptop over SSH, and the laptop pulls the new images and restarts the app.</p>
+  <div class="flow">
+    <div class="node" data-go="s4"><b>git push</b>PR or main</div><div class="arrow">→</div>
+    <div class="node ci" data-go="s4"><b>CI</b>pytest + vitest<br>lint, build</div><div class="arrow">→</div>
+    <div class="node cd" data-go="s5"><b>Build</b>2 images to<br>Docker Hub</div><div class="arrow">→</div>
+    <div class="node cd" data-go="s2"><b>Tailscale</b>private tunnel<br>to the laptop</div><div class="arrow">→</div>
+    <div class="node cd" data-go="s7"><b>SSH</b>laptop pulls<br>and restarts</div>
+  </div>
+  <div class="legend"><span style="background:#7aa6dd"></span>CI: every push and pull request <span style="background:#79b77d"></span>CD: only pushes to main · click a box to jump to its step</div>
+
+  <h3>Can we use our Ubuntu laptop instead of a DigitalOcean Droplet?</h3>
+  <p>Yes. A Droplet is just a Linux computer with a public address, and your laptop can play that role. There are two catches:</p>
+  <ol>
+    <li><b>Your laptop has no public IP address.</b> It sits behind home or campus Wi-Fi, so GitHub's servers cannot reach it over SSH. <b>Fix: Tailscale</b> (free). It puts the laptop and the GitHub runner on one private network for the length of each deploy. You don't need router settings or open ports.</li>
+    <li><b>The laptop must be on, awake and running Ubuntu</b> when a deploy runs. If it is off, the deploy job fails. Turn it on and click <i>Re-run jobs</i> in GitHub.</li>
+  </ol>
+  <table>
+    <tr><th>Option</th><th>Cost</th><th>Works behind Wi-Fi?</th><th>Uses SSH?</th><th>Verdict</th></tr>
+    <tr><td>DigitalOcean Droplet</td><td>~$6+/month (a 4 GB RAM Droplet for the LLM costs more)</td><td>Yes, public IP</td><td>Yes</td><td>Fine, but costs money</td></tr>
+    <tr class="pick"><td><b>Laptop + Tailscale + SSH</b></td><td>Free</td><td>Yes</td><td>Yes</td><td><b>Recommended.</b> The demo also runs on the same laptop.</td></tr>
+    <tr><td>Self-hosted GitHub runner on the laptop</td><td>Free</td><td>Yes</td><td>No</td><td>Risky with a public repo: someone else's pull request could run code on your laptop</td></tr>
+  </table>
+  <div class="why"><b>Why this is a good fit:</b> you present from this laptop anyway. The demo runs the same images that CI tested and CD deployed, so in the Q&A you can say: "what you see was deployed automatically from commit <i>abc123</i>".</div>
+  <div class="warn"><b>Is your Ubuntu a dual-boot or WSL?</b> This guide assumes <b>dual-boot</b> (real Ubuntu). If it runs inside Windows (WSL), the same steps mostly work. You need to turn on systemd in WSL and keep the WSL window open during a deploy. Ask for the WSL variant if you need it.</div>
+
+  <h3>Your values</h3>
+  <p class="lead">Type them once and every command in this guide updates. They are saved only in this browser.</p>
+  <div class="values">
+    <div><label for="v-dhuser">Docker Hub username (lowercase)</label><input id="v-dhuser" data-key="dhuser" placeholder="e.g. thinhnguyen"></div>
+    <div><label for="v-ubuser">Ubuntu username on the laptop</label><input id="v-ubuser" data-key="ubuser" placeholder="run: whoami"></div>
+    <div><label for="v-tsip">Laptop Tailscale IP (from step 2)</label><input id="v-tsip" data-key="tsip" placeholder="100.x.y.z"></div>
+    <div><label for="v-branch">Branch that deploys</label><input id="v-branch" data-key="branch" placeholder="main"></div>
+  </div>
+</section>
+
+<!-- ============ STEP 1 ============ -->
+<section id="s1" data-title="Prepare the laptop">
+  <h2><span class="step-num">1</span>Prepare the Ubuntu laptop</h2>
+  <p class="lead">Install Docker, which runs the app, and an SSH server, which lets GitHub log in. Run these on the laptop, in Ubuntu.</p>
+  <div class="task"><input type="checkbox" id="t1a"><div class="body">
+    <p>Install curl and Docker Engine (official install script):</p>
+    <pre data-src="cmd-docker"></pre>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t1b"><div class="body">
+    <p>Let your user run Docker without <code>sudo</code>, then <b>log out and log back in</b>:</p>
+    <pre data-src="cmd-docker-group"></pre>
+    <p>Check it works. You should see "Hello from Docker!":</p>
+    <pre data-src="cmd-docker-test"></pre>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t1c"><div class="body">
+    <p>Install and start the SSH server:</p>
+    <pre data-src="cmd-ssh-server"></pre>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t1d"><div class="body">
+    <p>Stop the laptop from sleeping when plugged in: <i>Settings → Power → Automatic Suspend → Off (when plugged in)</i>. A sleeping laptop cannot receive a deploy.</p>
+  </div></div>
+</section>
+
+<!-- ============ STEP 2 ============ -->
+<section id="s2" data-title="Tailscale">
+  <h2><span class="step-num">2</span>Connect the laptop with Tailscale</h2>
+  <p class="lead">Tailscale gives the laptop a private address (100.x.y.z) that only machines in your Tailscale network can reach. GitHub joins that network for a few minutes during each deploy.</p>
+  <div class="task"><input type="checkbox" id="t2a"><div class="body">
+    <p>Create a free account at <a href="https://tailscale.com" target="_blank" rel="noopener">tailscale.com</a> (sign in with GitHub).</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t2b"><div class="body">
+    <p>Install Tailscale on the laptop and log in. The second command prints a link: open it and approve the laptop.</p>
+    <pre data-src="cmd-tailscale"></pre>
+    <p>Copy the IP it prints into <b>Your values</b> above (Laptop Tailscale IP).</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t2c"><div class="body">
+    <p>In the <a href="https://login.tailscale.com/admin/machines" target="_blank" rel="noopener">Tailscale admin console → Machines</a>, open the laptop's <b>…</b> menu and choose <b>Disable key expiry</b>. Otherwise the laptop drops off the network after a few months.</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t2d"><div class="body">
+    <p>Create a key for GitHub: <i>Admin console → Settings → Keys → Generate auth key</i>. Turn on <b>Reusable</b> and <b>Ephemeral</b>. Ephemeral means GitHub's temporary machine is removed after each run. Copy the key (<code>tskey-auth-…</code>); you need it in step 6.</p>
+    <div class="warn">The key expires after at most 90 days. That covers this semester; if a deploy later fails at "Join Tailscale", make a new key.</div>
+  </div></div>
+</section>
+
+<!-- ============ STEP 3 ============ -->
+<section id="s3" data-title="Deploy SSH key">
+  <h2><span class="step-num">3</span>Create the deploy SSH key</h2>
+  <p class="lead">A key pair used only by GitHub Actions. The <b>public</b> half stays on the laptop. The <b>private</b> half goes into a GitHub secret. Never commit it.</p>
+  <div class="task"><input type="checkbox" id="t3a"><div class="body">
+    <p>On the laptop, create the key, with no passphrase so GitHub can use it unattended, and allow it to log in:</p>
+    <pre data-src="cmd-keygen"></pre>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t3b"><div class="body">
+    <p>Test it over the Tailscale address. It should print your username without asking for a password:</p>
+    <pre data-src="cmd-ssh-test"></pre>
+    <p>Type <code>yes</code> if asked about the fingerprint.</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t3c"><div class="body">
+    <p>Print the private key. Copy <b>everything</b>, including the <code>-----BEGIN</code> and <code>-----END</code> lines, for step 6:</p>
+    <pre data-src="cmd-show-key"></pre>
+  </div></div>
+</section>
+
+<!-- ============ STEP 4 ============ -->
+<section id="s4" data-title="Add files to the repo">
+  <h2><span class="step-num">4</span>Add the CI/CD files to the repository</h2>
+  <p class="lead">Seven new files. Create each one at the path shown, then commit them on a branch and open a pull request. Click a file name to see it.</p>
+  <div class="tabs" id="file-tabs"></div>
+  <p class="tabdesc" id="file-desc"></p>
+  <pre id="file-view"></pre>
+  <div class="task"><input type="checkbox" id="t4a"><div class="body"><p>All seven files are created at the paths shown.</p></div></div>
+  <div class="task"><input type="checkbox" id="t4b"><div class="body"><p>Committed and pushed on a branch. Don't push to <code>main</code> yet; the GitHub settings in steps 5 and 6 come first.</p></div></div>
+</section>
+
+<!-- ============ STEP 5 ============ -->
+<section id="s5" data-title="Docker Hub">
+  <h2><span class="step-num">5</span>Docker Hub</h2>
+  <p class="lead">Docker Hub stores the images that GitHub builds. The laptop downloads them from there.</p>
+  <div class="task"><input type="checkbox" id="t5a"><div class="body">
+    <p>Check your token: <i>Docker Hub → Account settings → Personal access tokens</i>. It needs <b>Read &amp; Write</b> permission. If you made it "Read only", create a new one.</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t5b"><div class="body">
+    <p>Nothing else to create: the first push makes the repositories <code><span class="vi" data-v="dhuser"></span>/uka-api</code> and <code><span class="vi" data-v="dhuser"></span>/uka-web</code> for you. Public is fine, because the images hold only the public code and public regulations. Passwords live in the laptop's <code>.env</code>, never in an image.</p>
+  </div></div>
+</section>
+
+<!-- ============ STEP 6 ============ -->
+<section id="s6" data-title="GitHub secrets">
+  <h2><span class="step-num">6</span>Add the secrets to GitHub</h2>
+  <p class="lead">On GitHub: <i>repository → Settings → Secrets and variables → Actions</i>. Secrets are hidden in logs and never given to pull requests from forks.</p>
+  <table>
+    <tr><th>Tab</th><th>Name</th><th>Value</th></tr>
+    <tr><td>Variables</td><td><code>DOCKERHUB_USERNAME</code></td><td><code><span class="vi" data-v="dhuser"></span></code></td></tr>
+    <tr><td>Secrets</td><td><code>DOCKERHUB_TOKEN</code></td><td>the token you already generated</td></tr>
+    <tr><td>Secrets</td><td><code>TAILSCALE_AUTHKEY</code></td><td><code>tskey-auth-…</code> from step 2</td></tr>
+    <tr><td>Secrets</td><td><code>SSH_PRIVATE_KEY</code></td><td>the whole private key from step 3</td></tr>
+    <tr><td>Secrets</td><td><code>SSH_HOST</code></td><td><code><span class="vi" data-v="tsip"></span></code></td></tr>
+    <tr><td>Secrets</td><td><code>SSH_USER</code></td><td><code><span class="vi" data-v="ubuser"></span></code></td></tr>
+  </table>
+  <div class="task"><input type="checkbox" id="t6a"><div class="body"><p>One variable and five secrets are added, with the names spelled exactly as above.</p></div></div>
+</section>
+
+<!-- ============ STEP 7 ============ -->
+<section id="s7" data-title="Prepare the server folder">
+  <h2><span class="step-num">7</span>Prepare the app folder on the laptop</h2>
+  <p class="lead">GitHub copies the compose file and deploy script into <code>~/uka</code> on every deploy. You create the folder once, plus the one file GitHub must never see: <code>.env</code> with the database password.</p>
+  <div class="task"><input type="checkbox" id="t7a"><div class="body">
+    <p>On the laptop:</p>
+    <pre data-src="cmd-envfile"></pre>
+    <div class="why">The password is random, made by <code>openssl</code>. It stays on the laptop only; no one needs to remember it.</div>
+  </div></div>
+</section>
+
+<!-- ============ STEP 8 ============ -->
+<section id="s8" data-title="First run">
+  <h2><span class="step-num">8</span>First run</h2>
+  <div class="task"><input type="checkbox" id="t8a"><div class="body">
+    <p>Open the pull request from step 4. On the PR page, the checks <b>Backend tests (pytest)</b> and <b>Frontend tests</b> should turn green. The build and deploy jobs are skipped on PRs; that is expected.</p>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t8b"><div class="body">
+    <p>Merge the PR into <code><span class="vi" data-v="branch"></span></code>. Watch the <b>Actions</b> tab: tests → build-and-push → deploy.</p>
+    <div class="warn"><b>The first deploy is slow (15–25 min).</b> The laptop downloads the images, the llama3.2 model (~2 GB) and bge-m3 (~2.2 GB). Later deploys take a few minutes.</div>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t8c"><div class="body">
+    <p>On the laptop, open <a href="http://localhost:8080" target="_blank" rel="noopener">http://localhost:8080</a>. Register with a <code>@university.edu.vn</code> address. Accounts are active immediately. Ask a question.</p>
+    <p>Useful commands on the laptop:</p>
+    <pre data-src="cmd-ops"></pre>
+  </div></div>
+  <div class="task"><input type="checkbox" id="t8d"><div class="body">
+    <p><b>Protect main</b> (Lecture 10, slide 44): <i>Settings → Branches → Add branch ruleset</i> (or "Add rule") for <code>main</code>. Turn on <b>Require a pull request before merging</b> and <b>Require status checks to pass</b>, then pick <b>Backend tests (pytest)</b> and <b>Frontend tests</b>. Now broken code cannot reach main.</p>
+  </div></div>
+</section>
+
+<!-- ============ STEP 9 ============ -->
+<section id="s9" data-title="Troubleshooting">
+  <h2><span class="step-num">9</span>If something fails</h2>
+  <p class="lead">Open the failed job in the Actions tab and find the first red step.</p>
+  <details><summary>"Join Tailscale" fails</summary>The auth key expired or was typed wrong. Make a new one (step 2) and update <code>TAILSCALE_AUTHKEY</code>.</details>
+  <details><summary>"Set up SSH" or "Copy deploy files" hangs or times out</summary>The laptop is off, asleep, booted into Windows, or Tailscale is down on it. On the laptop, run <code>tailscale status</code>. Then click <i>Re-run failed jobs</i>.</details>
+  <details><summary>"Permission denied (publickey)"</summary><code>SSH_PRIVATE_KEY</code> is incomplete (it needs the BEGIN/END lines), or the public key is missing from <code>~/.ssh/authorized_keys</code>. Repeat the test in step 3.</details>
+  <details><summary>"permission denied ... docker.sock"</summary>Your user is not in the docker group yet. Run <code>sudo usermod -aG docker $USER</code>, then log out and in (step 1).</details>
+  <details><summary>Docker Hub login fails / "denied: requested access"</summary>The token is read-only, or <code>DOCKERHUB_USERNAME</code> doesn't match the account that owns the token.</details>
+  <details><summary>Deploy says "Not ready after 15 minutes"</summary>The script prints the last API log lines. The usual cause on a first deploy is a slow model download: run <code>~/uka/deploy.sh</code> again on the laptop. If the log says the database password is wrong, you changed <code>.env</code> after the database was created. See the next item.</details>
+  <details><summary>I changed POSTGRES_PASSWORD and the API can't log in to the database</summary>Postgres keeps the first password. For a demo laptop with no real data, the easiest fix is: <code>cd ~/uka &amp;&amp; docker compose -f docker-compose.prod.yml down -v</code>, which <b>deletes all accounts and chats</b>, then deploy again.</details>
+  <details><summary>Login works but every button says "forbidden" / CSRF error</summary>Open the app at exactly <code>http://localhost:8080</code>. The backend only accepts requests whose origin matches <code>FRONTEND_URL</code>. 127.0.0.1 or another port will not work.</details>
+  <details><summary>Roll back to an older version</summary>Every image is tagged with its commit. On the laptop: <code>IMAGE_TAG=&lt;old commit sha&gt; ~/uka/deploy.sh</code></details>
+</section>
+
+<!-- ============ STEP 10 ============ -->
+<section id="s10" data-title="For the report and Q&A">
+  <h2><span class="step-num">10</span>For the report and the Q&amp;A</h2>
+  <p class="lead">What to add to the final report once it works, and questions to be ready for.</p>
+  <div class="task"><input type="checkbox" id="t10a"><div class="body"><p>Report, Testing section: "Tests run on every pull request in GitHub Actions; main is protected." Add a screenshot of a green run. Then copy the coverage numbers from the <b>Run tests with coverage</b> step log.</p></div></div>
+  <div class="task"><input type="checkbox" id="t10b"><div class="body"><p>Report, new Deployment section: put the diagram from the top of this page, plus one paragraph on why you chose a laptop with Tailscale over a paid server.</p></div></div>
+  <details><summary>"How does a change get to the server?"</summary>Pull request → CI runs pytest and vitest → merge to main → GitHub builds two images tagged with the commit → pushes to Docker Hub → joins Tailscale → SSH runs <code>deploy.sh</code> → the laptop pulls, migrates the database, restarts, and waits for <code>/api/health/ready</code>.</details>
+  <details><summary>"What stops broken code from being deployed?"</summary>Build and deploy jobs have <code>needs: [backend-tests, frontend-tests]</code>, so they never run if a test fails. Main is protected, so code only arrives through a PR with green checks.</details>
+  <details><summary>"Where are the passwords?"</summary>GitHub secrets (Docker Hub token, Tailscale key, SSH key) and the laptop's <code>.env</code> (database password). Nothing secret is in Git or in the images; <code>.dockerignore</code> excludes <code>.env</code>.</details>
+  <details><summary>"Why not open port 22 on the router?"</summary>Campus Wi-Fi doesn't allow it, and an SSH port open to the internet gets attacked within minutes. Tailscale only lets our own machines in.</details>
+  <details><summary>"What happens if a deploy breaks the app?"</summary>The deploy job fails at the health check, so we see it red in GitHub. We roll back by running <code>deploy.sh</code> with the previous commit's image tag.</details>
+</section>
+
+</main>
+</div>
+
+<!-- ======================= COMMAND SNIPPETS ======================= -->
+<script type="text/plain" id="cmd-docker">sudo apt update && sudo apt install -y curl openssl
+curl -fsSL https://get.docker.com | sudo sh</script>
+<script type="text/plain" id="cmd-docker-group">sudo usermod -aG docker $USER</script>
+<script type="text/plain" id="cmd-docker-test">docker run --rm hello-world
+docker compose version</script>
+<script type="text/plain" id="cmd-ssh-server">sudo apt install -y openssh-server
+sudo systemctl enable --now ssh</script>
+<script type="text/plain" id="cmd-tailscale">curl -fsSL https://tailscale.com/install.sh | sh
+sudo tailscale up
+tailscale ip -4        # prints 100.x.y.z</script>
+<script type="text/plain" id="cmd-keygen">ssh-keygen -t ed25519 -f ~/.ssh/uka_deploy -N "" -C "github-actions-deploy"
+cat ~/.ssh/uka_deploy.pub >> ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/authorized_keys</script>
+<script type="text/plain" id="cmd-ssh-test">ssh -i ~/.ssh/uka_deploy @@UBUSER@@@@@TSIP@@ whoami</script>
+<script type="text/plain" id="cmd-show-key">cat ~/.ssh/uka_deploy</script>
+<script type="text/plain" id="cmd-envfile">mkdir -p ~/uka && cd ~/uka
+printf 'DOCKERHUB_USERNAME=%s\nPOSTGRES_PASSWORD=%s\n' "@@DHUSER@@" "$(openssl rand -hex 16)" > .env
+chmod 600 .env
+cat .env</script>
+<script type="text/plain" id="cmd-ops">cd ~/uka
+docker compose -f docker-compose.prod.yml ps              # what is running
+docker compose -f docker-compose.prod.yml logs -f api     # API logs (Ctrl+C to stop)
+curl http://localhost:8080/api/health/ready               # health check
+./deploy.sh                                               # redeploy by hand (latest images)</script>
+
+<!-- ======================= REPO FILES ======================= -->
+<script type="text/plain" id="f-workflow">name: CI/CD
+
+on:
+  pull_request:              # CI on every pull request
+  push:
+    branches: [main, testing-branch]
+  workflow_dispatch:         # "Run workflow" button in the Actions tab
+
+concurrency:                 # a newer push cancels the older run on the same branch
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  # ---------------- CI: runs on every push and pull request ----------------
+  backend-tests:
+    name: Backend tests (pytest)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install dependencies (CPU-only torch keeps it small)
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Run tests with coverage
+        run: pytest -q --cov=api --cov=rag --cov=core --cov=eval --cov-report=term-missing:skip-covered
+
+  frontend-tests:
+    name: Frontend tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: projectsoftwareengineeringfrontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: projectsoftwareengineeringfrontend/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run build
+
+  # ---------------- CD: only after both test jobs pass, only on main ----------------
+  build-and-push:
+    name: Build and push images
+    needs: [backend-tests, frontend-tests]
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/setup-buildx-action@v3
+      - uses: docker/login-action@v3
+        with:
+          username: ${{ vars.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+      - name: API image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: deploy/api.Dockerfile
+          push: true
+          tags: |
+            ${{ vars.DOCKERHUB_USERNAME }}/uka-api:${{ github.sha }}
+            ${{ vars.DOCKERHUB_USERNAME }}/uka-api:latest
+          cache-from: type=gha,scope=api
+          cache-to: type=gha,mode=max,scope=api
+      - name: Web image
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: deploy/web.Dockerfile
+          push: true
+          tags: |
+            ${{ vars.DOCKERHUB_USERNAME }}/uka-web:${{ github.sha }}
+            ${{ vars.DOCKERHUB_USERNAME }}/uka-web:latest
+          cache-from: type=gha,scope=web
+          cache-to: type=gha,mode=max,scope=web
+
+  deploy:
+    name: Deploy to the Ubuntu laptop
+    needs: build-and-push
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join Tailscale (private network with the laptop)
+        uses: tailscale/github-action@v3
+        with:
+          authkey: ${{ secrets.TAILSCALE_AUTHKEY }}
+      - name: Set up SSH
+        env:
+          SSH_PRIVATE_KEY: ${{ secrets.SSH_PRIVATE_KEY }}
+          SSH_HOST: ${{ secrets.SSH_HOST }}
+        run: |
+          mkdir -p ~/.ssh
+          printf '%s\n' "$SSH_PRIVATE_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -H "$SSH_HOST" >> ~/.ssh/known_hosts
+      - name: Copy deploy files to the laptop
+        run: |
+          scp -i ~/.ssh/deploy_key deploy/docker-compose.prod.yml deploy/deploy.sh \
+            "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}:~/uka/"
+      - name: Pull the new images and restart
+        run: |
+          ssh -i ~/.ssh/deploy_key "${{ secrets.SSH_USER }}@${{ secrets.SSH_HOST }}" \
+            "chmod +x ~/uka/deploy.sh && IMAGE_TAG=${{ github.sha }} ~/uka/deploy.sh"</script>
+
+<script type="text/plain" id="f-api">FROM python:3.12-slim
+
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 PIP_NO_CACHE_DIR=1
+WORKDIR /app
+
+# CPU-only torch first (much smaller than the default CUDA build)
+RUN pip install torch --index-url https://download.pytorch.org/whl/cpu
+COPY requirements.txt .
+RUN pip install -r requirements.txt
+
+# Only what the API needs at runtime
+COPY alembic.ini ./
+COPY migrations ./migrations
+COPY api ./api
+COPY core ./core
+COPY rag ./rag
+COPY eval ./eval
+COPY scripts ./scripts
+COPY data/manifest.csv ./data/manifest.csv
+COPY data/processed ./data/processed
+
+EXPOSE 8000
+CMD ["uvicorn", "api.app:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-headers"]</script>
+
+<script type="text/plain" id="f-web"># Stage 1: build the React app
+FROM node:24-alpine AS build
+WORKDIR /web
+COPY projectsoftwareengineeringfrontend/package*.json ./
+RUN npm ci
+COPY projectsoftwareengineeringfrontend/ ./
+RUN npm run build
+
+# Stage 2: serve it with nginx (the build tools are not in the final image)
+FROM nginx:1.27-alpine
+COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
+COPY --from=build /web/dist /usr/share/nginx/html</script>
+
+<script type="text/plain" id="f-nginx">server {
+    listen 80;
+    root /usr/share/nginx/html;
+    index index.html;
+    client_max_body_size 1m;
+
+    # API calls go to the FastAPI container
+    location /api/ {
+        proxy_pass http://api:8000;
+        proxy_set_header Host $http_host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 300s;     # a CPU answer can take minutes
+    }
+
+    # React router: unknown paths load the app
+    location / {
+        try_files $uri /index.html;
+    }
+}</script>
+
+<script type="text/plain" id="f-compose">name: uka
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: university
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in ~/uka/.env}
+      POSTGRES_DB: university
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U university -d university"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  redis:
+    image: redis:8-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--save", "", "--appendonly", "no", "--maxmemory", "64mb", "--maxmemory-policy", "allkeys-lru"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mailpit:                       # catches password-reset emails: http://localhost:8025
+    image: axllent/mailpit:v1.27
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes:
+      - ollama:/root/.ollama
+
+  api:
+    image: ${DOCKERHUB_USERNAME}/uka-api:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    environment:
+      APP_ENV: development       # "production" requires HTTPS; this demo runs on localhost
+      FRONTEND_URL: http://localhost:8080
+      COOKIE_SECURE: "false"
+      DATABASE_URL: postgresql+psycopg://university:${POSTGRES_PASSWORD}@postgres:5432/university
+      SESSION_CACHE_ENABLED: "true"
+      REDIS_URL: redis://redis:6379/0
+      SMTP_HOST: mailpit
+      SMTP_PORT: "1025"
+      RAG_ENABLED: "true"
+      RAG_LLM: ollama
+      RAG_LLM_MODEL: llama3.2
+      OLLAMA_URL: http://ollama:11434
+    volumes:
+      - hf-cache:/root/.cache/huggingface   # bge-m3 model, downloaded once
+      - rag-index:/app/data/index           # embedding cache
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis: { condition: service_healthy }
+      ollama: { condition: service_started }
+
+  web:
+    image: ${DOCKERHUB_USERNAME}/uka-web:${IMAGE_TAG:-latest}
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8080:80"      # only this laptop can open the app
+    depends_on:
+      - api
+
+volumes:
+  pgdata:
+  ollama:
+  hf-cache:
+  rag-index:</script>
+
+<script type="text/plain" id="f-deploy">#!/usr/bin/env bash
+# Runs ON the Ubuntu laptop. GitHub Actions calls it over SSH:
+#   IMAGE_TAG=<commit sha> ~/uka/deploy.sh
+set -euo pipefail
+cd "$(dirname "$0")"
+export IMAGE_TAG="${IMAGE_TAG:-latest}"
+dc() { docker compose -f docker-compose.prod.yml "$@"; }
+
+echo "==> Deploying image tag $IMAGE_TAG"
+dc pull api web
+
+echo "==> Starting database, cache, mail and LLM"
+dc up -d postgres redis mailpit ollama
+until dc exec -T ollama ollama list >/dev/null 2>&1; do sleep 2; done
+dc exec -T ollama ollama pull llama3.2          # fast if already downloaded
+
+echo "==> Migrating the database"
+dc run --rm api alembic upgrade head
+
+echo "==> Starting the new API and web app"
+dc up -d --remove-orphans
+
+echo "==> Waiting for /api/health/ready (first deploy downloads bge-m3, ~2 GB)"
+for i in $(seq 1 90); do
+  if curl -fsS http://localhost:8080/api/health/ready >/dev/null 2>&1; then
+    echo "==> Ready: tag $IMAGE_TAG is live at http://localhost:8080"
+    docker image prune -f >/dev/null
+    exit 0
+  fi
+  sleep 10
+done
+
+echo "!! Not ready after 15 minutes. Last API log lines:"
+dc logs --tail 60 api
+exit 1</script>
+
+<script type="text/plain" id="f-dockerignore"># Keep images small and free of secrets
+.git
+.github
+.venv
+**/node_modules
+**/__pycache__
+.pytest_cache
+.vscode
+.env
+.env.*
+var
+docs
+data/raw
+data/index
+eval/runs
+eval/questions/annotations.csv
+eval/questions/testset.jsonl
+projectsoftwareengineeringfrontend/dist
+projectsoftwareengineeringfrontend2</script>
+
+<script>
+(() => {
+  // ---------- files shown in step 4 ----------
+  const FILES = [
+    ["f-workflow", ".github/workflows/ci-cd.yml", "The pipeline. Four jobs: two test jobs (CI) run on every push and PR; build-and-push and deploy (CD) run only on main, and only if both test jobs pass (\"needs\")."],
+    ["f-api", "deploy/api.Dockerfile", "Image for FastAPI + the RAG core. Bakes in the code and the canonical document text; models are downloaded on the laptop, not stored in the image."],
+    ["f-web", "deploy/web.Dockerfile", "Builds the React app, then serves the built files with nginx. Two stages, so Node is not in the final image."],
+    ["f-nginx", "deploy/nginx.conf", "nginx serves the web app and forwards /api/* to the API container, so the browser sees one origin (the backend's CSRF/Origin check needs that)."],
+    ["f-compose", "deploy/docker-compose.prod.yml", "Everything that runs on the laptop: PostgreSQL, Redis, Mailpit, Ollama, the API and the web app. Data lives in named volumes, so it survives redeploys."],
+    ["f-deploy", "deploy/deploy.sh", "What GitHub runs on the laptop over SSH: pull new images, migrate the database, restart, wait for the health check. Fails the deploy if the app does not become ready."],
+    ["f-dockerignore", ".dockerignore", "At the repository root. Keeps .env, .git, node_modules, raw PDFs and caches out of the images."],
+  ];
+
+  // ---------- user values ----------
+  const KEYS = { dhuser: "@@DHUSER@@", ubuser: "@@UBUSER@@", tsip: "@@TSIP@@", branch: "@@BRANCH@@" };
+  const DEFAULTS = { dhuser: "YOUR_DOCKERHUB_USERNAME", ubuser: "YOUR_UBUNTU_USER", tsip: "100.x.y.z", branch: "main" };
+  const store = {
+    get: (k, d) => { try { return localStorage.getItem("uka-cicd-" + k) ?? d; } catch { return d; } },
+    set: (k, v) => { try { localStorage.setItem("uka-cicd-" + k, v); } catch {} },
+    del: (k) => { try { localStorage.removeItem("uka-cicd-" + k); } catch {} },
+  };
+  const val = (k) => store.get("val-" + k, "") || DEFAULTS[k];
+
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+  function render(srcId) {
+    let html = esc(document.getElementById(srcId).textContent.replace(/^\n/, ""));
+    html = html.replace(/(^|\s)(#[^\n]*)/g, (m, sp, c) => c.startsWith("#!") ? m : `${sp}<span class="c">${c}</span>`);
+    for (const [k, token] of Object.entries(KEYS)) {
+      html = html.split(token).join(`<span class="v" data-v="${k}">${esc(val(k))}</span>`);
+    }
+    return html;
+  }
+
+  function addCopy(pre) {
+    const b = document.createElement("button");
+    b.className = "copy"; b.textContent = "Copy";
+    b.onclick = () => {
+      const text = [...pre.childNodes].filter(n => n !== b).map(n => n.textContent).join("");
+      navigator.clipboard.writeText(text).then(() => { b.textContent = "Copied"; setTimeout(() => b.textContent = "Copy", 1200); });
+    };
+    pre.appendChild(b);
+  }
+
+  function fillPre(pre, srcId) { pre.innerHTML = render(srcId); addCopy(pre); }
+
+  function refreshValues() {
+    document.querySelectorAll("pre[data-src]").forEach(p => fillPre(p, p.dataset.src));
+    document.querySelectorAll(".vi").forEach(s => s.textContent = val(s.dataset.v));
+    showFile(currentFile);
+  }
+
+  document.querySelectorAll(".values input").forEach(inp => {
+    inp.value = store.get("val-" + inp.dataset.key, "");
+    inp.addEventListener("input", () => { store.set("val-" + inp.dataset.key, inp.value.trim()); refreshValues(); });
+  });
+
+  // ---------- file tabs ----------
+  let currentFile = 0;
+  const tabs = document.getElementById("file-tabs");
+  FILES.forEach(([, path], i) => {
+    const b = document.createElement("button");
+    b.textContent = path;
+    b.onclick = () => showFile(i);
+    tabs.appendChild(b);
+  });
+  function showFile(i) {
+    currentFile = i;
+    [...tabs.children].forEach((b, j) => b.classList.toggle("on", j === i));
+    document.getElementById("file-desc").innerHTML = `<b>${FILES[i][1]}</b> — ${FILES[i][2]}`;
+    fillPre(document.getElementById("file-view"), FILES[i][0]);
+  }
+
+  // ---------- table of contents + progress ----------
+  const toc = document.getElementById("toc");
+  const sections = [...document.querySelectorAll("main section")];
+  sections.forEach((s, i) => {
+    const a = document.createElement("a");
+    a.href = "#" + s.id; a.dataset.sec = s.id;
+    a.innerHTML = `<span class="dot">${i === 0 ? "i" : i}</span>${s.dataset.title}`;
+    toc.appendChild(a);
+  });
+
+  const boxes = [...document.querySelectorAll(".task input[type=checkbox]")];
+  function updateProgress() {
+    const done = boxes.filter(b => b.checked).length;
+    document.getElementById("progress").style.width = (100 * done / boxes.length) + "%";
+    document.getElementById("progress-label").textContent = `${done} of ${boxes.length} tasks done`;
+    sections.forEach(s => {
+      const own = [...s.querySelectorAll(".task input")];
+      const a = toc.querySelector(`[data-sec="${s.id}"]`);
+      a.classList.toggle("done", own.length > 0 && own.every(b => b.checked));
+    });
+  }
+  boxes.forEach(b => {
+    b.checked = store.get("chk-" + b.id, "0") === "1";
+    b.closest(".task").classList.toggle("checked", b.checked);
+    b.addEventListener("change", () => {
+      store.set("chk-" + b.id, b.checked ? "1" : "0");
+      b.closest(".task").classList.toggle("checked", b.checked);
+      updateProgress();
+    });
+  });
+  document.getElementById("reset").onclick = () => {
+    if (!confirm("Untick every task? Your values stay.")) return;
+    boxes.forEach(b => { b.checked = false; store.del("chk-" + b.id); b.closest(".task").classList.remove("checked"); });
+    updateProgress();
+  };
+
+  document.querySelectorAll(".flow .node").forEach(n => n.onclick = () => document.getElementById(n.dataset.go).scrollIntoView({ behavior: "smooth" }));
+
+  refreshValues();
+  updateProgress();
+})();
+</script>
+</body>
+</html>

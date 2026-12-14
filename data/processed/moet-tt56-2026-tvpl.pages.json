@@ -1,0 +1,38 @@
+{
+  "doc_id": "moet-tt56-2026-tvpl",
+  "parser": "pymupdf",
+  "n_pages": 22,
+  "page_starts": [
+    0,
+    1343,
+    3042,
+    5958,
+    8511,
+    11671,
+    14427,
+    16997,
+    19699,
+    22524,
+    24264,
+    26327,
+    27769,
+    29888,
+    32654,
+    35353,
+    37723,
+    40534,
+    43796,
+    46884,
+    49830,
+    52358
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "d1d00ed6e7bfbed1b5020a9e117f78047a9162b56aa96055e6b9fc4218a871b4",
+  "quality": {
+    "n_chars": 54494,
+    "chars_per_page": 2477.0,
+    "vi_diacritic_ratio": 0.3128,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.048
+  }
+}

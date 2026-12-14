@@ -1,0 +1,42 @@
+# Corpus is shared for the lecturer (course project, not deployed). Re-ignore before any
+# deployment - and note git history keeps whatever was pushed. Excluded scans stay local:
+# they are never indexed and add ~32 MB.
+data/raw/iu-qd266-scholarship.pdf
+data/raw/iu-qd486-tuition.pdf
+data/raw/iu-reg-credit-2021-vi.pdf
+data/raw/iu-student-rules-2009.pdf
+data/raw/moet-tt56-2026.pdf
+data/raw/vnuhcm-student-affairs-953-2019.pdf
+data/raw/vnuhn-master-reg-2022.pdf
+data/index/
+eval/runs/
+
+# Python / tooling artifacts
+__pycache__/
+*.pyc
+.pytest_cache/
+# LibreOffice lock files
+.~lock.*#
+
+# Local-only (repo is public): personal notes, and the test set with verbatim
+# source-document quotes. testset.jsonl is derived from annotations.csv, so it
+# carries the same quotes. Root-anchored so the frontend's own CLAUDE.md stays tracked.
+/CLAUDE.md
+/instruction_for_claude.md
+/eval/questions/annotations.csv
+/eval/questions/testset.jsonl
+/playground
+
+# Environments, secrets, notebook scratch
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+node_modules/
+/eval/first_part.ipynb
+/eval/questions/*.backup-*
+/docs/my_answer.txt
+
+# pytest-cov output
+.coverage
+htmlcov/

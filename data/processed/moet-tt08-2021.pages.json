@@ -1,0 +1,41 @@
+{
+  "doc_id": "moet-tt08-2021",
+  "parser": "pymupdf",
+  "n_pages": 25,
+  "page_starts": [
+    0,
+    1778,
+    2976,
+    4662,
+    6686,
+    8397,
+    10099,
+    11997,
+    13807,
+    15648,
+    17344,
+    18983,
+    20232,
+    21977,
+    23614,
+    24643,
+    26254,
+    27971,
+    29869,
+    31429,
+    33118,
+    35064,
+    37178,
+    39158,
+    41100
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "7de83c107140531fe2a2325cadfda494dd29e17b55349a5df421e55f67e2cfdc",
+  "quality": {
+    "n_chars": 42492,
+    "chars_per_page": 1699.7,
+    "vi_diacritic_ratio": 0.3102,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.066
+  }
+}

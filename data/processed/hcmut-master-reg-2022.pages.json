@@ -1,0 +1,42 @@
+{
+  "doc_id": "hcmut-master-reg-2022",
+  "parser": "pymupdf",
+  "n_pages": 26,
+  "page_starts": [
+    0,
+    2146,
+    4463,
+    6309,
+    8547,
+    10567,
+    12955,
+    15345,
+    17233,
+    19652,
+    21921,
+    24022,
+    26731,
+    29328,
+    31853,
+    34182,
+    36744,
+    39784,
+    42465,
+    45031,
+    47425,
+    50052,
+    52429,
+    54410,
+    56646,
+    58632
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "89249cb7e3444230f46e387a41009adc8438d9ecc02d9e9e2c4f2a4da569b28e",
+  "quality": {
+    "n_chars": 59529,
+    "chars_per_page": 2289.6,
+    "vi_diacritic_ratio": 0.3054,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.064
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "doc_id": "vnuhcm-student-affairs-953-2019",
+  "parser": "pymupdf",
+  "n_pages": 19,
+  "page_starts": [
+    0,
+    1683,
+    3724,
+    6047,
+    8395,
+    10788,
+    13010,
+    15454,
+    18044,
+    20398,
+    22833,
+    25530,
+    27943,
+    30312,
+    32286,
+    34659,
+    36227,
+    38428,
+    40728
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "6372a83a4b6ef4b73e095e9c140d1a5094e458a6537085dde7bdb2a5422ade44",
+  "quality": {
+    "n_chars": 41255,
+    "chars_per_page": 2171.3,
+    "vi_diacritic_ratio": 0.0,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.117
+  }
+}

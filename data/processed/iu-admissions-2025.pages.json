@@ -1,0 +1,35 @@
+{
+  "doc_id": "iu-admissions-2025",
+  "parser": "pymupdf",
+  "n_pages": 19,
+  "page_starts": [
+    0,
+    1342,
+    2816,
+    3708,
+    4624,
+    5846,
+    6922,
+    7479,
+    8140,
+    8966,
+    9492,
+    10229,
+    10915,
+    11541,
+    12361,
+    12848,
+    13499,
+    14154,
+    15127
+  ],
+  "page_separator": "\n\n",
+  "text_sha256": "ede3ad9ecd49c673e52ac0a2d6477ef4ebb063a20f42a843d2247d321d810b94",
+  "quality": {
+    "n_chars": 15477,
+    "chars_per_page": 814.6,
+    "vi_diacritic_ratio": 0.2549,
+    "replacement_chars": 0,
+    "non_letter_ratio": 0.116
+  }
+}
