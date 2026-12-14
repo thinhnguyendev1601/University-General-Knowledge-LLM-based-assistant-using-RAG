@@ -1,0 +1,19 @@
+# Keep images small and free of secrets
+.git
+.github
+.venv
+**/node_modules
+**/__pycache__
+.pytest_cache
+.vscode
+.env
+.env.*
+var
+docs
+data/raw
+data/index
+eval/runs
+eval/questions/annotations.csv
+eval/questions/testset.jsonl
+projectsoftwareengineeringfrontend/dist
+projectsoftwareengineeringfrontend2

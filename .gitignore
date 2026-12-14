@@ -36,3 +36,7 @@ node_modules/
 /eval/first_part.ipynb
 /eval/questions/*.backup-*
 /docs/my_answer.txt
+
+# pytest-cov output
+.coverage
+htmlcov/
