@@ -1,9 +1,16 @@
 /**
  * LoginPage — page wrapper cho route /login.
- * Chỉ ghép layout, không chứa logic.
+ * Người đã đăng nhập được chuyển đi thay vì thấy lại form.
  */
-import { LoginForm } from '@/features/auth'
+import { Navigate, useLocation } from 'react-router-dom'
+import { LoginForm, postLoginPath, useAuthStore } from '@/features/auth'
 
 export function LoginPage() {
+  const user = useAuthStore((state) => state.user)
+  const location = useLocation()
+
+  if (user) {
+    return <Navigate to={postLoginPath(user.role, location.state)} replace />
+  }
   return <LoginForm />
 }

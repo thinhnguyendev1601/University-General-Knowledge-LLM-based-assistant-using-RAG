@@ -12,6 +12,7 @@ export interface ChatMessage {
   id: string
   conversationId: string
   role: 'user' | 'assistant'
+  /** For answers with citations this ends with a plain-text "Nguồn / Sources:" footer. */
   content: string
   createdAt: string // ISO 8601
   // Có từ backend RAG (POST /api/chat/messages); mock không trả các trường này
@@ -23,8 +24,12 @@ export interface ChatMessage {
   errorCode?: string | null
   institutionId?: string | null
   citations?: ChatCitation[]
+  /** The answer text without the sources footer. */
+  answer?: string | null
+  latencyMs?: number | null
   refusalReason?: string | null
-  institution?: { ids: string[]; source: string | null }
+  /** The API sends null on user questions and on failed rows. */
+  institution?: { ids: string[]; source: string | null } | null
 }
 
 export interface Institution {

@@ -50,6 +50,22 @@ describe('formatDate', () => {
   })
 })
 
+describe('formatDate in English', () => {
+  it('uses English relative labels', () => {
+    const iso = (ms: number) => new Date(Date.now() - ms).toISOString()
+    expect(formatDate(new Date().toISOString(), 'en')).toBe('Just now')
+    expect(formatDate(iso(5 * 60_000), 'en')).toBe('5 min ago')
+    expect(formatDate(iso(3 * 3_600_000), 'en')).toBe('3 h ago')
+    expect(formatDate(iso(86_400_000), 'en')).toBe('1 day ago')
+    expect(formatDate(iso(2 * 86_400_000), 'en')).toBe('2 days ago')
+  })
+
+  it('formats old dates for the en-US locale', () => {
+    const old = new Date('2024-01-15T10:00:00.000Z').toISOString()
+    expect(formatDate(old, 'en')).toBe('01/15/2024')
+  })
+})
+
 describe('generateId', () => {
   it('tạo ID khác nhau mỗi lần gọi', () => {
     expect(generateId()).not.toBe(generateId())

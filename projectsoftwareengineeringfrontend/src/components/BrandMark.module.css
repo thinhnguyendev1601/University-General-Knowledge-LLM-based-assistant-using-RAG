@@ -1,0 +1,16 @@
+.mark {
+  display: block;
+  flex-shrink: 0;
+}
+
+.tile {
+  fill: var(--color-primary-solid);
+}
+
+.glyph {
+  fill: none;
+  stroke: var(--color-text-inverse);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}

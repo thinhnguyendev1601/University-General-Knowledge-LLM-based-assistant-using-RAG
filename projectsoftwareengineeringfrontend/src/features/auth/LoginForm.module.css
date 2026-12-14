@@ -1,48 +1,35 @@
+/* Centered standalone card (used directly by AuthBootstrap's error state;
+   AuthPanel places the same card inside its two-column shell). */
 .container {
-  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  background-color: var(--color-bg);
+  min-height: 100vh;
+  min-height: 100dvh;
   padding: var(--space-4);
+  background-color: var(--color-bg);
 }
 
 .card {
   width: 100%;
-  max-width: 420px;
-  background-color: var(--color-surface);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-lg);
+  max-width: 440px;
   padding: var(--space-8);
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
 }
 
 .header {
-  text-align: center;
-  margin-bottom: var(--space-8);
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 56px;
-  height: 56px;
-  background-color: var(--color-primary);
-  border-radius: var(--radius-lg);
-  margin: 0 auto var(--space-4);
-}
-
-.logoIcon {
-  width: 28px;
-  height: 28px;
-  color: var(--color-text-inverse);
+  margin-bottom: var(--space-6);
 }
 
 .title {
+  margin-bottom: var(--space-2);
   font-size: var(--font-size-xl);
   font-weight: 700;
+  letter-spacing: -0.015em;
   color: var(--color-text);
-  margin-bottom: var(--space-2);
 }
 
 .subtitle {
@@ -56,45 +43,54 @@
   gap: var(--space-4);
 }
 
-.alertError {
-  padding: var(--space-3) var(--space-4);
-  background-color: var(--color-danger-bg);
-  color: var(--color-danger);
-  border-radius: var(--radius-sm);
-  font-size: var(--font-size-sm);
+/* Show-password toggle on the left, "Forgot password?" on the right. */
+.formMeta {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--space-2);
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-4);
 }
 
-.alertIcon {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
+.formMeta a {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+}
+
+.formMeta a:hover {
+  text-decoration: underline;
+}
+
+.alertError {
+  margin-bottom: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-body);
+  color: var(--color-danger);
+  background-color: var(--color-danger-bg);
+  border: 1px solid var(--color-danger-border);
+  border-radius: var(--radius-md);
 }
 
 .alertInfo {
-  margin-top: var(--space-3);
   padding: var(--space-3) var(--space-4);
-  background-color: var(--color-primary-soft);
-  color: var(--color-text-body);
-  border-radius: var(--radius-sm);
   font-size: var(--font-size-sm);
   line-height: var(--line-height-body);
-}
-
-.forgotPassword {
-  text-align: right;
+  color: var(--color-text-body);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 
 .forgotPasswordLink {
+  align-self: flex-start;
+  padding: 0;
   font-size: var(--font-size-sm);
+  font-weight: 500;
   color: var(--color-primary);
   background: none;
   border: none;
   cursor: pointer;
-  padding: 0;
-  text-decoration: none;
 }
 
 .forgotPasswordLink:hover {
@@ -102,33 +98,14 @@
   text-decoration: underline;
 }
 
-.divider {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  margin: var(--space-2) 0;
-}
-
-.dividerLine {
-  flex: 1;
-  height: 1px;
-  background-color: var(--color-border);
-}
-
-.dividerText {
-  font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
 .demoInfo {
   margin-top: var(--space-4);
-  background-color: var(--color-primary-soft);
-  border-radius: var(--radius-sm);
   padding: var(--space-3) var(--space-4);
   font-size: var(--font-size-xs);
   color: var(--color-text-body);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
 }
 
 .demoInfo p {
@@ -157,13 +134,13 @@
   height: calc(
     var(--space-2) * 2 + var(--font-size-base) * var(--line-height-body) + 2px
   );
-  background: none;
-  border: none;
-  cursor: pointer;
-  color: var(--color-text-muted);
   display: flex;
   align-items: center;
   padding: 0 var(--space-1);
+  color: var(--color-text-muted);
+  background: none;
+  border: none;
+  cursor: pointer;
 }
 
 .passwordToggle:hover {
@@ -174,11 +151,20 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: var(--space-3);
+  gap: var(--space-3) var(--space-6);
   margin-top: var(--space-6);
+  padding-top: var(--space-4);
   font-size: var(--font-size-sm);
+  font-weight: 500;
+  border-top: 1px solid var(--color-border);
 }
 
 .authLinks a {
   color: var(--color-primary);
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: var(--space-6) var(--space-4);
+  }
 }

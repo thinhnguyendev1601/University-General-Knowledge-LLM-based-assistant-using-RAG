@@ -48,14 +48,12 @@ it('notifies the app about expired sessions without retrying unsafe requests', a
 it('exposes Retry-After so chat can wait before retrying a busy request', async () => {
   vi.stubGlobal(
     'fetch',
-    vi
-      .fn()
-      .mockResolvedValue(
-        new Response(JSON.stringify({ message: 'Hệ thống đang bận' }), {
-          status: 503,
-          headers: { 'Retry-After': '5' },
-        })
-      )
+    vi.fn().mockResolvedValue(
+      new Response(JSON.stringify({ message: 'Hệ thống đang bận' }), {
+        status: 503,
+        headers: { 'Retry-After': '5' },
+      })
+    )
   )
   await expect(httpClient.post('/chat/messages', {})).rejects.toMatchObject({
     status: 503,
@@ -87,4 +85,62 @@ it('does not expire a new login because an old session request returned 401 late
   await expect(pending).rejects.toBeInstanceOf(ApiError)
   expect(listener).not.toHaveBeenCalled()
   window.removeEventListener('auth-expired', listener)
+})
+
+it('getPaged returns the items together with the X-Total-Count header', async () => {
+  const fetchMock = vi.fn().mockResolvedValue(
+    new Response(JSON.stringify([{ id: 'a' }, { id: 'b' }]), {
+      status: 200,
+      headers: { 'X-Total-Count': '45' },
+    })
+  )
+  vi.stubGlobal('fetch', fetchMock)
+
+  const page = await httpClient.getPaged<{ id: string }>(
+    '/admin/documents?limit=2'
+  )
+
+  expect(page).toEqual({ items: [{ id: 'a' }, { id: 'b' }], total: 45 })
+  expect(fetchMock).toHaveBeenCalledWith(
+    '/api/admin/documents?limit=2',
+    expect.objectContaining({ credentials: 'same-origin' })
+  )
+})
+
+it.each([
+  ['is missing', undefined],
+  ['is not a number', 'many'],
+  ['is negative', '-3'],
+])(
+  'getPaged falls back to the item count when X-Total-Count %s',
+  async (_label, header) => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue(
+        new Response(JSON.stringify([1, 2, 3]), {
+          status: 200,
+          headers: header === undefined ? {} : { 'X-Total-Count': header },
+        })
+      )
+    )
+    expect(await httpClient.getPaged('/admin/documents')).toEqual({
+      items: [1, 2, 3],
+      total: 3,
+    })
+  }
+)
+
+it('getPaged reports API errors like every other request', async () => {
+  vi.stubGlobal(
+    'fetch',
+    vi.fn().mockResolvedValue(
+      new Response(JSON.stringify({ message: 'Không đủ quyền' }), {
+        status: 403,
+      })
+    )
+  )
+  await expect(httpClient.getPaged('/admin/documents')).rejects.toMatchObject({
+    status: 403,
+    message: 'Không đủ quyền',
+  })
 })

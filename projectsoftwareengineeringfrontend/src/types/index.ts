@@ -13,3 +13,22 @@ export type {
   ChatCitation,
   Institution,
 } from './chat'
+export type {
+  CorpusRole,
+  DocumentStatus,
+  DocumentListParams,
+  DocumentVersionView,
+  DocumentView,
+  PageParams,
+  Paged,
+  PatchDocumentPayload,
+  ProcessingStatus,
+  VersionOrigin,
+} from './documents'
+export {
+  CORPUS_ROLES,
+  DOCUMENT_STATUSES,
+  PATCH_FIELDS,
+  isCorpusRole,
+  isDocumentStatus,
+} from './documents'

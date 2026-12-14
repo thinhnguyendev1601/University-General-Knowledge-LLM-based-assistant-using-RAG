@@ -2,27 +2,28 @@ import { useEffect, useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
 import { useLocation, useNavigate } from 'react-router-dom'
-import { z } from 'zod'
 import { Button, Input } from '@/components/ui'
+import { useTranslation } from '@/hooks/useTranslation'
+import { localizeServerMessage } from '@/i18n/serverMessages'
 import { resetPassword } from '@/services'
-import { useAuthStore } from './authStore'
-import { newPasswordSchema } from './authValidation'
 import { AuthPanel } from './AuthPanel'
+import { useAuthStore } from './authStore'
+import { failureText } from './authFeedback'
+import {
+  resetPasswordSchema,
+  validationMessage,
+  type ResetPasswordValues,
+} from './authValidation'
 import styles from './LoginForm.module.css'
 
-const schema = z
-  .object({ password: newPasswordSchema, confirmPassword: z.string() })
-  .refine((data) => data.password === data.confirmPassword, {
-    path: ['confirmPassword'],
-    message: 'Mật khẩu xác nhận không khớp',
-  })
 export function TokenActionForm() {
+  const { t, language } = useTranslation()
   const location = useLocation()
   const navigate = useNavigate()
   const [token, setToken] = useState(
     () => new URLSearchParams(location.hash.slice(1)).get('token') ?? ''
   )
-  const [error, setError] = useState<string | null>(null)
+  const [failure, setFailure] = useState<{ cause: unknown } | null>(null)
   const [message, setMessage] = useState<string | null>(null)
   const [busy, setBusy] = useState(false)
   const {
@@ -30,13 +31,16 @@ export function TokenActionForm() {
     handleSubmit,
     reset,
     formState: { errors, isSubmitting },
-  } = useForm<z.infer<typeof schema>>({ resolver: zodResolver(schema) })
+  } = useForm<ResetPasswordValues>({
+    resolver: zodResolver(resetPasswordSchema),
+  })
   // Capture once in memory, then remove the secret from browser history/address bar.
   useEffect(() => {
     navigate(location.pathname, { replace: true })
   }, [navigate, location.pathname])
+
   const submit = async (password: string) => {
-    setError(null)
+    setFailure(null)
     setBusy(true)
     try {
       const response = await resetPassword(token, password)
@@ -44,35 +48,29 @@ export function TokenActionForm() {
       setMessage(response.message)
       setToken('')
       reset()
-    } catch (failure) {
-      setError(
-        failure instanceof Error
-          ? failure.message
-          : 'Không thể xử lý liên kết. Vui lòng thử lại.'
-      )
+    } catch (cause) {
+      setFailure({ cause })
     } finally {
       setBusy(false)
     }
   }
+
   return (
     <AuthPanel
-      title="Đặt lại mật khẩu"
-      description="Liên kết có thời hạn và chỉ sử dụng được một lần."
+      title={t('auth.resetForm.title')}
+      description={t('auth.resetForm.description')}
     >
-      {error && (
+      {failure && (
         <p role="alert" className={styles.alertError}>
-          {error}
+          {failureText(failure.cause, language, t('auth.resetForm.failed'))}
         </p>
       )}
       {message ? (
         <p role="status" className={styles.alertInfo}>
-          {message}
+          {localizeServerMessage(language, message)}
         </p>
       ) : !token ? (
-        <p role="alert">
-          Liên kết thiếu mã đặt lại mật khẩu. Vui lòng mở liên kết trong email
-          hoặc gửi lại yêu cầu quên mật khẩu.
-        </p>
+        <p role="alert">{t('auth.resetForm.missingToken')}</p>
       ) : (
         <form
           className={styles.form}
@@ -81,22 +79,22 @@ export function TokenActionForm() {
         >
           <Input
             id="reset-password"
-            label="Mật khẩu mới"
+            label={t('auth.resetForm.password')}
             type="password"
             autoComplete="new-password"
-            error={errors.password?.message}
+            error={validationMessage(t, errors.password?.message)}
             {...register('password')}
           />
           <Input
             id="reset-confirm"
-            label="Xác nhận mật khẩu"
+            label={t('auth.resetForm.confirm')}
             type="password"
             autoComplete="new-password"
-            error={errors.confirmPassword?.message}
+            error={validationMessage(t, errors.confirmPassword?.message)}
             {...register('confirmPassword')}
           />
           <Button type="submit" disabled={busy || isSubmitting} fullWidth>
-            {busy ? 'Đang cập nhật...' : 'Đổi mật khẩu'}
+            {busy ? t('auth.resetForm.submitting') : t('auth.resetForm.submit')}
           </Button>
         </form>
       )}

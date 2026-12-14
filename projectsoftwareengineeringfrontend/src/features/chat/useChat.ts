@@ -106,8 +106,9 @@ export function useChat(isOpen = true) {
     }
   }, [])
 
+  /** institutionId stays undefined for "auto-detect"; the backend then finds the school itself. */
   const send = useCallback(
-    async (raw: string) => {
+    async (raw: string, institutionId?: string) => {
       const content = raw.trim()
       const state = useChatStore.getState()
       if (!content || !state.ownerId || state.isLoading || state.historyLoading)
@@ -130,6 +131,7 @@ export function useChat(isOpen = true) {
         role: 'user',
         createdAt: new Date().toISOString(),
         deliveryStatus: 'pending',
+        ...(institutionId ? { institutionId } : {}),
       }
       await requestReply(question)
       return true // The question is represented in history, even when generation failed.

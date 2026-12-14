@@ -22,11 +22,16 @@ export class ApiError extends Error {
   }
 }
 
-async function request<T>(
+interface Result<T> {
+  data: T
+  headers: Headers
+}
+
+async function requestWithHeaders<T>(
   endpoint: string,
   options: RequestInit = {},
   timeoutMs = 15000
-): Promise<T> {
+): Promise<Result<T>> {
   const controller = new AbortController()
   const requestAuthVersion = authVersion
   const timeoutId = setTimeout(() => controller.abort(), timeoutMs)
@@ -77,15 +82,36 @@ async function request<T>(
     )
   }
   try {
-    if (response.status === 204) return undefined as T
-    return (await response.json()) as T
+    if (response.status === 204) {
+      return { data: undefined as T, headers: response.headers }
+    }
+    return { data: (await response.json()) as T, headers: response.headers }
   } finally {
     clearTimeout(timeoutId)
   }
 }
 
+async function request<T>(
+  endpoint: string,
+  options: RequestInit = {},
+  timeoutMs = 15000
+): Promise<T> {
+  return (await requestWithHeaders<T>(endpoint, options, timeoutMs)).data
+}
+
+/** The list endpoints put the unpaged total only in the X-Total-Count header. */
+async function getPaged<T>(
+  endpoint: string
+): Promise<{ items: T[]; total: number }> {
+  const { data, headers } = await requestWithHeaders<T[]>(endpoint)
+  const raw = headers.get('X-Total-Count')
+  const total = raw !== null && /^\d+$/.test(raw) ? Number(raw) : data.length
+  return { items: data, total }
+}
+
 export const httpClient = {
   get: <T>(endpoint: string) => request<T>(endpoint),
+  getPaged,
   post: <T>(endpoint: string, body: unknown, timeoutMs?: number) =>
     request<T>(
       endpoint,

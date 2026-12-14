@@ -1,52 +1,55 @@
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { z } from 'zod'
 import { Button, Input } from '@/components/ui'
+import { useTranslation } from '@/hooks/useTranslation'
+import { localizeServerMessage } from '@/i18n/serverMessages'
 import { registerAccount } from '@/services'
 import { AuthPanel } from './AuthPanel'
-import { registrationSchema } from './authValidation'
+import { failureText } from './authFeedback'
+import {
+  registrationSchema,
+  validationMessage,
+  type RegistrationValues,
+} from './authValidation'
 import styles from './LoginForm.module.css'
 
-type FormData = z.infer<typeof registrationSchema>
-
 export function RegisterForm() {
-  const [error, setError] = useState<string | null>(null)
+  const { t, language } = useTranslation()
+  const [failure, setFailure] = useState<{ cause: unknown } | null>(null)
   const [message, setMessage] = useState<string | null>(null)
   const {
     register,
     handleSubmit,
     resetField,
     formState: { errors, isSubmitting },
-  } = useForm<FormData>({ resolver: zodResolver(registrationSchema) })
-  const submit = async ({ name, email, password }: FormData) => {
-    setError(null)
+  } = useForm<RegistrationValues>({ resolver: zodResolver(registrationSchema) })
+
+  const submit = async ({ name, email, password }: RegistrationValues) => {
+    setFailure(null)
     try {
       const response = await registerAccount({ name, email, password })
       resetField('password')
       resetField('confirmPassword')
       setMessage(response.message)
-    } catch (failure) {
-      setError(
-        failure instanceof Error
-          ? failure.message
-          : 'Không thể đăng ký. Vui lòng thử lại.'
-      )
+    } catch (cause) {
+      setFailure({ cause })
     }
   }
+
   return (
     <AuthPanel
-      title="Đăng ký tài khoản"
-      description="Dùng email @university.edu.vn để đăng ký và đăng nhập ngay. Mật khẩu từ 15 đến 128 ký tự."
+      title={t('auth.registerForm.title')}
+      description={t('auth.registerForm.description')}
     >
-      {error && (
+      {failure && (
         <p role="alert" className={styles.alertError}>
-          {error}
+          {failureText(failure.cause, language, t('auth.registerForm.failed'))}
         </p>
       )}
       {message ? (
         <p role="status" className={styles.alertInfo}>
-          {message}
+          {localizeServerMessage(language, message)}
         </p>
       ) : (
         <form
@@ -56,37 +59,39 @@ export function RegisterForm() {
         >
           <Input
             id="register-name"
-            label="Họ tên"
+            label={t('auth.registerForm.name')}
             autoComplete="name"
-            error={errors.name?.message}
+            error={validationMessage(t, errors.name?.message)}
             {...register('name')}
           />
           <Input
             id="register-email"
-            label="Email trường"
+            label={t('auth.registerForm.email')}
             type="email"
             autoComplete="username"
-            error={errors.email?.message}
+            error={validationMessage(t, errors.email?.message)}
             {...register('email')}
           />
           <Input
             id="register-password"
-            label="Mật khẩu"
+            label={t('auth.registerForm.password')}
             type="password"
             autoComplete="new-password"
-            error={errors.password?.message}
+            error={validationMessage(t, errors.password?.message)}
             {...register('password')}
           />
           <Input
             id="register-confirm"
-            label="Xác nhận mật khẩu"
+            label={t('auth.registerForm.confirm')}
             type="password"
             autoComplete="new-password"
-            error={errors.confirmPassword?.message}
+            error={validationMessage(t, errors.confirmPassword?.message)}
             {...register('confirmPassword')}
           />
           <Button type="submit" disabled={isSubmitting} fullWidth>
-            {isSubmitting ? 'Đang đăng ký...' : 'Tạo tài khoản'}
+            {isSubmitting
+              ? t('auth.registerForm.submitting')
+              : t('auth.registerForm.submit')}
           </Button>
         </form>
       )}

@@ -1,27 +1,25 @@
 import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { zodResolver } from '@hookform/resolvers/zod'
-import { z } from 'zod'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { Button, Input } from '@/components/ui'
+import { useTranslation } from '@/hooks/useTranslation'
 import { login } from '@/services'
 import { AuthPanel } from './AuthPanel'
 import { DemoAccounts } from './DemoAccounts'
 import { useAuthStore } from './authStore'
-import { universityEmailSchema } from './authValidation'
+import { failureText } from './authFeedback'
+import {
+  loginSchema,
+  validationMessage,
+  type LoginValues,
+} from './authValidation'
+import { postLoginPath } from './postLoginPath'
 import styles from './LoginForm.module.css'
 
-const schema = z.object({
-  email: universityEmailSchema,
-  password: z
-    .string()
-    .min(1, 'Vui lòng nhập mật khẩu')
-    .max(128, 'Mật khẩu quá dài'),
-})
-type FormData = z.infer<typeof schema>
-
 export function LoginForm() {
-  const [error, setError] = useState<string | null>(null)
+  const { t, language } = useTranslation()
+  const [failure, setFailure] = useState<{ cause: unknown } | null>(null)
   const [showPassword, setShowPassword] = useState(false)
   const setAuth = useAuthStore((state) => state.setAuth)
   const navigate = useNavigate()
@@ -30,65 +28,66 @@ export function LoginForm() {
     register,
     handleSubmit,
     formState: { errors, isSubmitting },
-  } = useForm<FormData>({ resolver: zodResolver(schema) })
-  const submit = async (data: FormData) => {
-    setError(null)
+  } = useForm<LoginValues>({ resolver: zodResolver(loginSchema) })
+
+  const submit = async (data: LoginValues) => {
+    setFailure(null)
     try {
       const response = await login(data.email, data.password)
       setAuth(response)
-      const from = (location.state as { from?: { pathname?: string } } | null)
-        ?.from?.pathname
-      const fallback = response.user.role === 'admin' ? '/admin' : '/'
-      navigate(
-        from?.startsWith('/') && !from.startsWith('//') ? from : fallback,
-        { replace: true }
-      )
-    } catch (failure) {
-      setError(
-        failure instanceof Error
-          ? failure.message
-          : 'Không thể đăng nhập. Vui lòng thử lại.'
-      )
+      navigate(postLoginPath(response.user.role, location.state), {
+        replace: true,
+      })
+    } catch (cause) {
+      setFailure({ cause })
     }
   }
+
+  const toggleLabel = t(
+    showPassword ? 'auth.loginForm.hidePassword' : 'auth.loginForm.showPassword'
+  )
   return (
     <AuthPanel
-      title="Đăng nhập"
-      description="Sử dụng tài khoản với email @university.edu.vn."
+      title={t('auth.loginForm.title')}
+      description={t('auth.loginForm.description')}
     >
-      {error && (
+      {failure && (
         <p role="alert" className={styles.alertError}>
-          {error}
+          {failureText(failure.cause, language, t('auth.loginForm.failed'))}
         </p>
       )}
       <form className={styles.form} onSubmit={handleSubmit(submit)} noValidate>
         <Input
           id="login-email"
-          label="Email"
+          label={t('auth.loginForm.email')}
           type="email"
           autoComplete="username"
-          error={errors.email?.message}
+          error={validationMessage(t, errors.email?.message)}
           {...register('email')}
         />
         <Input
           id="login-password"
-          label="Mật khẩu"
+          label={t('auth.loginForm.password')}
           type={showPassword ? 'text' : 'password'}
           autoComplete="current-password"
-          error={errors.password?.message}
+          error={validationMessage(t, errors.password?.message)}
           {...register('password')}
         />
-        <button
-          type="button"
-          className={styles.forgotPasswordLink}
-          aria-label={showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
-          onClick={() => setShowPassword(!showPassword)}
-        >
-          {showPassword ? 'Ẩn mật khẩu' : 'Hiện mật khẩu'}
-        </button>
-        <Link to="/forgot-password">Quên mật khẩu?</Link>
+        <div className={styles.formMeta}>
+          <button
+            type="button"
+            className={styles.forgotPasswordLink}
+            aria-label={toggleLabel}
+            onClick={() => setShowPassword(!showPassword)}
+          >
+            {toggleLabel}
+          </button>
+          <Link to="/forgot-password">{t('auth.loginForm.forgot')}</Link>
+        </div>
         <Button type="submit" disabled={isSubmitting} fullWidth>
-          {isSubmitting ? 'Đang đăng nhập...' : 'Đăng nhập'}
+          {isSubmitting
+            ? t('auth.loginForm.submitting')
+            : t('auth.loginForm.submit')}
         </Button>
       </form>
       <DemoAccounts />

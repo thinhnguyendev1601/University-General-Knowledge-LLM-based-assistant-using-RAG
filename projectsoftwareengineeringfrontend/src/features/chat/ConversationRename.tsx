@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Button } from '@/components/ui'
-import styles from './ChatWidget.module.css'
+import { useTranslation } from '@/hooks/useTranslation'
+import styles from './ConversationRename.module.css'
 
 interface ConversationRenameProps {
   title: string
@@ -13,6 +14,7 @@ export function ConversationRename({
   onSave,
   onCancel,
 }: ConversationRenameProps) {
+  const { t } = useTranslation()
   const [value, setValue] = useState(title)
   const [saving, setSaving] = useState(false)
   const [error, setError] = useState(false)
@@ -23,7 +25,7 @@ export function ConversationRename({
   }, [])
   return (
     <form
-      className={styles.renameForm}
+      className={styles.form}
       onSubmit={async (event) => {
         event.preventDefault()
         if (saving || !value.trim()) return
@@ -34,7 +36,9 @@ export function ConversationRename({
         else setError(true)
       }}
     >
-      <label htmlFor="conversation-title">Tên hội thoại</label>
+      <label htmlFor="conversation-title">
+        {t('chat.sidebar.renameLabel')}
+      </label>
       <input
         ref={input}
         id="conversation-title"
@@ -46,13 +50,21 @@ export function ConversationRename({
           if (event.key === 'Escape' && !saving) onCancel()
         }}
       />
-      {error && <p role="alert">Chưa đổi được tên. Vui lòng thử lại.</p>}
-      <div className={styles.renameActions}>
+      {error && <p role="alert">{t('chat.sidebar.renameFailed')}</p>}
+      <div className={styles.actions}>
         <Button size="sm" type="submit" disabled={saving || !value.trim()}>
-          {saving ? 'Đang lưu...' : 'Lưu tên'}
+          {saving
+            ? t('chat.sidebar.renameSaving')
+            : t('chat.sidebar.renameSave')}
         </Button>
-        <Button size="sm" type="button" onClick={onCancel} disabled={saving}>
-          Hủy
+        <Button
+          size="sm"
+          variant="secondary"
+          type="button"
+          onClick={onCancel}
+          disabled={saving}
+        >
+          {t('common.cancel')}
         </Button>
       </div>
     </form>

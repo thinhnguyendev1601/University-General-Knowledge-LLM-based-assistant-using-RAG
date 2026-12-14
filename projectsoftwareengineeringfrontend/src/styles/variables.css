@@ -1,31 +1,62 @@
 /* =============================================
-   Design Tokens — University Assistant
-   Defined in CLAUDE.md §7
+   Design Tokens — IU Academic Assistant
+   Light: Blue & White. Dark: Midnight Navy. One warm-orange CTA in both.
+   No gradients and no coloured glows: flat surfaces, 1px borders,
+   neutral drop shadows only.
    ============================================= */
 
 /* --- Typography --- */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-  /* --- Colors: Light mode (default) --- */
+  color-scheme: light;
+
+  /* --- Brand blue: links, active states, citation chips --- */
   --color-primary: #1d4ed8;
   --color-primary-hover: #1e40af;
   --color-primary-soft: #eff6ff;
-  --color-bg: #f8fafc;
+  /* Solid blue fills that carry white text (avatar, user bubble). */
+  --color-primary-solid: #1d4ed8;
+  --color-primary-solid-hover: #1e40af;
+  --color-focus: #1d4ed8;
+
+  /* --- Warm orange: primary actions only (login, send, new chat, save) ---
+     White text contrast: 5.2:1 default, 7.3:1 hover, 9.4:1 active. */
+  --color-cta: #c2410c;
+  --color-cta-hover: #9a3412;
+  --color-cta-active: #7c2d12;
+  --color-cta-text: #ffffff;
+
+  /* --- Canvas, surfaces, borders --- */
+  --color-bg: #f4f7fc;
   --color-surface: #ffffff;
-  --color-surface-muted: #f1f5f9;
-  --color-border: #e2e8f0;
-  --color-border-strong: #cbd5e1;
-  --color-text: #0f172a;
-  --color-text-body: #334155;
-  --color-text-muted: #64748b;
+  --color-surface-muted: #ebf1fa;
+  --color-surface-hover: #eef4fd;
+  --color-border: #d6e2f5;
+  --color-border-strong: #b6caea;
+  --color-overlay: rgba(10, 22, 40, 0.5);
+
+  /* --- Text ---
+     muted is AA on white and on both pale-blue surfaces (6.7:1 on white).
+     subtle (4.4:1 on white) is for icons and decoration, never for copy. */
+  --color-text: #0f2544;
+  --color-text-body: #2a4363;
+  --color-text-muted: #475e7c;
+  --color-text-subtle: #647a96;
   --color-text-inverse: #ffffff;
-  --color-success: #16a34a;
-  --color-warning: #d97706;
-  --color-danger: #dc2626;
+
+  /* --- Status: thin border + faint tint + readable text --- */
+  --color-success: #15803d;
   --color-success-bg: #f0fdf4;
+  --color-success-border: #b7e4c7;
+  --color-warning: #b45309;
   --color-warning-bg: #fffbeb;
+  --color-warning-border: #f3d9a4;
+  --color-danger: #b91c1c;
   --color-danger-bg: #fef2f2;
+  --color-danger-border: #f5c2c2;
+  /* Fill behind white text (destructive buttons). */
+  --color-danger-solid: #b91c1c;
 
   /* --- Typography --- */
   --font-family: 'Inter', -apple-system, 'Segoe UI', Roboto, sans-serif;
@@ -53,39 +84,59 @@
   --radius-lg: 16px;
   --radius-full: 9999px;
 
-  /* --- Shadows --- */
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.06);
-  --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 12px 32px rgba(15, 23, 42, 0.12);
+  /* --- Shadows: neutral navy-tinted, never coloured glows --- */
+  --shadow-sm: 0 1px 2px rgba(15, 37, 68, 0.06);
+  --shadow-md: 0 2px 8px rgba(15, 37, 68, 0.08);
+  --shadow-lg: 0 8px 24px rgba(15, 37, 68, 0.1);
 
-  /* Dẫn xuất từ palette mục 7 — để component không hardcode rgba.
-     surface-translucent: header blur; shadow-primary: glow nút/icon nhấn. */
-  --color-surface-translucent: rgba(255, 255, 255, 0.85);
-  --shadow-primary: 0 8px 32px rgba(29, 78, 216, 0.25);
+  /* --- Layout --- */
+  --header-height: 64px;
+  --sidebar-width: 260px;
+  --z-header: 100;
+  --z-overlay: 150;
+  --z-drawer: 200;
+
+  /* --- Motion (150-220ms) --- */
+  --transition-fast: 150ms ease;
+  --transition-base: 220ms ease;
 }
 
-/* --- Colors: Dark mode --- */
+/* --- Dark mode: stays in the navy-and-white family --- */
 [data-theme='dark'] {
-  --color-primary: #3b82f6;
-  --color-primary-hover: #60a5fa;
-  --color-primary-soft: rgba(30, 58, 138, 0.4);
-  --color-bg: #0f172a;
-  --color-surface: #1e293b;
-  --color-surface-muted: #334155;
-  --color-border: #334155;
-  --color-border-strong: #475569;
-  --color-text: #f8fafc;
-  --color-text-body: #e2e8f0;
-  --color-text-muted: #94a3b8;
-  --color-text-inverse: #ffffff;
-  --color-success: #22c55e;
-  --color-warning: #f59e0b;
-  --color-danger: #ef4444;
-  --color-success-bg: rgba(34, 197, 94, 0.15);
-  --color-warning-bg: rgba(245, 158, 11, 0.15);
-  --color-danger-bg: rgba(239, 68, 68, 0.15);
+  color-scheme: dark;
 
-  /* Nền slate-800 mờ + glow blue-500 cho dark mode */
-  --color-surface-translucent: rgba(30, 41, 59, 0.85);
-  --shadow-primary: 0 8px 32px rgba(59, 130, 246, 0.25);
+  --color-primary: #60a5fa;
+  --color-primary-hover: #93c5fd;
+  --color-primary-soft: rgba(59, 130, 246, 0.16);
+  /* White on #60a5fa is only 2.5:1, so fills use a deeper blue (5.2:1). */
+  --color-primary-solid: #2563eb;
+  --color-primary-solid-hover: #1d4ed8;
+  --color-focus: #60a5fa;
+
+  --color-bg: #0a1628;
+  --color-surface: #112240;
+  --color-surface-muted: #162b4d;
+  --color-surface-hover: #1a3358;
+  --color-border: #1e3a5f;
+  --color-border-strong: #2c4f7c;
+
+  --color-text: #ffffff;
+  --color-text-body: #e2ecfa;
+  --color-text-muted: #9fb5d1;
+  --color-text-subtle: #7f97b6;
+
+  --color-success: #4ade80;
+  --color-success-bg: rgba(74, 222, 128, 0.12);
+  --color-success-border: rgba(74, 222, 128, 0.35);
+  --color-warning: #fbbf24;
+  --color-warning-bg: rgba(251, 191, 36, 0.12);
+  --color-warning-border: rgba(251, 191, 36, 0.35);
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(248, 113, 113, 0.14);
+  --color-danger-border: rgba(248, 113, 113, 0.4);
+  --color-danger-solid: #dc2626;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.45);
 }

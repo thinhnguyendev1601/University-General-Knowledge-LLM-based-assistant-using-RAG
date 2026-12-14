@@ -1,17 +1,14 @@
 /**
- * HomePage — page wrapper cho route /.
- * Ghép Header + HomePage (landing) + ChatWidget.
+ * HomePage — route "/": the signed-in dashboard (history, prompt card, chat).
  */
 import { Header } from '@/components/Header'
-import { HomePage as HomeContent } from '@/features/home'
-import { ChatWidget } from '@/features/chat'
+import { ChatWorkspace } from '@/features/chat'
 
 export function HomePage() {
   return (
     <>
-      <Header />
-      <HomeContent />
-      <ChatWidget />
+      <Header showSidebarToggle />
+      <ChatWorkspace />
     </>
   )
 }

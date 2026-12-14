@@ -1,0 +1,146 @@
+.shell {
+  position: relative;
+  display: flex;
+  height: 100vh;
+  height: 100dvh;
+  padding-top: var(--header-height);
+  background-color: var(--color-bg);
+}
+
+/* History rail: docked on desktop, slide-over drawer below 768px. */
+.rail {
+  flex-shrink: 0;
+  width: var(--sidebar-width);
+  overflow: hidden;
+  background-color: var(--color-surface-muted);
+  border-right: 1px solid var(--color-border);
+  transition:
+    width var(--transition-base),
+    border-color var(--transition-base);
+}
+
+.rail[data-open='false'] {
+  width: 0;
+  border-right-color: transparent;
+}
+
+/* Fixed inner width so the content does not reflow while the rail animates. */
+.rail > * {
+  width: var(--sidebar-width);
+}
+
+.scrim {
+  position: fixed;
+  top: var(--header-height);
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: var(--z-overlay);
+  background-color: var(--color-overlay);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.loading {
+  margin: auto;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+/* State 1: the centered prompt card */
+.stage {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-4);
+  overflow-y: auto;
+}
+
+/* State 2: documents on the left, chat on the right */
+.split {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  animation: expand var(--transition-base) both;
+}
+
+@keyframes expand {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.pane {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.sourcesPane {
+  border-right: 1px solid var(--color-border);
+}
+
+.chatPane {
+  background-color: var(--color-surface);
+}
+
+.dock {
+  padding: var(--space-3) var(--space-6) var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 959px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sourcesPane {
+    border-right: none;
+  }
+
+  .pane[data-active='false'] {
+    display: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .rail,
+  .rail[data-open='false'] {
+    position: fixed;
+    top: var(--header-height);
+    bottom: 0;
+    left: 0;
+    z-index: var(--z-drawer);
+    width: min(320px, 85vw);
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+  }
+
+  .rail[data-open='false'] {
+    transform: translateX(-100%);
+    box-shadow: none;
+    border-right-color: var(--color-border);
+  }
+
+  .rail > * {
+    width: 100%;
+  }
+
+  .dock {
+    padding: var(--space-3) var(--space-4);
+  }
+}

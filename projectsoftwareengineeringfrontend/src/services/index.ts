@@ -19,4 +19,10 @@ export {
   deleteAllConversations,
   getChatConfiguration,
 } from './chat'
+export {
+  getDocument,
+  listDocuments,
+  listDocumentVersions,
+  patchDocument,
+} from './documents'
 export { httpClient, ApiError } from './httpClient'

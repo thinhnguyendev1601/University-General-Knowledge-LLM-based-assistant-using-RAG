@@ -1,25 +1,26 @@
 /**
- * UI store — chỉ cho UI state: mở/đóng chat, theme.
- * Không chứa dữ liệu nghiệp vụ.
+ * UI store: preferences and layout state only (theme, language, history rail).
+ * No business data. Only theme and language are persisted.
  */
 import { create } from 'zustand'
 import { persist } from 'zustand/middleware'
+import { DEFAULT_LANGUAGE, isLanguage, type Language } from '@/i18n'
 
 type Theme = 'light' | 'dark'
 
 interface UIState {
   theme: Theme
-  isChatOpen: boolean
+  language: Language
+  /** History rail: docked on desktop, slide-over drawer on mobile. */
+  sidebarOpen: boolean
   toggleTheme: () => void
   setTheme: (theme: Theme) => void
-  openChat: () => void
-  closeChat: () => void
-  toggleChat: () => void
+  setLanguage: (language: Language) => void
+  toggleSidebar: () => void
+  setSidebarOpen: (open: boolean) => void
 }
 
-/**
- * Phát hiện preference hệ thống khi chưa có lựa chọn user.
- */
+/** Follow the OS preference until the user has made a choice. */
 function getSystemTheme(): Theme {
   if (typeof window === 'undefined') return 'light'
   return window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -27,11 +28,18 @@ function getSystemTheme(): Theme {
     : 'light'
 }
 
+/** Docked rail on desktop, closed drawer on small screens. */
+function defaultSidebarOpen(): boolean {
+  if (typeof window === 'undefined') return false
+  return window.matchMedia('(min-width: 768px)').matches
+}
+
 export const useUIStore = create<UIState>()(
   persist(
     (set, get) => ({
       theme: getSystemTheme(),
-      isChatOpen: false,
+      language: DEFAULT_LANGUAGE,
+      sidebarOpen: defaultSidebarOpen(),
 
       toggleTheme: () => {
         const newTheme = get().theme === 'light' ? 'dark' : 'light'
@@ -44,14 +52,35 @@ export const useUIStore = create<UIState>()(
         set({ theme })
       },
 
-      openChat: () => set({ isChatOpen: true }),
-      closeChat: () => set({ isChatOpen: false }),
-      toggleChat: () => set((state) => ({ isChatOpen: !state.isChatOpen })),
+      setLanguage: (language) => {
+        document.documentElement.lang = language
+        set({ language })
+      },
+
+      toggleSidebar: () =>
+        set((state) => ({ sidebarOpen: !state.sidebarOpen })),
+      setSidebarOpen: (sidebarOpen) => set({ sidebarOpen }),
     }),
     {
       name: 'ui-storage',
-      // Chỉ persist theme, không persist trạng thái chat
-      partialize: (state) => ({ theme: state.theme }),
+      // Only preferences persist; layout state starts fresh.
+      partialize: (state) => ({ theme: state.theme, language: state.language }),
+      // Validate stored values so a hand-edited or stale entry cannot break the UI.
+      merge: (persisted, current) => {
+        const stored = (
+          typeof persisted === 'object' && persisted !== null ? persisted : {}
+        ) as { theme?: unknown; language?: unknown }
+        return {
+          ...current,
+          theme:
+            stored.theme === 'light' || stored.theme === 'dark'
+              ? stored.theme
+              : current.theme,
+          language: isLanguage(stored.language)
+            ? stored.language
+            : current.language,
+        }
+      },
     }
   )
 )

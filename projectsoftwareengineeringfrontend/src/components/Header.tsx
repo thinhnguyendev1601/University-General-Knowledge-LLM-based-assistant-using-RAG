@@ -1,137 +1,86 @@
 /**
- * Header — thanh nav cố định trên cùng.
- * Hiển thị logo, theme toggle, avatar/role, link admin.
+ * Header — fixed top bar: IU identity, EN | VI, light/dark, admin entry, account.
+ * The admin button is a UX shortcut only; /admin is enforced by RequireRole
+ * on the client and by the API on the server.
  */
-import { Link, useNavigate } from 'react-router-dom'
-import { useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
 import { useAuthStore } from '@/features/auth'
+import { useTranslation } from '@/hooks/useTranslation'
 import { useUIStore } from '@/hooks/useUIStore'
+import { BrandMark } from './BrandMark'
+import { ChatIcon, DocumentsIcon, LoginIcon, SidebarIcon } from './icons'
+import { PreferenceToggles } from './PreferenceToggles'
+import { UserMenu } from './UserMenu'
 import styles from './Header.module.css'
 
-export function Header() {
-  const [logoutError, setLogoutError] = useState<string | null>(null)
-  const [isLoggingOut, setIsLoggingOut] = useState(false)
-  const navigate = useNavigate()
+interface HeaderProps {
+  /** The dashboard sets this so the history rail can be collapsed from the bar. */
+  showSidebarToggle?: boolean
+}
+
+export function Header({ showSidebarToggle = false }: HeaderProps) {
+  const { t } = useTranslation()
+  const { pathname } = useLocation()
   const user = useAuthStore((state) => state.user)
-  const logout = useAuthStore((state) => state.logout)
-  const theme = useUIStore((state) => state.theme)
-  const toggleTheme = useUIStore((state) => state.toggleTheme)
+  const sidebarOpen = useUIStore((state) => state.sidebarOpen)
+  const toggleSidebar = useUIStore((state) => state.toggleSidebar)
 
-  const handleLogout = async () => {
-    setLogoutError(null)
-    setIsLoggingOut(true)
-    try {
-      await logout()
-      navigate('/login')
-    } catch {
-      setLogoutError('Chưa đăng xuất được. Vui lòng thử lại.')
-    } finally {
-      setIsLoggingOut(false)
-    }
-  }
-
-  const getInitials = (name: string) => {
-    return name
-      .split(' ')
-      .map((word) => word[0])
-      .join('')
-      .substring(0, 2)
-      .toUpperCase()
-  }
+  const onAdminPage = pathname.startsWith('/admin')
+  const adminLabel = t(
+    onAdminPage ? 'header.workspace' : 'header.manageDocuments'
+  )
 
   return (
     <header className={styles.header} id="app-header">
-      <Link to="/" className={styles.headerBrand}>
-        <div className={styles.headerLogo}>
-          <svg
-            className={styles.headerLogoIcon}
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeLinecap="round"
-            strokeLinejoin="round"
-          >
-            <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
-            <path d="M6 12v5c3 3 9 3 12 0v-5" />
-          </svg>
-        </div>
-        <span className={styles.headerBrandName}>UniAssistant</span>
-      </Link>
-
-      <nav className={styles.headerNav}>
-        <button
-          className={styles.themeToggle}
-          onClick={toggleTheme}
-          aria-label={
-            theme === 'light'
-              ? 'Chuyển sang chế độ tối'
-              : 'Chuyển sang chế độ sáng'
-          }
-          id="theme-toggle-btn"
-        >
-          {theme === 'light' ? (
-            <svg
-              className={styles.themeToggleIcon}
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
-            </svg>
-          ) : (
-            <svg
-              className={styles.themeToggleIcon}
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <circle cx="12" cy="12" r="5" />
-              <line x1="12" y1="1" x2="12" y2="3" />
-              <line x1="12" y1="21" x2="12" y2="23" />
-              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
-              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
-              <line x1="1" y1="12" x2="3" y2="12" />
-              <line x1="21" y1="12" x2="23" y2="12" />
-              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
-              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
-            </svg>
-          )}
-        </button>
-
-        {user ? (
-          <div className={styles.userInfo}>
-            {user.role === 'admin' && (
-              <Link to="/admin" className={styles.adminLink} id="admin-link">
-                Quản lý dữ liệu
-              </Link>
+      <div className={styles.left}>
+        {showSidebarToggle && (
+          <button
+            type="button"
+            className={styles.iconButton}
+            onClick={toggleSidebar}
+            aria-expanded={sidebarOpen}
+            aria-controls="conversation-sidebar"
+            aria-label={t(
+              sidebarOpen ? 'header.closeSidebar' : 'header.openSidebar'
             )}
-            <div className={styles.userAvatar} title={user.name}>
-              {getInitials(user.name)}
-            </div>
-            <div>
-              <div className={styles.userName}>{user.name}</div>
-              <div className={styles.userRole}>{user.role}</div>
-            </div>
-            <button
-              className={styles.logoutBtn}
-              onClick={handleLogout}
-              disabled={isLoggingOut}
-              id="logout-btn"
-            >
-              {isLoggingOut ? 'Đang đăng xuất...' : 'Đăng xuất'}
-            </button>
-            {logoutError && <span role="alert">{logoutError}</span>}
-          </div>
+            id="sidebar-toggle-btn"
+          >
+            <SidebarIcon />
+          </button>
+        )}
+        <Link to="/" className={styles.brand} aria-label={t('app.name')}>
+          <BrandMark />
+          <span className={styles.brandName}>{t('app.name')}</span>
+        </Link>
+        <span className={styles.scopeTag} title={t('app.fullName')}>
+          {t('app.scopeTag')}
+        </span>
+      </div>
+
+      <nav className={styles.right} aria-label={t('header.navLabel')}>
+        <PreferenceToggles />
+        {user?.role === 'admin' && (
+          <Link
+            to={onAdminPage ? '/' : '/admin'}
+            className={styles.navLink}
+            aria-label={adminLabel}
+            id="admin-link"
+          >
+            {onAdminPage ? <ChatIcon /> : <DocumentsIcon />}
+            <span className={styles.navLabel}>{adminLabel}</span>
+          </Link>
+        )}
+        {user ? (
+          <UserMenu user={user} />
         ) : (
-          <Link to="/login" className={styles.adminLink} id="login-link">
-            Đăng nhập
+          <Link
+            to="/login"
+            className={styles.navLink}
+            aria-label={t('header.login')}
+            id="login-link"
+          >
+            <LoginIcon />
+            <span className={styles.navLabel}>{t('header.login')}</span>
           </Link>
         )}
       </nav>

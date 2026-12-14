@@ -1,5 +1,5 @@
 /* =============================================
-   Header / Navbar
+   Header — flat white / navy bar, 1px bottom border, no blur or gradient
    ============================================= */
 
 .header {
@@ -7,152 +7,137 @@
   top: 0;
   left: 0;
   right: 0;
-  height: 64px;
-  background-color: var(--color-surface);
-  border-bottom: 1px solid var(--color-border);
+  z-index: var(--z-header);
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 var(--space-6);
-  z-index: 100;
-  backdrop-filter: blur(8px);
-  background-color: var(--color-surface-translucent);
-}
-
-.headerBrand {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  text-decoration: none;
-  color: var(--color-text);
-}
-
-.headerLogo {
-  width: 36px;
-  height: 36px;
-  background: linear-gradient(
-    135deg,
-    var(--color-primary),
-    var(--color-primary-hover)
-  );
-  border-radius: var(--radius-md);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-inverse);
-}
-
-.headerLogoIcon {
-  width: 20px;
-  height: 20px;
-}
-
-.headerBrandName {
-  font-size: var(--font-size-lg);
-  font-weight: 700;
-  color: var(--color-text);
-}
-
-.headerNav {
-  display: flex;
-  align-items: center;
   gap: var(--space-4);
+  height: var(--header-height);
+  padding: 0 var(--space-6);
+  background-color: var(--color-surface);
+  border-bottom: 1px solid var(--color-border);
 }
 
-.themeToggle {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-full);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-text-muted);
-  background: none;
-  border: 1px solid var(--color-border);
-  cursor: pointer;
-  transition: all 150ms ease;
-}
-
-.themeToggle:hover {
-  background-color: var(--color-surface-muted);
-  color: var(--color-text);
-  border-color: var(--color-border-strong);
-}
-
-.themeToggleIcon {
-  width: 18px;
-  height: 18px;
-}
-
-.userInfo {
+.left {
   display: flex;
   align-items: center;
   gap: var(--space-3);
+  min-width: 0;
 }
 
-.userAvatar {
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-full);
-  background-color: var(--color-primary);
-  color: var(--color-text-inverse);
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.iconButton {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: var(--font-size-sm);
-  font-weight: 600;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  color: var(--color-text-muted);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
-.userName {
-  font-size: var(--font-size-sm);
-  font-weight: 500;
+.iconButton:hover {
+  background-color: var(--color-surface-muted);
+  border-color: var(--color-border-strong);
   color: var(--color-text);
 }
 
-.userRole {
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  min-width: 0;
+  color: var(--color-text);
+}
+
+.brand:hover {
+  color: var(--color-text);
+}
+
+.brandName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: var(--font-size-base);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.scopeTag {
+  flex-shrink: 0;
+  padding: 2px var(--space-2);
   font-size: var(--font-size-xs);
-  color: var(--color-text-muted);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-}
-
-.adminLink {
-  font-size: var(--font-size-sm);
+  font-weight: 600;
+  line-height: 1.4;
   color: var(--color-primary);
-  text-decoration: none;
-  font-weight: 500;
-  padding: var(--space-1) var(--space-3);
+  background-color: var(--color-primary-soft);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-sm);
-  transition: background-color 150ms ease;
 }
 
-.adminLink:hover {
+/* Outlined blue button: "Manage documents" for admins, "Sign in" when signed out. */
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  height: 36px;
+  padding: 0 var(--space-3);
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  white-space: nowrap;
+  color: var(--color-primary);
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  transition: background-color var(--transition-fast);
+}
+
+.navLink:hover {
+  color: var(--color-primary);
   background-color: var(--color-primary-soft);
 }
 
-.logoutBtn {
-  font-size: var(--font-size-sm);
-  color: var(--color-text-muted);
-  background: none;
-  border: none;
-  cursor: pointer;
-  padding: var(--space-1) var(--space-3);
-  border-radius: var(--radius-sm);
-  transition: all 150ms ease;
-}
-
-.logoutBtn:hover {
-  color: var(--color-danger);
-  background-color: var(--color-danger-bg);
+@media (max-width: 899px) {
+  .scopeTag {
+    display: none;
+  }
 }
 
 @media (max-width: 640px) {
   .header {
-    padding: 0 var(--space-4);
+    gap: var(--space-2);
+    padding: 0 var(--space-3);
   }
 
-  .userName,
-  .userRole {
+  .right {
+    gap: var(--space-2);
+  }
+
+  /* Icon-only; the accessible name stays on the link via aria-label. */
+  .navLink {
+    width: 36px;
+    padding: 0;
+    justify-content: center;
+  }
+
+  .navLabel {
+    display: none;
+  }
+}
+
+@media (max-width: 479px) {
+  .brandName {
     display: none;
   }
 }

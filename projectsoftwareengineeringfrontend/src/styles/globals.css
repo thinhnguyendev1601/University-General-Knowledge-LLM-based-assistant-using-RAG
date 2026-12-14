@@ -2,7 +2,7 @@
 @import '../index.css';
 
 /* =============================================
-   Global Styles — University Assistant
+   Global Styles — IU Academic Assistant
    ============================================= */
 
 *,
@@ -17,6 +17,10 @@ html {
   font-size: 16px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-border-strong) transparent;
 }
 
 body {
@@ -26,9 +30,7 @@ body {
   color: var(--color-text-body);
   background-color: var(--color-bg);
   min-height: 100vh;
-  transition:
-    background-color 200ms ease,
-    color 200ms ease;
+  min-height: 100dvh;
 }
 
 h1,
@@ -40,6 +42,7 @@ h6 {
   color: var(--color-text);
   line-height: var(--line-height-heading);
   font-weight: 600;
+  text-wrap: balance;
 }
 
 a {
@@ -51,30 +54,35 @@ a:hover {
   color: var(--color-primary-hover);
 }
 
+/* color: inherit keeps unstyled buttons and fields readable in dark mode. */
 button {
   cursor: pointer;
   font-family: inherit;
   font-size: inherit;
+  color: inherit;
   border: none;
   background: none;
   padding: 0;
 }
 
 input,
-textarea {
+textarea,
+select {
   font-family: inherit;
   font-size: inherit;
+  color: inherit;
 }
 
-/* Focus ring — luôn hiện khi keyboard focus */
+/* Keyboard focus: a solid ring that survives forced-colors mode. */
 :focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 3px var(--color-primary-soft);
+  outline: 2px solid var(--color-focus);
+  outline-offset: 2px;
 }
 
-/* Scrollbar tuỳ chỉnh nhẹ */
+/* Safari < 18.2 ignores scrollbar-color, so keep the WebKit rules too. */
 ::-webkit-scrollbar {
   width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -90,7 +98,7 @@ textarea {
   background: var(--color-text-muted);
 }
 
-/* Utility: visually hidden nhưng vẫn accessible */
+/* Visually hidden but still announced by screen readers. */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -101,4 +109,15 @@ textarea {
   clip: rect(0, 0, 0, 0);
   white-space: nowrap;
   border-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
