@@ -1,0 +1,14 @@
+run_name: 04_dense_struct_llama32_gate
+testset: eval/questions/testset.jsonl
+split: dev
+min_status: reviewed
+pipeline: rag.pipeline:build_dense_pipeline
+pipeline_kwargs:
+  top_k: 10
+  k_context: 5
+  gate: 0.615
+  llm: ollama
+  llm_model: llama3.2
+k_values: [1, 3, 5, 10]
+min_overlap_frac: 0.5
+out_dir: eval/runs

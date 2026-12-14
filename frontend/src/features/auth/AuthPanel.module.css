@@ -1,0 +1,41 @@
+/* Two equal columns on desktop; the intro collapses to a brand row on mobile. */
+.page {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100vh;
+  min-height: 100dvh;
+  background-color: var(--color-bg);
+}
+
+/* Anchored to the page corner: top-right of the form column on desktop,
+   same row as the brand on mobile. */
+.preferences {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-6);
+  z-index: 1;
+}
+
+.formColumn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12) var(--space-6);
+}
+
+@media (max-width: 899px) {
+  .page {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
+  }
+
+  .preferences {
+    right: var(--space-4);
+  }
+
+  .formColumn {
+    align-items: flex-start;
+    padding: var(--space-6) var(--space-4) var(--space-8);
+  }
+}
