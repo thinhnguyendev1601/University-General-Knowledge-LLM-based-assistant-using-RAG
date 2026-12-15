@@ -27,7 +27,7 @@ uvicorn api.app:app --port 8000
 #    RAG_LLM_MODEL=qwen2.5:3b uvicorn ...           -> any other pulled Ollama model
 
 # 3. frontend - Vite proxies /api/* to :8000
-cd projectsoftwareengineeringfrontend && npm ci && npm run dev
+cd frontend && npm ci && npm run dev
 # Main frontend requires the account/conversation API; no mock-chat runtime switch.
 ```
 

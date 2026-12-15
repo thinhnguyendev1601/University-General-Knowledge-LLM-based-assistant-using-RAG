@@ -17,7 +17,7 @@ winget install --id=Ollama.Ollama -e
 # install and run the model (in this case: Llama 3.2)
 ollama run llama3.2:3b
 ```
-run ```npm ci``` in the frontend folder (softwareengineeringfrontend)
+run ```npm ci``` in the frontend folder (frontend)
 
 Read in this order: `docs/00_week1_checklist.md` → `01_corpus_v0_guide.md` → `03_annotation_guide.md` → `02_chunk_schema.md` → `04_eval_skeleton.md`.
 

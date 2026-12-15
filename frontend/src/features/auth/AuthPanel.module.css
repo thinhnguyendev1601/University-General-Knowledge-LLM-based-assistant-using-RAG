@@ -1,0 +1,56 @@
+/* Single-column centered layout; brand header sits above the card and policy note below. */
+.page {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-6);
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: var(--space-12) var(--space-4) var(--space-8);
+  background-color: var(--color-bg);
+}
+
+.preferences {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-6);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.brandName {
+  font-size: var(--font-size-lg);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.brandSub {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.policy {
+  max-width: 440px;
+  font-size: var(--font-size-xs);
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .page {
+    justify-content: flex-start;
+    padding-top: var(--space-4);
+  }
+
+  .preferences {
+    position: static;
+    align-self: flex-end;
+  }
+}

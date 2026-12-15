@@ -1,9 +1,9 @@
 # Stage 1: build the React app
 FROM node:24-alpine AS build
 WORKDIR /web
-COPY projectsoftwareengineeringfrontend/package*.json ./
+COPY frontend/package*.json ./
 RUN npm ci
-COPY projectsoftwareengineeringfrontend/ ./
+COPY frontend/ ./
 RUN npm run build
 
 # Stage 2: serve it with nginx (the build tools are not in the final image)

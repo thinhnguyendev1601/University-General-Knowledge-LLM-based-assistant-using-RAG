@@ -15,5 +15,4 @@ data/index
 eval/runs
 eval/questions/annotations.csv
 eval/questions/testset.jsonl
-projectsoftwareengineeringfrontend/dist
-projectsoftwareengineeringfrontend2
+frontend/dist

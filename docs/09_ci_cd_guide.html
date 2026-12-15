@@ -361,14 +361,14 @@ jobs:
     runs-on: ubuntu-latest
     defaults:
       run:
-        working-directory: projectsoftwareengineeringfrontend
+        working-directory: frontend
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 24
           cache: npm
-          cache-dependency-path: projectsoftwareengineeringfrontend/package-lock.json
+          cache-dependency-path: frontend/package-lock.json
       - run: npm ci
       - run: npm run lint
       - run: npm run typecheck
@@ -466,9 +466,9 @@ CMD ["uvicorn", "api.app:app", "--host", "0.0.0.0", "--port", "8000", "--proxy-h
 <script type="text/plain" id="f-web"># Stage 1: build the React app
 FROM node:24-alpine AS build
 WORKDIR /web
-COPY projectsoftwareengineeringfrontend/package*.json ./
+COPY frontend/package*.json ./
 RUN npm ci
-COPY projectsoftwareengineeringfrontend/ ./
+COPY frontend/ ./
 RUN npm run build
 
 # Stage 2: serve it with nginx (the build tools are not in the final image)
@@ -627,8 +627,8 @@ data/index
 eval/runs
 eval/questions/annotations.csv
 eval/questions/testset.jsonl
-projectsoftwareengineeringfrontend/dist
-projectsoftwareengineeringfrontend2</script>
+frontend/dist
+</script>
 
 <script>
 (() => {

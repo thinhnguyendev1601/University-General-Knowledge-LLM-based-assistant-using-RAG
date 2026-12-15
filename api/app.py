@@ -2,7 +2,7 @@
 
     uvicorn api.app:app --port 8000          (run from the repo root)
 
-Implements the frontend contract (projectsoftwareengineeringfrontend/CLAUDE.md §6):
+Implements the frontend contract (frontend/CLAUDE.md §6):
     POST /api/chat/messages {conversationId, content, institutionId?} -> ChatMessage
 plus GET /api/institutions (school picker) and GET /api/health.
 Cookie authentication and PostgreSQL accounts are provided by api.auth.
