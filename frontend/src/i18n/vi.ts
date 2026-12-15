@@ -195,7 +195,7 @@ export const vi = {
       retakeGraduation: {
         label: 'Học lại & Tốt nghiệp',
         question:
-          'Ở IU, quy định về học lại và điều kiện xét tốt nghiệp như thế nào?',
+          'Ở IU, nếu sinh viên học lại một học phần do không đạt, điểm lần thi nào sẽ là điểm chính thức?',
       },
     },
     messages: {

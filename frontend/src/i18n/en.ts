@@ -191,7 +191,7 @@ export const en: Dictionary = {
       retakeGraduation: {
         label: 'Course Retake & Graduation',
         question:
-          'At IU, what are the rules for retaking courses and the requirements for graduation?',
+          'At IU, does the score of the latest attempt become the official score when retaking a module?',
       },
     },
     messages: {
